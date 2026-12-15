@@ -3,7 +3,7 @@
 Data, coding sheets and scripts that accompany the manuscript
 
 > **Authentication Mechanisms Across IoT Blockchain Consensus Protocols: A PRISMA-Guided Systematic Review and Taxonomy** (2022-2026)
-> Authors: *[Author 1], [Author 2], [Author 3]* - submitted to *ICT Express*.
+
 
 The repository contains everything needed to audit and reproduce the numbers in the manuscript: the full PRISMA ledgers, the 1,364 coded studies, the disagreement and reliability records of the three coders, the sensitivity analyses, and a script that recomputes the headline statistics from the workbook.
 
