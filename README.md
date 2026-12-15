@@ -20,25 +20,12 @@ The repository contains everything needed to audit and reproduce the numbers in 
 ├── CITATION.cff                    (add after acceptance / Zenodo DOI)
 ├── requirements.txt
 ├── data/
-│   ├── ICT_Express_supplement_v3_clean.xlsx   main workbook (29 sheets)
-│   └── csv/                                   one UTF-8 CSV per data sheet
-└── scripts/
-    ├── reproduce_tables.py         recomputes the manuscript numbers from the workbook
-    └── export_csv.py               regenerates data/csv from the workbook
+   ├── ICT_Express_supplement_v3_clean.xlsx   main workbook (29 sheets)
+   └── csv/                                   one UTF-8 CSV per data sheet
+
 ```
 
-## Quick start
 
-```bash
-python -m venv .venv && source .venv/bin/activate    # Windows: .venv\Scripts\activate
-pip install -r requirements.txt
-python scripts/reproduce_tables.py                   # about 1 minute (4,000-draw permutation test)
-python scripts/reproduce_tables.py path/to/other_copy.xlsx
-python scripts/export_csv.py                         # optional: rebuild data/csv
-```
-
-The script prints each quantity beside the value in the manuscript and marks it `OK` or `DIFF`. One `DIFF` is expected and documented: the corpus has **1,362 unique DOIs** because two studies were retrieved twice (`Known_issues` K01).
-The permutation test uses seed **20261214**.
 
 ## Workbook guide
 
@@ -73,25 +60,8 @@ Derived columns added in v3 of `Included_1364`: `family_group` (Table 6 grouping
 
 The level code `MULTI` means that **two or more levels are explicit** (usually device and user); it does **not** imply that consensus nodes are authenticated. The manuscript therefore reports node-level authentication as a range: **1.2 %** (17 studies coded `NODE`, Wilson 95 % CI 0.8-2.0) as lower bound and **11.7 %** (`NODE` or `MULTI`, 160 studies, CI 10.1-13.5) as upper bound. Sheet `TODO_node_recode` lists the 143 `MULTI` studies for a node-specific second coding pass.
 
-## Known limitations (details in `Known_issues`)
-
-- Title and abstract coding only; absence of a feature in an abstract does not mean absence in the paper.
-- Two duplicate DOIs remain in `Included_1364` (flagged in `dup_doi_flag`); they were not removed so that every number in the manuscript can still be reproduced.
-- 76 manual title-stage exclusions and 15 review records are counted in the PRISMA flow but not itemised (`PRISMA_counts`, rows "RECONCILIATION").
-- C2's codes for items on which C1 and C2 agreed are not in the workbook; `Reliability` therefore cannot be recomputed from it alone.
-- The search is documented by endpoint and term groups; add the exact executed query for each source before publication (PRISMA-S item 8).
-- `Confirmatory_audit_50` reproduces abstracts for audit transparency; abstracts remain under their publishers' rights.
 
 ## Licence
 
-Suggested: data and documentation under **CC BY 4.0**, scripts under the **MIT** licence. Add the corresponding `LICENSE` files before making the repository public. Bibliographic metadata and abstracts originate from OpenAlex, Crossref, IEEE Xplore, OpenAIRE, DOAJ and publisher records, and remain subject to their own terms.
+Suggested: data and documentation under **CC BY 4.0**, scripts under the **MIT** licence.
 
-## How to cite
-
-> *[Author 1], [Author 2], [Author 3]* (2026). Supplementary data and code for "Authentication Mechanisms Across IoT Blockchain Consensus Protocols: A PRISMA-Guided Systematic Review and Taxonomy". GitHub / Zenodo, *[DOI to be added]*.
-
-Create a Zenodo release of this repository to obtain the DOI, then add it to the manuscript's Data availability statement and to `CITATION.cff`.
-
-## Contact
-
-*[Corresponding author, e-mail]*
