@@ -1,0 +1,85 @@
+comparison,field,n_pairs,observed_agreement,cohen_kappa,ci_95_bootstrap
+Random stratified sample (n=155): include/exclude decision,decision,155,0.916,0.829,0.73-0.909
+New included studies: C1 vs C2 (full pass + sample + controls),family,1252,0.986,0.929,0.893-0.959
+New included studies: C1 vs C2 (full pass + sample + controls),beta,1252,0.908,0.895,0.876-0.914
+New included studies: C1 vs C2 (full pass + sample + controls),evidence,1252,0.945,0.928,0.912-0.943
+New included studies: C1 vs C2 (full pass + sample + controls),sybil,1252,0.977,0.903,0.866-0.935
+New included studies: C1 vs C2 (full pass + sample + controls),keymgmt,1252,0.982,0.953,0.933-0.971
+New included studies: C1 vs C2 (full pass + sample + controls),onboard,1252,0.984,0.949,0.925-0.971
+New included studies: C1 vs C2 (full pass + sample + controls),pq,1252,0.998,0.978,0.951-1.0
+New included studies: C1 vs C2 (full pass + sample + controls),level,1252,0.908,0.855,0.828-0.879
+New included studies: C1 vs C2 (full pass + sample + controls),cost,1252,0.938,0.872,0.844-0.899
+New included studies: C1 vs C2 (full pass + sample + controls),domain,1252,0.973,0.967,0.956-0.978
+New included studies: C1 vs C2 (full pass + sample + controls),evidence_weighted,1252,0.98,0.942,0.927-0.956
+New included studies: C1 vs C2 (full pass + sample + controls),family_grouped,1252,0.986,0.932,0.898-0.961
+New included studies: C1 vs C2 (full pass + sample + controls),family_named_vs_not,1252,0.991,0.954,0.923-0.979
+Earlier-round studies: C1 recode vs C2,family,214,0.949,0.92,0.873-0.962
+Earlier-round studies: C1 recode vs C2,beta,214,0.907,0.896,0.852-0.937
+Earlier-round studies: C1 recode vs C2,evidence,214,0.953,0.938,0.898-0.975
+Earlier-round studies: C1 recode vs C2,sybil,214,0.972,0.906,0.826-0.97
+Earlier-round studies: C1 recode vs C2,keymgmt,214,0.991,0.973,0.927-1.0
+Earlier-round studies: C1 recode vs C2,onboard,214,0.977,0.921,0.844-0.983
+Earlier-round studies: C1 recode vs C2,pq,214,1,1,1.0-1.0
+Earlier-round studies: C1 recode vs C2,level,214,0.879,0.801,0.728-0.873
+Earlier-round studies: C1 recode vs C2,cost,214,0.911,0.82,0.738-0.894
+Earlier-round studies: C1 recode vs C2,domain,214,0.995,0.992,0.975-1.0
+Earlier-round studies: C1 recode vs C2,evidence_weighted,214,0.977,0.926,0.873-0.971
+Earlier-round studies: C1 recode vs C2,family_grouped,214,0.949,0.918,0.87-0.961
+Earlier-round studies: C1 recode vs C2,family_named_vs_not,214,0.991,0.981,0.951-1.0
+Earlier-round studies: original first-round codes vs recode (test-retest),family,217,0.871,0.805,0.74-0.866
+Earlier-round studies: original first-round codes vs recode (test-retest),beta,217,0.797,0.774,0.715-0.832
+Earlier-round studies: original first-round codes vs recode (test-retest),evidence,217,0.862,0.822,0.763-0.878
+Earlier-round studies: original first-round codes vs recode (test-retest),sybil,217,0.954,0.834,0.722-0.929
+Earlier-round studies: original first-round codes vs recode (test-retest),keymgmt,217,0.931,0.798,0.69-0.891
+Earlier-round studies: original first-round codes vs recode (test-retest),onboard,217,0.959,0.863,0.771-0.943
+Earlier-round studies: original first-round codes vs recode (test-retest),pq,217,0.995,0.961,0.852-1.0
+Earlier-round studies: original first-round codes vs recode (test-retest),evidence_weighted,217,0.942,0.824,0.756-0.884
+Earlier-round studies: original first-round codes vs recode (test-retest),family_grouped,217,0.885,0.821,0.757-0.883
+Earlier-round studies: original first-round codes vs recode (test-retest),family_named_vs_not,217,0.954,0.906,0.844-0.962
+Confirmatory audit (n=50): C1 vs C2 (independent blind coding),family,50,0.92,0.814,0.641-0.957
+Confirmatory audit (n=50): C1 vs C2 (independent blind coding),beta,50,0.84,0.82,0.704-0.931
+Confirmatory audit (n=50): C1 vs C2 (independent blind coding),evidence,50,0.88,0.842,0.715-0.947
+Confirmatory audit (n=50): C1 vs C2 (independent blind coding),sybil,50,0.94,0.765,0.420-1.000
+Confirmatory audit (n=50): C1 vs C2 (independent blind coding),keymgmt,50,0.92,0.802,0.585-0.955
+Confirmatory audit (n=50): C1 vs C2 (independent blind coding),onboard,50,0.94,0.805,0.540-1.000
+Confirmatory audit (n=50): C1 vs C2 (independent blind coding),pq,50,0.98,0.847,0.380-1.000
+Confirmatory audit (n=50): C1 vs C2 (independent blind coding),level,50,0.84,0.755,0.604-0.892
+Confirmatory audit (n=50): C1 vs C2 (independent blind coding),cost,50,0.92,0.83,0.637-0.960
+Confirmatory audit (n=50): C1 vs C2 (independent blind coding),domain,50,0.96,0.946,0.851-1.000
+Confirmatory audit (n=50): C1 vs C2 (independent blind coding),evidence_weighted,50,0.96,0.888,0.771-0.976
+Confirmatory audit (n=50): C1 vs C2 (independent blind coding),family_named_vs_not,50,0.98,0.947,0.811-1.000
+Confirmatory audit (n=50): C1 vs C3 (confirmatory adjudicator),family,50,0.96,0.907,0.765-1.000
+Confirmatory audit (n=50): C1 vs C3 (confirmatory adjudicator),beta,50,0.92,0.91,0.816-0.978
+Confirmatory audit (n=50): C1 vs C3 (confirmatory adjudicator),evidence,50,0.94,0.92,0.835-1.000
+Confirmatory audit (n=50): C1 vs C3 (confirmatory adjudicator),sybil,50,0.96,0.834,0.503-1.000
+Confirmatory audit (n=50): C1 vs C3 (confirmatory adjudicator),keymgmt,50,0.96,0.901,0.749-1.000
+Confirmatory audit (n=50): C1 vs C3 (confirmatory adjudicator),onboard,50,0.96,0.875,0.646-1.000
+Confirmatory audit (n=50): C1 vs C3 (confirmatory adjudicator),pq,50,1,1,1.000-1.000
+Confirmatory audit (n=50): C1 vs C3 (confirmatory adjudicator),level,50,0.92,0.876,0.752-0.971
+Confirmatory audit (n=50): C1 vs C3 (confirmatory adjudicator),cost,50,0.96,0.913,0.776-1.000
+Confirmatory audit (n=50): C1 vs C3 (confirmatory adjudicator),domain,50,0.98,0.973,0.911-1.000
+Confirmatory audit (n=50): C1 vs C3 (confirmatory adjudicator),evidence_weighted,50,0.976,0.932,0.830-1.000
+Confirmatory audit (n=50): C1 vs C3 (confirmatory adjudicator),family_named_vs_not,50,0.98,0.947,0.811-1.000
+Confirmatory audit (n=50): C2 vs C3 (confirmatory adjudicator),family,50,0.96,0.91,0.775-1.000
+Confirmatory audit (n=50): C2 vs C3 (confirmatory adjudicator),beta,50,0.9,0.887,0.791-0.977
+Confirmatory audit (n=50): C2 vs C3 (confirmatory adjudicator),evidence,50,0.94,0.921,0.819-1.000
+Confirmatory audit (n=50): C2 vs C3 (confirmatory adjudicator),sybil,50,0.98,0.922,0.696-1.000
+Confirmatory audit (n=50): C2 vs C3 (confirmatory adjudicator),keymgmt,50,0.96,0.896,0.719-1.000
+Confirmatory audit (n=50): C2 vs C3 (confirmatory adjudicator),onboard,50,0.98,0.935,0.766-1.000
+Confirmatory audit (n=50): C2 vs C3 (confirmatory adjudicator),pq,50,0.98,0.847,0.380-1.000
+Confirmatory audit (n=50): C2 vs C3 (confirmatory adjudicator),level,50,0.92,0.878,0.757-0.971
+Confirmatory audit (n=50): C2 vs C3 (confirmatory adjudicator),cost,50,0.96,0.913,0.776-1.000
+Confirmatory audit (n=50): C2 vs C3 (confirmatory adjudicator),domain,50,0.98,0.973,0.906-1.000
+Confirmatory audit (n=50): C2 vs C3 (confirmatory adjudicator),evidence_weighted,50,0.984,0.955,0.888-1.000
+Confirmatory audit (n=50): C2 vs C3 (confirmatory adjudicator),family_named_vs_not,50,1,1,1.000-1.000
+"Confirmatory audit (n=50): Three-coder overall (C1, C2, C3; Fleiss kappa)",family,50,0.92,0.877,0.765-0.972
+"Confirmatory audit (n=50): Three-coder overall (C1, C2, C3; Fleiss kappa)",beta,50,0.84,0.872,0.785-0.953
+"Confirmatory audit (n=50): Three-coder overall (C1, C2, C3; Fleiss kappa)",evidence,50,0.88,0.894,0.807-0.965
+"Confirmatory audit (n=50): Three-coder overall (C1, C2, C3; Fleiss kappa)",sybil,50,0.94,0.84,0.580-1.000
+"Confirmatory audit (n=50): Three-coder overall (C1, C2, C3; Fleiss kappa)",keymgmt,50,0.92,0.866,0.711-0.970
+"Confirmatory audit (n=50): Three-coder overall (C1, C2, C3; Fleiss kappa)",onboard,50,0.94,0.872,0.699-1.000
+"Confirmatory audit (n=50): Three-coder overall (C1, C2, C3; Fleiss kappa)",pq,50,0.98,0.893,0.479-1.000
+"Confirmatory audit (n=50): Three-coder overall (C1, C2, C3; Fleiss kappa)",level,50,0.84,0.836,0.731-0.927
+"Confirmatory audit (n=50): Three-coder overall (C1, C2, C3; Fleiss kappa)",cost,50,0.92,0.885,0.750-0.973
+"Confirmatory audit (n=50): Three-coder overall (C1, C2, C3; Fleiss kappa)",domain,50,0.96,0.964,0.900-1.000
+"Confirmatory audit (n=50): Three-coder overall (C1, C2, C3; Fleiss kappa)",family_named_vs_not,50,0.98,0.965,0.876-1.000

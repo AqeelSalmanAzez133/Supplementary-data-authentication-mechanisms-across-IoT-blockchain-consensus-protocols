@@ -1,0 +1,111 @@
+item,doi,rule_category,source,year,title,abstract_available,independent_coder_decision,note
+1,10.1109/tcc.2021.3102031,B_noauth,Crossref,2023,Online/Offline Rewritable Blockchain With Auditable Outsourced Computation,yes,E:NOAUTH,rewritable blockchain chameleon hash; no authentication
+2,10.1115/1.4063859,D_other,Crossref,2024,Sensor Data Protection Through Integration of Blockchain and Camouflaged Encryption in Cyber-Physical Manufacturing Systems,yes,E:NOAUTH,data tamper protection; no authentication mechanism
+3,10.1007/s10815-021-02391-y,B_noauth,Crossref,2022,The blockchain and decentralized manipulation of confidential information: uses in medical healthcare and assisted reproduction,no,E:NOAUTH,no abstract; title shows no authentication
+4,10.3390/jcp5010001,C_noiot,Crossref,2024,Blockchain-Based Evidence Trustworthiness System in Certification,yes,E:NOAUTH,"evidence audit trail; no authentication, not IoT"
+5,10.55041/ijsrem43025,C_noiot,Crossref,2025,Revolutionizing Talent Scouting with AI and Blockchain,yes,E:NOAUTH,talent scouting platform
+6,10.1007/s00217-021-03950-4,A_nobc,Crossref,2022,Authentication of shiitake powder using HPLC fingerprints combined with chemometrics,no,E:OFFSCOPE,food chemistry authentication
+7,10.51244/ijrsi.2026.1311000308,C_noiot,Crossref,2026,Quantum Resistant Blockchain Vault for Digital Asset Inheritance,yes,E:OFFSCOPE,"digital asset inheritance, not IoT"
+8,10.3126/injet-indev.v2i1.82539,C_noiot,Crossref,2025,Streamlining Digital Identity Ecosystem in Nepal:  A Private Blockchain Approach,yes,E:OFFSCOPE,"national digital identity, not IoT setting"
+9,10.1109/tii.2023.3316177,B_noauth,Crossref,2024,Two-Stage Credit Management for Peer-to-Peer Electricity Trading in Consortium Blockchain,yes,E:NOAUTH,credit management energy trading
+10,10.51244/ijrsi.2026.1311000097,C_noiot,Crossref,2026,"Design, Development, and Evaluation of a Blockchain-Based Academic Records Request Framework With Secure Document Authentication",yes,E:OFFSCOPE,"academic document authentication, not IoT"
+11,10.48175/ijarsct-31905,C_noiot,Crossref,2026,A Secure Machine Learning Model for Drug Authentication,yes,E:NOBC,ML drug authentication; blockchain only future work
+12,10.1007/s42979-024-03265-7,C_noiot,Crossref,2024,Real-World Asset Identity Authentication in Blockchain Enabled Inter-Organizational Process-Aware Systems Involving Adjustable Challenge-Response Evaluation Sets,no,E:OFFSCOPE,no abstract; IoT setting not shown
+13,10.1016/j.bcra.2026.100550,C_noiot,Crossref,2026,A zk-SNARK-Enhanced Blockchain-Based Lightweight Scheme for Cross-Domain Authentication,yes,E:OFFSCOPE,cross-domain authentication; no IoT or devices stated
+14,10.1111/spc3.12655,A_nobc,Crossref,2022,When moral identity undermines moral behavior: An integrative framework,yes,E:OFFSCOPE,psychology moral identity
+15,10.32604/cmc.2022.019623,B_noauth,Crossref,2022,Droid-IoT: Detect Android IoT Malicious Applications Using ML and Blockchain,yes,E:NOAUTH,malware detection
+16,10.36948/ijfmr.2025.v07i03.47800,C_noiot,Crossref,2025,Fake Product Identification using Blockchain and Qr code,yes,E:NOAUTH,no abstract; product traceability
+17,10.18254/s207987840039191-9,C_noiot,Crossref,2026,Italian Renaissance and National Identity,yes,E:OFFSCOPE,history national identity
+18,10.59628/jast.v3i1.1297,D_other,Crossref,2025,Blockchain-IoT Healthcare Applications and Trends: Review,yes,E:REVIEW,review
+19,10.22214/ijraset.2024.61766,C_noiot,Crossref,2024,Smart FIR: Blockchain Based FIR Lodging,yes,E:NOAUTH,FIR lodging system
+20,10.1016/j.intfin.2022.101714,A_nobc,Crossref,2023,"Underdog mentality, identity discrimination and access to peer-to-peer lending market: Exploring effects of digital authentication",no,E:OFFSCOPE,no abstract; lending market study
+21,10.63380/aij.v4n1.2026.263,C_noiot,Crossref,2026,Blockchain disruptivo e interoperabilidad en los sistemas de comercio exterior del Perú,yes,E:NOAUTH,trade interoperability survey study
+22,10.22214/ijraset.2026.80056,C_noiot,Crossref,2026,Enhancing Electronic Voting Security Using Blockchain and Adaptive Biometric Authentication,yes,E:OFFSCOPE,"e-voting biometric authentication, not IoT"
+23,10.1109/tits.2022.3153484,B_noauth,Crossref,2023,Empowering Next-Generation IoT WLANs Through Blockchain and 802.11ax Technologies,yes,E:NOAUTH,MAC protocol; no authentication
+24,10.1049/itr2.70172,A_nobc,Crossref,2026,LIMA: Local and Lightweight Mutual Authentication for VANETs,yes,E:NOBC,VANET mutual authentication without blockchain
+25,10.1145/3488901,A_nobc,Crossref,2022,Continuous Operator Authentication for Teleoperated Systems Using Hidden Markov Models,yes,E:NOBC,"operator authentication HMM, no blockchain"
+26,10.54033/cadpedv21n2-026,A_nobc,Crossref,2024,LGBTQIAPN+ music and community: self-identity/musical identity and its relationships,yes,E:OFFSCOPE,music identity
+27,10.1016/j.chest.2026.07.5223,A_nobc,Crossref,2026,Lung Cancer’s Social Identity,no,E:OFFSCOPE,no abstract; social identity
+28,10.16925/2382-4220.2024.01.01,B_noauth,Crossref,2024,Cooperativismo y <i>blockchain</i>,yes,E:NOAUTH,legal cooperativism blockchain
+29,10.1049/blc2.12021,B_noauth,Crossref,2023,A remote and cost‐optimized voting system using blockchain and smart contract,yes,E:NOAUTH,"voting system, no authentication"
+30,10.35970/jinita.v6i1.2257,B_noauth,Crossref,2024,Blockchain Based Donation Management in Disaster Response,yes,E:NOAUTH,donation management
+31,10.1109/jiot.2025.3640015,A_nobc,Crossref,2026,Enhanced Authentication and Key Agreement Protocol for VANETs,yes,E:NOBC,"VANET AKA protocol, no blockchain"
+32,10.37745/ejcsit.2013/vol13n52108125,C_noiot,Crossref,2025,Development of a Blockchain-Based E-Commerce Platform Using Next.Js and Solana Blockchain Network,yes,E:NOAUTH,e-commerce platform
+33,10.59256/indjcst.20250401036,B_noauth,Crossref,2025,ChainzCO2 – CO2 Monitoring System with Blockchain-Based Incentivization,yes,E:NOAUTH,CO2 monitoring incentives
+34,10.1016/j.accinf.2025.100730,B_noauth,Crossref,2025,When auditing Meets Blockchain: A study on applying blockchain smart contracts in auditing,no,E:NOAUTH,no abstract; auditing
+35,10.1016/j.compag.2023.108496,B_noauth,Crossref,2024,Potential of blockchain technology in wood supply chains,yes,E:REVIEW,overview of blockchain in timber
+36,10.1051/matecconf/202235502038,B_noauth,Crossref,2022,Research on the whole chain traceability system of dairy products based on consortium blockchain,yes,E:NOAUTH,dairy traceability
+37,10.3390/fintech3020014,C_noiot,Crossref,2024,Argumentation Schemes for Blockchain Deanonymisation,yes,E:NOAUTH,deanonymisation argumentation
+38,10.3390/s24248136,C_noiot,Crossref,2024,"Empowering Privacy Through Peer-Supervised Self-Sovereign Identity: Integrating Zero-Knowledge Proofs, Blockchain Oversight, and Peer Review Mechanism",yes,E:OFFSCOPE,"SSI with blockchain, not IoT setting"
+39,10.47392/irjaeh.2024.0191,C_noiot,Crossref,2024,Blockchain Based Academic and Professional Credentials,yes,E:OFFSCOPE,"academic credentials, not IoT"
+40,10.1080/08870446.2022.2156580,A_nobc,Crossref,2023,Predicting implicit and explicit exercise identity from descriptive social norms regarding exercise,yes,E:OFFSCOPE,psychology exercise identity
+41,10.3917/jie.pr1.0104,B_noauth,Crossref,2022,The Potential Use of Blockchain Technology in Co-creation Ecosystems,no,E:NOAUTH,no abstract; co-creation ecosystems
+42,10.55041/ijsrem55389,C_noiot,Crossref,2025,SecureVote: A Blockchain-Based Voting System with Biometric Fingerprint Authentication,yes,E:OFFSCOPE,"e-voting fingerprint, not IoT"
+43,10.1109/tnsm.2022.3195292,B_noauth,Crossref,2023,"Tree Representation, Growth Rate of Blockchain and Reward Allocation in Ethereum With Multiple Mining Pools",yes,E:NOAUTH,Ethereum mining analysis
+44,10.21009/jpensil.v15i2.60769,B_noauth,Crossref,2026,BLOCKCHAIN TECHNOLOGY ADOPTION IN CONSTRUCTION MANAGEMENT,yes,E:REVIEW,systematic literature review
+45,10.1016/j.cattod.2021.05.016,A_nobc,Crossref,2022,Nature and identity of the active site via structure-dependent microkinetic modeling: An application to WGS and reverse WGS reactions on Rh,yes,E:OFFSCOPE,catalysis chemistry
+46,10.20448/iras.v11i1.6956,D_other,Crossref,2025,Leveraging blockchain-based approaches for IoT security,yes,E:NOAUTH,IoT security taxonomy; no authentication stated
+47,10.15210/rfdp.v8i1.22903,B_noauth,Crossref,2024,Blockchain em jogos digitais,yes,E:NOAUTH,legal blockchain games
+48,10.52783/cana.v32.4101,D_other,Crossref,2025,An Automated Framework Blockchain-Based Agriculture Supply Chain,yes,E:REVIEW,survey of agricultural blockchain
+49,10.22214/ijraset.2026.78920,C_noiot,Crossref,2026,Secure Blockchain E-Voting System with Biometric Authentication,yes,E:OFFSCOPE,"e-voting biometric, not IoT"
+50,10.1109/tia.2021.3131537,B_noauth,Crossref,2022,Blockchain-Based Transactive Energy Framework for Connected Virtual Power Plants,yes,E:NOAUTH,transactive energy optimisation
+51,10.48175/ijarsct-31110,D_other,Crossref,2026,AgriTrustChain: An AI + Blockchain Powered Supply Chain System,yes,E:NOAUTH,agri supply chain traceability
+52,10.1016/j.jfca.2022.104997,A_nobc,Crossref,2023,Chios mastic gum: A validated method towards authentication,no,E:OFFSCOPE,food chemistry authentication
+53,10.56132/2791-3368-2026-3-67-168-181,C_noiot,Crossref,2026,INTEGRATED SYSTEM OF AUTHENTICATION AND VERIFICATION OF DIGITAL ACADEMIC DOCUMENTS BASED ON BLOCKCHAIN,yes,E:OFFSCOPE,"academic documents, not IoT"
+54,10.55041/ijsrem69639,C_noiot,Crossref,2026,Land Registration Using Blockchain,yes,E:NOAUTH,"land registry, wallet only"
+55,10.15381/lucerna.n6.28403,B_noauth,Crossref,2024,Blockchain como medio probatorio procesal,yes,E:NOAUTH,legal evidence blockchain
+56,10.1016/j.matpr.2021.12.024,B_noauth,Crossref,2022,Advancement of bitcoin enabling smart governance: A case study of innovating blockchain technology,no,E:NOAUTH,no abstract; smart governance
+57,10.3389/fbloc.2025.1730645,C_noiot,Crossref,2026,Self-sovereign identity for verifiable authorship consent and privacy-preserving conflict-of-interest screening in academic publishing: a permissioned blockchain registry approach,yes,E:OFFSCOPE,"SSI academic publishing, not IoT"
+58,10.56975/ijnrd.v10i12.311048,A_nobc,Crossref,2025,MORSE CODE BASED SECURED AUTHENTICATION SYSTEM THROUGH ARTIFICIAL INTELLIGENCE,yes,E:NOBC,"Morse blink authentication, no blockchain"
+59,10.1016/j.cam.2021.114061,B_noauth,Crossref,2022,The digital asset value and currency supervision under deep learning and blockchain technology,no,E:NOAUTH,no abstract; digital asset supervision
+60,10.1007/s10895-022-03136-5,A_nobc,Crossref,2023,Authentication of Covid-19 Vaccines Using Synchronous Fluorescence Spectroscopy,yes,E:OFFSCOPE,vaccine spectroscopy
+61,10.1109/mnet.2023.3326099,B_noauth,Crossref,2024,Blockchain Based Intelligent Resource Management in Distributed Digital Twins Cloud,yes,E:NOAUTH,digital twin resource management
+62,10.55041/ijsrem30403,C_noiot,Crossref,2024,Crowdfunding Platform Powered by Blockchain Technology,yes,E:NOAUTH,crowdfunding
+63,10.1016/j.future.2023.10.020,B_noauth,Crossref,2024,RETRACTED: An enhanced consortium blockchain diversity mining technique for IoT metadata aggregation,no,E:NOAUTH,no abstract; metadata aggregation mining
+64,10.1016/j.measen.2022.100648,B_noauth,Crossref,2023,Hybrid blockchain-based spectrum sharing algorithm for dynamic channel selection in cognitive radio,yes,E:NOAUTH,spectrum sharing cognitive radio
+65,10.1177/02656914221144028,C_noiot,Crossref,2023,Fallen Militiawomen in the Spanish Civil War: The Identity of the Unknown Fighters,yes,E:OFFSCOPE,history
+66,10.21275/sr241127154835,B_noauth,Crossref,2024,Blockchain Applications in Data Security and Privacy,yes,E:NOAUTH,general data security applications; no authentication
+67,10.36548/rrrj.2025.2.007,D_other,Crossref,2026,Blockchain in Dynamic Supply Chain: A Review,yes,E:REVIEW,review
+68,10.1049/blc2.12061,B_noauth,Crossref,2024,Automatic monitoring and early warning method for power grid infrastructure investment progress using building information model and blockchain,yes,E:NOAUTH,investment progress monitoring
+69,10.1109/jiot.2023.3321308,B_noauth,Crossref,2024,PACTA: An IoT Data Privacy Regulation Compliance Scheme Using TEE and Blockchain,yes,E:NOAUTH,privacy compliance; no authentication scheme
+70,10.1016/j.frl.2022.103610,B_noauth,Crossref,2023,Optimal mining in proof-of-work blockchain protocols,yes,E:NOAUTH,PoW mining economics
+71,10.1007/s44443-026-00995-x,C_noiot,Crossref,2026,Blockchain-enabled multi-layer multi-factor authentication framework for secure financial service access,yes,E:OFFSCOPE,"financial MFA with audit ledger, not IoT"
+72,10.3390/app13021028,C_noiot,Crossref,2023,"Integrity and Privacy-Aware, Patient-Centric Health Record Access Control Framework Using a Blockchain",yes,E:NOAUTH,health record access control; no authentication
+73,10.17485/ijst/v19i41.1340,C_noiot,Crossref,2026,Blockchain Powered Spatio-Temporal Deep Learning for Decentralized Digital Identity Management,yes,E:OFFSCOPE,"digital identity, driver licence, not IoT"
+74,10.30953/bhty.v6.264,B_noauth,Crossref,2023,Three Reasons Why Blockchain Adoption in Healthcare is a Success in Africa and LATAM,yes,E:NOAUTH,session abstract healthcare adoption
+75,10.18848/2327-7912/cgp/a385,A_nobc,Crossref,2026,The Black Monster Identity Framework,yes,E:OFFSCOPE,literary studies
+76,10.25176/rfmh.v24i1.5900,C_noiot,Crossref,2024,Blockchain technology applied in medicine: a systematic review,yes,E:REVIEW,systematic review
+77,10.36040/jati.v10i2.17278,D_other,Crossref,2026,DESENTRALISASI SISTEM KEAMANAN IOT RUMAH PINTAR BERBASIS BLOCKCHAIN,yes,E:NOAUTH,CCTV storage integrity; no authentication
+78,10.1016/j.dcan.2022.10.006,A_nobc,Crossref,2024,Artificial intelligence in physiological characteristics recognition for internet of things authentication,yes,E:REVIEW,"literature review, no blockchain"
+79,10.1109/access.2024.3462969,B_noauth,Crossref,2024,Measurement and Analysis of Blockchain Peers,yes,E:NOAUTH,peer measurement study
+80,10.1016/j.intfin.2023.101933,B_noauth,Crossref,2024,Blockchain technology and international countertrade,no,E:NOAUTH,no abstract; countertrade
+81,10.54327/set2025/v5.i1.222,C_noiot,Crossref,2025,An Overview on Blockchain-based Social Media,yes,E:REVIEW,overview review
+82,10.5958/0975-6922.2024.00013.6,C_noiot,Crossref,2024,Blockchain technology: Transforming academic libraries,yes,E:REVIEW,review of libraries
+83,10.22363/2312-8313-2024-11-4-453-459,B_noauth,Crossref,2024,Improving migration policy mechanisms using blockchain technologies,no,E:NOAUTH,no abstract; migration policy
+84,10.1109/tvt.2022.3215811,B_noauth,Crossref,2023,Blockchain-Assisted Personalized Car Insurance With Privacy Preservation and Fraud Resistance,yes,E:NOAUTH,car insurance privacy; no authentication
+85,10.22214/ijraset.2026.80978,C_noiot,Crossref,2026,Venere: Blockchain-Based Escrow Protocol for Luxury Resale,yes,E:NOAUTH,escrow protocol
+86,10.1080/10253866.2021.2019026,B_noauth,Crossref,2022,Blockchain and art market: resistance or adoption?,yes,E:NOAUTH,art market interviews
+87,10.22214/ijraset.2026.80672,D_other,Crossref,2026,Blockchain-Based Healthcare Data Interoperability Platform,yes,E:NOAUTH,health data interoperability access control
+88,10.1146/annurev-genet-011626-020247,A_nobc,Crossref,2026,The CENtral Identity Crisis: Maintaining Centromere Identity in the Male Germline,yes,E:OFFSCOPE,cell biology
+89,10.37239/0869-4400-2024-21-8-185-188,C_noiot,Crossref,2024,Prospects of Blockchain Use in Intellectual Property,yes,E:NOAUTH,IP law blockchain
+90,10.30574/ijsra.2026.21.1.1901,D_other,Crossref,2026,HYBRID BLOCKCHAIN ARCHITECTURE FOR SMART CITY APPLICATIONS,yes,E:NOAUTH,ABAC access control; no authentication
+91,10.36948/ijfmr.2025.v07i02.40465,C_noiot,Crossref,2025,Challenges In Implementing Blockchain For IP Protection,yes,E:NOAUTH,IP legal analysis
+92,10.1109/tii.2021.3097759,A_nobc,Crossref,2022,Lightweight Privacy and Confidentiality Preserving Anonymous Authentication Scheme for WBANs,yes,E:NOBC,"WBAN anonymous authentication, no blockchain"
+93,10.68012/air.v1i1.119,C_noiot,Crossref,2026,A Quantitative Analysis of Blockchain-based Data Breach Prevention,yes,E:NOAUTH,audit log integrity
+94,10.57019/jmv.1623586,C_noiot,Crossref,2025,RBFT: Resilience-Oriented Blockchain Consensus Protocol,yes,E:NOAUTH,"consensus protocol, no authentication"
+95,10.1186/s40494-021-00643-9,C_noiot,Crossref,2022,Cultural heritage preservation by using blockchain technologies,yes,E:NOAUTH,cultural heritage architecture
+96,10.9756/iajir/v11i1/iajir1101,A_nobc,Crossref,2024,Image Based Authentication Using Zero-Knowledge Protocol,no,E:NOBC,"no abstract; ZKP image authentication, no blockchain"
+97,10.69591/jcai.2.1.4,B_noauth,Crossref,2024,Decentralized AI: Leveraging Blockchain for Data Privacy,no,E:NOAUTH,no abstract; decentralized AI privacy
+98,10.63345/sjaibt.v2.i2.204,C_noiot,Crossref,2025,Blockchain Use in Open-Access Academic Publishing,yes,E:NOAUTH,open access publishing survey
+99,10.48175/ijarsct-7845,D_other,Crossref,2023,"A Review of Blockchain-Based Supply Chain Management: Applications, Challenges and Research Opportunities",yes,E:REVIEW,review
+100,10.56726/irjmets93598,C_noiot,Crossref,2026,Blockchain based Certificate verification,yes,E:OFFSCOPE,"certificate verification, not IoT"
+101,10.1108/jgoss-09-2021-0076,C_noiot,Crossref,2022,Applications of blockchain in government education sector: a comprehensive review and future research potentials,yes,E:REVIEW,review
+102,10.1587/transinf.2025edp7061,B_noauth,Crossref,2026,Efficient Token Exchange Scheme among Different Blockchain Ledgers,yes,E:NOAUTH,token exchange auction
+103,10.1016/j.energy.2021.122713,B_noauth,Crossref,2022,Decentralized blockchain-based peer-to-peer energy-backed token trading for active prosumers,no,E:NOAUTH,no abstract; energy token trading
+104,10.33969/j-nana.2026.060204,B_noauth,Crossref,2026,A Survey on Blockchain Scalability Technologies,yes,E:REVIEW,survey
+105,10.1109/tnse.2021.3068340,B_noauth,Crossref,2022,Resource Pricing and Allocation in MEC Enabled Blockchain Systems: An A3C Deep Reinforcement Learning Approach,yes,E:NOAUTH,resource pricing mining
+106,10.4018/ijisp.295868,B_noauth,Crossref,2022,Securing Cloud Virtual Machine Image Using Ethereum Blockchain,yes,E:NOAUTH,VM image security tracking
+107,10.59022/ijlp.529,C_noiot,Crossref,2026,Blockchain Technology and a New Legal Paradigm Towards the  Future of Diplomatic Authentication,yes,E:OFFSCOPE,"legal diplomatic authentication, not IoT"
+108,10.1504/eg.2026.157762,A_nobc,Crossref,2026,Enhancing Türkiye's electronic identity through lessons from a European cross-border identity initiative,no,E:NOBC,"no abstract; eID, no blockchain shown"
+109,10.24042/ijpmi.v18i2.28866,A_nobc,Crossref,2025,"Space, Identity, and Religion",yes,E:OFFSCOPE,history religion
+110,10.1109/tpds.2022.3217036,B_noauth,Crossref,2023,Blockchain-Based P2P Content Delivery With Monetary Incentivization and Fairness Guarantee,yes,E:NOAUTH,content delivery fairness

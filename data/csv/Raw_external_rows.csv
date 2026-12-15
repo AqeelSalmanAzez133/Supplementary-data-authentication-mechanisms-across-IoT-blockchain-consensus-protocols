@@ -1,0 +1,247 @@
+source,query_year,year,type,doi,venue,title
+DOAJ,2022,2022,article,10.3390/en15166010,Energies,Tailored Blockchain Applications for the Natural Gas Industry: The Case Study of SOCAR
+DOAJ,2022,2022,article,10.1016/j.eij.2022.02.005,Egyptian Informatics Journal,Hierarchical blockchain structure for node authentication in IoT networks
+DOAJ,2022,2022,article,10.15439/2022R17,Annals of computer science and information systems,Proof-of-Miner-Clustering-Authentication Consensus Method of Blockchain for IoT Networks
+DOAJ,2022,2022,article,10.26599/TST.2021.9010065,Tsinghua Science and Technology,Distributed Consensus for Blockchains in Internet-of-Things Networks
+DOAJ,2023,2023,article,10.3390/s23084046,Sensors,DIdM-EIoTD: Distributed Identity Management for Edge Internet of Things (IoT) Devices
+DOAJ,2023,2023,article,10.1109/ACCESS.2023.3325056,IEEE Access,A Decentralized Resource Allocation in Edge Computing for Secure IoT Environments
+DOAJ,2023,2023,article,10.1016/j.jksuci.2023.01.011,Journal of King Saud University: Computer and Information Sciences,Efficient hybrid centralized and blockchain-based authentication architecture for heterogeneous IoT systems
+DOAJ,2023,2023,article,10.3390/s23136132,Sensors,Blockchain and Machine Learning Inspired Secure Smart Home Communication Network
+DOAJ,2023,2023,article,10.3389/fbloc.2023.1194883,Frontiers in Blockchain,EasyChain: an IoT-friendly blockchain for robust and energy-efficient authentication
+DOAJ,2023,2023,article,10.3390/s23031570,Sensors,Massive Data Storage Solution for IoT Devices Using Blockchain Technologies
+Crossref,2022,2022,book-chapter,10.1201/9781003188247-3,Blockchain for IoT,A Review on Blockchain-Based Device Authentication Schemes for IoT
+Crossref,2022,2022,book-chapter,10.1201/9781003188247-8,Blockchain for IoT,An ML-Driven SDN Agent for Blockchain-Based Data Authentication for IoT Network
+Crossref,2022,2022,proceedings-article,10.1109/ccnc49033.2022.9700534,IEEE CCNC,Blockchain-based Device Identity Management with Consensus Authentication for IoT Devices
+Crossref,2022,2022,book-chapter,10.1201/9781003203957-3,Blockchain,The Study of Consensus Algorithms in Blockchain
+Crossref,2022,2022,book-chapter,10.1201/9781003282914-5,Blockchain for Industry 4.0,Problems with the implementation of blockchain technology for decentralized IoT authentication
+Crossref,2022,2022,book-chapter,10.4018/978-1-6684-7132-6.ch011,Research Anthology on Convergence of Blockchain IoT and Security,A Reliable Hybrid Blockchain-Based Authentication System for IoT Network
+Crossref,2022,2022,proceedings-article,10.1109/aiiot54504.2022.9817349,IEEE AIIoT,Towards A Lightweight Identity Management and Secure Authentication for IoT Using Blockchain
+Crossref,2022,2022,posted-content,10.21203/rs.3.rs-1996550/v1,,Blockchain-assisted authentication and key agreement scheme for IoT based Healthcare System
+Crossref,2022,2022,proceedings-article,10.15439/2022r17,FedCSIS/RICE,Proof-of-Miner-Clustering-Authentication Consensus Method of Blockchain for IoT Networks
+Crossref,2022,2022,proceedings-article,10.1109/icibt52874.2022.9807709,IEEE ICIBT,A Framework Using Useful Work for Transient Committee Selections in Blockchain Consensus
+Crossref,2022,2022,proceedings-article,10.1109/blockchain55522.2022.00058,IEEE Blockchain,Public Blockchain-based Lightweight Anonymous Authentication Platform Using Zk-SNARKs for Low-power IoT Devices
+Crossref,2022,2022,book-chapter,10.1007/978-3-031-25506-9_5,Blockchain for Cybersecurity in Cyber-Physical Systems,Blockchain-Based Authentication in IoT Environments: A Survey
+Crossref,2022,2022,posted-content,10.2139/ssrn.4070402,,Rvc: An Reputation and Voting Based Blockchain Consensus Mechanism for Edge Computing-Enabled Iot Systems
+Crossref,2022,2022,book-chapter,10.1201/9781003231332-7,Applications of Blockchain and Big IoT Systems,Blockchain-Based Authentication and Trust Computation Security Solution for Internet of Vehicles (IoV)
+Crossref,2022,2022,proceedings-article,10.1109/esci53509.2022.9758239,IEEE ESCI,Lightweight Modified Consensus Approach in IoT Blockchain
+Crossref,2022,2022,book-chapter,10.4018/978-1-6684-7132-6.ch051,Research Anthology on Convergence of Blockchain IoT and Security,Optimization of Consensus Mechanism for IoT Blockchain
+Crossref,2022,2022,proceedings-article,10.1109/icbds53701.2022.9935920,IEEE ICBDS,Security in IP-Based IoT Node and Device Authentication
+Crossref,2022,2022,journal-article,10.2139/ssrn.4149706,SSRN,Lightweight Blockchain-Based Remote User Authentication for Fog-Enabled Iot Deployment
+Crossref,2022,2022,proceedings-article,10.1109/iccsi55536.2022.9970603,IEEE ICCSI,Blockchain-Based Lightweight Authentication Protocol for IoT-Enabled Smart Agriculture
+Crossref,2022,2022,journal-article,10.48175/ijarsct-2294,IJARSCT,A Blockchain Based Decentralized Authentication System for Management of IoT Traffic
+Crossref,2022,2022,journal-article,10.1049/icp.2022.0398,IET Conference Proceedings,Authentication in IoT devices using blockchain technology: A review
+Crossref,2022,2022,journal-article,10.3390/su14095200,Sustainability,Trusted Blockchain-Driven IoT Security Consensus Mechanism
+Crossref,2022,2022,journal-article,10.47992/ijmts.2581.6012.0244,IJMTS,Distributed Authentication Using Blockchain for Protected Communication in Cloud Based IoT Platform
+Crossref,2022,2022,book-chapter,10.1007/978-3-030-89546-4_14,Blockchain Applications in the Smart Era,Multifactor IoT Authentication System for Smart Homes Using Visual Cryptography Digital Memory and Blockchain Technologies
+Crossref,2022,2022,journal-article,10.2139/ssrn.3999127,SSRN,Hdpoa: Honesty-Based Distributed Proof of Authority Via Scalable Work Consensus Protocol for Iot-Blockchain Applications
+Crossref,2022,2022,journal-article,10.5013/ijssst.a.23.02.06,"Int. J. Simulation: Systems, Science & Technology",Proof of Position: A Lightweight Consensus Mechanism for IoT Oriented Blockchain
+Crossref,2022,2022,proceedings-article,10.1109/icsess54813.2022.9930157,IEEE ICSESS,Cross-Domain Authentication Scheme for IoT Devices Based on BlockChain
+DOAJ,2024,2024,article,10.3390/s24072279,Sensors,Blockchain Based Decentralized and Proactive Caching Strategy in Mobile Edge Computing Environment
+DOAJ,2024,2024,article,10.21917/ijct.2024.0482,ICTACT Journal on Communication Technology,FOG ENABLED PRIVATE BLOCKCHAIN-BASED IDENTITY AUTHENTICATION SCHEME FOR OIL AND GAS FIELD MONITORING
+DOAJ,2024,2024,article,10.1109/ACCESS.2024.3468473,IEEE Access,Handover-Authentication Scheme for Internet of Vehicles (IoV) Using Blockchain and Hybrid Computing
+DOAJ,2024,2024,article,10.1109/ACCESS.2024.3487217,IEEE Access,Security Risk and Breach Detection Approach Based Blockchain for Medical Applications
+DOAJ,2024,2024,article,10.1016/j.bcra.2023.100174,Blockchain: Research and Applications,Towards a lightweight security framework using blockchain and machine learning
+DOAJ,2025,2025,article,10.11896/jsjkx.240100184,Jisuanji kexue,Blockchain-based Highly Trusted Query Verification Scheme for Streaming Data
+DOAJ,2025,2025,article,10.3390/s25216622,Sensors,Blockchain-Integrated Secure Authentication Framework for Smart Grid IoT Using Energy-Aware Consensus Mechanisms
+DOAJ,2025,2025,article,10.3390/computation13040098,Computation,Blockchain-Enhanced Security for 5G Edge Computing in IoT
+DOAJ,2025,2025,article,10.1109/ACCESS.2025.3532800,IEEE Access,Optimizing Security in IoT Ecosystems Using Hybrid Artificial Intelligence and Blockchain Models: A Scalable and Efficient Approach for Threat Detection
+DOAJ,2025,2025,article,10.26636/jtit.2025.4.2194,Journal of Telecommunications and Information Technology,Blockchain-implied Architecture for Secure and Energy Efficient Processing of IoT Data in Pervasive WSNs
+DOAJ,2025,2025,article,10.3390/s25226867,Sensors,Lightweight ECC-Based Self-Healing Federated Learning Framework for Secure IIoT Networks
+DOAJ,2025,2025,article,10.1038/s41598-025-00337-3,Scientific Reports,A secure and trustworthy blockchain-assisted edge computing architecture for industrial internet of things
+DOAJ,2025,2025,article,10.1109/ACCESS.2025.3551261,IEEE Access,Lightweight Blockchain for Authentication and Authorization in Resource-Constrained IoT Networks
+DOAJ,2025,2025,article,10.15276/opu.2.72.2025.14,Trudy Odesskogo Politehnicheskogo Universiteta,Using blockchain technology to improve security in the distributed internet of things
+DOAJ,2025,2025,article,10.7717/peerj-cs.2926,PeerJ Computer Science,"RiceChain-Plus: an enhanced framework for blockchain-based rice supply chain systems-ensuring security, privacy, and efficiency"
+DOAJ,2025,2025,article,,工程科学与技术,Research Framework and Anticipated Results of Key Technologies for Distributed Certificate-less Network Identity Systems
+DOAJ,2025,2025,article,10.1049/tje2.70119,The Journal of Engineering,Scalable Consensus Algorithm and Storage in Decentralized Blockchain (SCSB) For Heterogeneous Internet of Things (IoT) Systems
+DOAJ,2025,2025,article,10.1016/j.prime.2025.100961,e-Prime,Towards a robust data privacy framework for IoT based health monitoring system
+DOAJ,2025,2025,article,10.37385/jaets.v7i1.6325,Journal of Applied Engineering and Technological Science,Blockchain Framework for Secure IoT Operations in Military Applications: Integrating LoRaWAN and Helium Network
+DOAJ,2025,2025,article,10.1038/s41598-025-33206-0,Scientific Reports,Semantic decentralized authentication for IoT-based e-learning using Hedera Hashgraph and Knowledge Graphs
+DOAJ,2025,2025,article,10.1038/s41598-025-96002-w,Scientific Reports,A secure end-to-end communication framework for cooperative IoT networks using hybrid blockchain system
+Crossref,2023,2023,book-chapter,10.1201/9781003371380-21,Intelligent Data Analytics IoT and Blockchain,Various Elements of Analysis of Authentication Schemes for IoT devices
+Crossref,2023,2023,journal-article,10.36676/sjmbt.v1i1.10,Scientific Journal of Metaverse and Blockchain Technologies,Integration of IoT and Blockchain for user Authentication
+Crossref,2023,2023,journal-article,10.3390/electronics12040867,Electronics,Authentication-Chains: Blockchain-Inspired Lightweight Authentication Protocol for IoT Networks
+Crossref,2023,2023,journal-article,10.3389/fbloc.2023.1194883,Frontiers in Blockchain,EasyChain: an IoT-friendly blockchain for robust and energy-efficient authentication
+Crossref,2023,2023,journal-article,10.35741/issn.0258-2724.58.4.56,Journal of Southwest Jiaotong University,BLOCKCHAIN AUTHENTICATION ACCESS CONTROL FRAMEWORK TO SECURE IOT DEVICES IN SMART CITIES
+Crossref,2023,2023,book-chapter,10.1201/9781003371380-10,Intelligent Data Analytics IoT and Blockchain,Source Authentication of Videos Shared on Social Media
+Crossref,2023,2023,book-chapter,10.1201/9781003336624-12,Hybridization of Blockchain and Cloud Computing,Consensus Mechanism of Blockchain for Industrial Internet of Things (IIoT)
+Crossref,2023,2023,proceedings-article,10.1109/icaisc58445.2023.10200432,IEEE ICAISC,A Blockchain-enabled Authentication Scheme for IoT Cybersecurity Infrastructure
+Crossref,2023,2023,proceedings-article,10.1109/esci56872.2023.10099933,IEEE ESCI,Blockchain-IoT based device authentication protocol for Healthcare Multimedia
+Crossref,2023,2023,proceedings-article,10.1109/aibthings58340.2023.10292449,IEEE AIBThings,Towards Robust Consensus for Intelligent Decision-making in IoT Blockchain Networks
+Crossref,2023,2023,proceedings-article,10.1145/3651655.3651659,ACM ICBTA,Blockchain for IoT Scenarios: Lightweight Three-Tier Architecture with GH-PBFT Consensus
+Crossref,2023,2023,journal-article,10.3390/s23031371,Sensors,Elliptic Curve-Based Query Authentication Protocol for IoT Devices Aided by Blockchain
+Crossref,2023,2023,proceedings-article,10.1109/iscc58397.2023.10217960,IEEE ISCC,IBAM: IPFS and Blockchain based Authentication for MQTT protocol in IoT
+Crossref,2023,2023,posted-content,10.2139/ssrn.4402928,,Blockchain-Based Group Signature for Secure Authentication of Iot Systems in Smart Home Environments
+Crossref,2023,2023,proceedings-article,10.1109/i3cs58314.2023.10127386,IEEE I3CS,A Blockchain-Assisted Authentication for SDN-IoT Network Using Smart Contract
+Crossref,2023,2023,proceedings-article,10.1109/icbctis59921.2023.00009,IEEE ICBCTIS,Split-Chain based Efficient Blockchain-Assisted Cross-Domain Authentication for IoT
+Crossref,2023,2023,proceedings-article,10.1109/esci56872.2023.10100031,IEEE ESCI,Optimization of a Consensus Protocol in Blockchain-IoT Convergence
+Crossref,2023,2023,posted-content,10.2139/ssrn.4355848,,Dscot: An Nft-Based Blockchain Architecture for the Authentication of Iot-Based Smart Devices in Smart Cities
+Crossref,2023,2023,journal-article,10.1016/j.adhoc.2023.103162,Ad Hoc Networks,Consensus-based mutual authentication scheme for Industrial IoT
+Crossref,2023,2023,proceedings-article,10.1109/iciscois56541.2023.10100388,IEEE ICISCoIS,Evolution of Consensus Algorithms in Blockchain Technology
+Crossref,2023,2023,journal-article,10.3390/s23156769,Sensors,Microcontroller-Based PUF for Identity Authentication and Tamper Resistance of Blockchain-Compliant IoT Devices
+Crossref,2023,2023,journal-article,10.3390/electronics12173721,Electronics,Enabling a Secure IoT Environment Using a Blockchain-Based Local-Global Consensus Manager
+Crossref,2023,2023,proceedings-article,10.1109/icccn58024.2023.10230124,IEEE ICCCN,Secure and Cost Effective IoT Authentication and Data Storage Framework using Blockchain NFT
+Crossref,2023,2023,book-chapter,10.1007/978-3-031-33083-4_2,The Economics of Blockchain Consensus,The Value of Blockchain Consensus
+Crossref,2023,2023,journal-article,10.1007/s11042-023-17607-9,Multimedia Tools and Applications,Blockchain based authentication and access control protocol for IoT
+Crossref,2023,2023,proceedings-article,10.1063/5.0150469,AIP Conference Proceedings,Secure authentication protocol-based blockchain in IoT platform for health care monitoring using DKHMAC proof of work
+Crossref,2023,2023,proceedings-article,10.1109/honet59747.2023.10374800,IEEE HONET,A Blockchain-Based Lightweight Secure Authentication and Trust Assessment Framework for IoT Devices in Fog Computing
+Crossref,2023,2023,proceedings-article,10.1109/compsac57700.2023.00088,IEEE COMPSAC,Privacy Protection Federated Learning Framework Based on Blockchain and Committee Consensus in IoT Devices
+Crossref,2023,2023,proceedings-article,10.3390/cmsf2023006009,CMSF 2023,The Criteria for Adapting a Blockchain Consensus Algorithm to IoT Networks
+Crossref,2023,2023,proceedings-article,10.1109/incet57972.2023.10170622,IEEE INCET,An Effective Counterfeit Medicine Authentication System Using Blockchain and IoT
+Crossref,2023,2023,proceedings-article,10.1109/bdicn58493.2023.00068,IEEE BDICN,DT-PBFT: A Double-Layer Group Consensus Algorithm of Credibility for IoT Blockchain
+Crossref,2023,2023,journal-article,10.1002/spy2.319,Security and Privacy,Blockchain-based authentication and secure communication in IoT networks
+Crossref,2023,2023,proceedings-article,10.1109/pais60821.2023.10322026,IEEE PAIS,Enhancing Security and Authentication in IoT-based Energy Internet using Post-Quantum Blockchain
+Crossref,2023,2023,proceedings-article,10.1109/tencon58879.2023.10322432,IEEE TENCON,Blockchain-based Authentication Mechanism for Edge Devices in Fog-enabled IoT Networks
+Crossref,2023,2023,journal-article,10.1007/s11227-023-05649-7,The Journal of Supercomputing,Agent-based blockchain model for robust authentication and authorization in IoT-based healthcare systems
+Crossref,2023,2023,journal-article,10.26634/jcom.11.1.19380,i-manager's Journal on Computer Science,Secure authentication protocol for IoT applications based on blockchain technology
+Crossref,2023,2023,proceedings-article,10.47330/cbc.2023.junc8079,IoT Blockchain and Smart Environments,Revolutionizing MiC lifecycle using AI BIM-enabled Blockchain & IoT Technologies
+Crossref,2023,2023,proceedings-article,10.47330/cbc.2023.vyin6961,IoT Blockchain and Smart Environments,Predictive Maintenance for Built Heritage: Integrating Blockchain IoT and Digital Twins
+Crossref,2023,2023,proceedings-article,10.1109/iitcee57236.2023.10090882,IEEE IITCEE,Designing Blockchain Based Consensus Mechanism for Smart Healthcare IoT
+Crossref,2023,2023,journal-article,10.1504/ijguc.2023.10062463,Int. J. Grid and Utility Computing,Optimisation method of IoT financial data transmission efficiency based on consensus algorithm of blockchain technology
+Crossref,2024,2024,proceedings-article,10.5121/csit.2024.142407,Big Data IOT and Blockchain Trends 2025,Scalable Consensus for Blockchain Networks
+Crossref,2024,2024,proceedings-article,10.5220/0012764800003767,SECRYPT 2024,"Securing Patient Data in IoT Devices: A Blockchain-NFT Approach for Privacy, Security, and Authentication"
+Crossref,2024,2024,book-chapter,10.71443/9788197933653-08,Secured Blockchain and IoT Connected Devices through Decentralized Trust and Enhanced Data Integrity,Identity and Access Management in IoT Utilizing Blockchain for Secure Device Authentication and Control
+Crossref,2024,2024,journal-article,10.1109/jiot.2024.3420719,IEEE Internet of Things Journal,An Efficient Consensus Algorithm for Blockchain-Based Cross-Domain Authentication in Bandwidth-Constrained Wide-Area IoT Networks
+Crossref,2024,2024,book-chapter,10.71443/9788197933653-09,Secured Blockchain and IoT Connected Devices through Decentralized Trust and Enhanced Data Integrity,Consensus Protocols in Blockchain Exploring Their Impact on Securing IoT Data Transactions
+Crossref,2024,2024,book-chapter,10.2174/9789815196290124010019,Blockchain and IoT based Smart Healthcare Systems,Authentication Techniques for Human Monitoring in Closed Environment
+Crossref,2024,2024,proceedings-article,10.1109/iscs61804.2024.10581316,IEEE ISCS,Authentication in Blockchain-Based IoT Devices: A Review
+Crossref,2024,2024,proceedings-article,10.5121/csit.2024.140507,Networks Blockchain and Internet of Things,Accurate and Efficient Security Authentication of IoT Devices using Machine Learning Algorithms
+Crossref,2024,2024,proceedings-article,10.1109/gccit63234.2024.10862083,IEEE GCCIT,Blockchain-Enhanced Data Integrity and Authentication in WSN-IoT Systems
+Crossref,2024,2024,journal-article,10.22399/ijcesen.417,IJCESEN,Blockchain-Enhanced Multi-Factor Authentication for Securing IoT Children's Toys
+Crossref,2024,2024,journal-article,10.3390/s24113575,Sensors,Two-Layered Multi-Factor Authentication Using Decentralized Blockchain in an IoT Environment
+Crossref,2024,2024,proceedings-article,10.1109/wf-iot62078.2024.10811126,IEEE WF-IoT,A Blockchain-based Dual Identity Management and Authentication Framework for IoT Networks
+Crossref,2024,2024,journal-article,10.70135/seejph.vi.2610,South Eastern European Journal of Public Health,Privacy Preserving Authentication of IoT and Blockchain-Enabled Supply Chain Management
+Crossref,2024,2024,proceedings-article,10.1109/gccit63234.2024.10862105,IEEE GCCIT,Enhancing Data Integrity and Authentication in WSN-IoT Systems using Blockchain Technology
+Crossref,2024,2024,journal-article,10.1016/j.comnet.2024.110353,Computer Networks,Blockchain-enabled authentication framework for Maritime Transportation System empowered by 6G-IoT
+Crossref,2024,2024,proceedings-article,10.1109/i2ct61223.2024.10543758,IEEE I2CT,Blockchain-based Edge Device Authentication Mechanism in SDN-enabled IoT Networks
+Crossref,2024,2024,journal-article,10.1007/s10586-024-04565-6,Cluster Computing,An authentication mechanism based on blockchain for IoT environment
+Crossref,2024,2024,journal-article,10.1109/access.2024.3450313,IEEE Access,Blockchain-Enhanced Zero Knowledge Proof-Based Privacy-Preserving Mutual Authentication for IoT Networks
+Crossref,2024,2024,journal-article,10.4108/eetiot.6565,EAI Endorsed Transactions on IoT,Proof-of-resource: A resource-efficient consensus mechanism for IoT devices in blockchain networks
+Crossref,2024,2024,journal-article,10.1109/access.2024.3349955,IEEE Access,A Novel Distributed Authentication of Blockchain Technology Integration in IoT Services
+Crossref,2024,2024,journal-article,10.1016/j.comcom.2024.04.019,Computer Communications,Lightweight blockchain-based remote user authentication for fog-enabled IoT deployment
+Crossref,2024,2024,proceedings-article,10.1109/i-smac61858.2024.10714694,IEEE I-SMAC,Decentralized Consensus Protocol for Securing IoT Networks Using Blockchain Technology
+Crossref,2024,2024,journal-article,10.1007/s11219-024-09691-3,Software Quality Journal,FVF-BIoT: a formal verification framework for blockchain-based IoT authentication
+Crossref,2024,2024,proceedings-article,10.1109/icbctis64495.2024.00037,IEEE ICBCTIS,Improved PBFT Consensus Algorithm Based on Reputation Value for IoT
+Crossref,2024,2024,proceedings-article,10.1109/innocomp63224.2024.00037,IEEE INNOCOMP,Utilizing Consensus Mechanisms in Blockchain and IoT Edge Networks to Enhance Healthcare System
+Crossref,2024,2024,proceedings-article,10.1109/globecom52923.2024.10901220,IEEE GLOBECOM,Accelerating PBFT in IoT blockchain applications by overlapping consensus rounds
+Crossref,2024,2024,proceedings-article,10.1145/3708622.3708625,ACM ICBTA,Blockchain-based access control dynamic key authentication protocol in IoT
+Crossref,2024,2024,proceedings-article,10.1109/pais62114.2024.10541147,IEEE PAIS,Authentication scheme based on blockchain and Proof-of-Work for IoT
+Crossref,2024,2024,proceedings-article,10.1109/icdscnc62492.2024.10939434,IEEE ICDSCNC,Enhanced Proof of Authentication(E-PoA) Consensus Blockchain-Based Secured Health Care Data Transmission in Internet of Things
+Crossref,2024,2024,journal-article,10.1016/j.future.2024.07.048,Future Generation Computer Systems,PoAh 2.0: AI-empowered dynamic authentication based adaptive blockchain consensus for IoMT-edge workflow
+Crossref,2025,2025,journal-article,10.3390/s25216622,Sensors,Blockchain-Integrated Secure Authentication Framework for Smart Grid IoT Using Energy-Aware Consensus Mechanisms
+Crossref,2025,2025,journal-article,10.1007/s44227-025-00074-z,Int. J. Networked and Distributed Computing,Consensus-Driven Blockchain Authentication for Resilient Healthcare IoT Applications
+Crossref,2025,2025,proceedings-article,10.5220/0014943300005024,ICCCSS 2025,Quantum-Resilient Lightweight Blockchain Consensus Protocol for Ultra-Low Latency IoT Networks
+Crossref,2025,2025,journal-article,10.1016/j.compeleceng.2025.110303,Computers and Electrical Engineering,Ensure authentication and confidentiality in blockchain-based IoT with cryptanalysis and machine learning in 6G-enabled heterogeneous IoT-Blockchain
+Crossref,2025,2025,journal-article,10.4108/eetiot.9520,EAI Endorsed Transactions on IoT,Blockchain-Assisted Authentication and Energy-Efficient Clustering Framework for Secure IoT Communication
+Crossref,2025,2025,proceedings-article,10.1109/bcca66705.2025.11229590,IEEE BCCA,SSI-Enabled Authentication and Enhanced Metadata Search in Blockchain-based Decentralized IoT Data Platforms
+Crossref,2025,2025,journal-article,10.22266/ijies2025.0229.13,Int. J. Intelligent Engineering and Systems,ChaoticPUFChain-IoT: PUF-based Authentication with Chaotic Maps for Blockchain-Enhanced IoT
+Crossref,2025,2025,proceedings-article,10.1109/wf-iot64238.2025.11270641,IEEE WF-IoT,Consensus based High Consistency Ledger Pruning for DAG-based IoT Blockchain
+Crossref,2025,2025,journal-article,10.1007/s10586-025-05120-7,Cluster Computing,SDIdA-IoT: self-sovereign digital identification and authentication framework for IoT devices using blockchain
+Crossref,2025,2025,journal-article,10.59628/jast.v3i6.1751,Sana'a University Journal of Applied Sciences and Technology,"A Real-Time Hybrid Consensus Framework for IoT Blockchain Networks Using Validator Reputation, Markov Modeling, and Priority Queueing"
+Crossref,2025,2025,journal-article,10.46610/aibtia.2025.v04i03.004,Advancement of IoT in Blockchain Technology and its Applications,Tamper-Proof Product Authentication Using Blockchain and Smart Contracts
+Crossref,2025,2025,proceedings-article,10.1109/icicnis66685.2025.11315832,IEEE ICICNIS,Authentication and Access Control in Fog-IoT Enabled Framework based on Blockchain Technology: A Survey
+Crossref,2025,2025,proceedings-article,10.1109/icct-pacific63901.2025.11012797,IEEE ICCT-Pacific,Enhanced Privacy Setup for Blockchain-Enable IoT Devices Using Multi-Factor Authentication
+Crossref,2025,2025,journal-article,10.7753/ijcatr1212.1020,Int. J. Computer Applications Technology and Research,Blockchain-Based Secure Authentication Framework for Decentralized Internet-of-Things (IoT) Devices in Smart Grid Network Infrastructures
+Crossref,2025,2025,journal-article,10.65477/ijrems.v1.i1.03,Int. J. Research in Engineering and Management Sciences,Enhancing IoT Security with Blockchain Technology: A Scalable Solution for Device Authentication
+Crossref,2025,2025,journal-article,10.12732/ijam.v38i9s.820,Int. J. Applied Mathematics,A NOVEL FRAMEWORK FOR SCALABLE IOT AUTHENTICATION USING BLOCKCHAIN AND FOG NODES ENHANCED WITH AI DATASETS
+Crossref,2025,2025,proceedings-article,10.1117/12.3083403,AIPDL 2025,Optimization algorithm of fuzzy extractor in IoT blockchain identity authentication system
+Crossref,2025,2025,proceedings-article,10.1109/ciotsc67482.2025.11413127,IEEE CIoTSC,Optimizing Scalable Storage for Blockchain-Based IoT Cross-Domain Authentication
+Crossref,2025,2025,journal-article,10.4108/eetiot.10249,EAI Endorsed Transactions on IoT,A Quantitative Framework for the Selection of Hybrid Consensus Mechanisms in Blockchain-IoT Systems
+Crossref,2025,2025,proceedings-article,10.1109/sgee68429.2025.11385622,IEEE SGEE,ChainAuth-PQ: A Blockchain-Assisted SM2-LAC Authentication Protocol for Electric Power IoT
+Crossref,2025,2025,journal-article,10.1007/s10586-025-05327-8,Cluster Computing,Blockchain-enabled decentralized lightweight authentication scheme with dynamic difficulty adjustment using ECC for IoT networks
+Crossref,2025,2025,journal-article,10.1007/s11761-025-00483-6,Service Oriented Computing and Applications,Multi-tiered authentication framework for enhanced security in cloud and IoT systems with blockchain
+Crossref,2025,2025,journal-article,10.18280/ijsse.151215,Int. J. Safety and Security Engineering,A Blockchain-Biometric Lightweight Mutual Authentication Protocol for IoT Security
+Crossref,2025,2025,journal-article,10.70917/ijcisim-2025-0316,IJCISIM,Blockchain-based IoT device identity authentication and data traceability
+Crossref,2025,2025,proceedings-article,10.1063/5.0246318,AIP Conference Proceedings (IIRA 4.0),A graphical password authentication using blockchain
+Crossref,2025,2025,proceedings-article,10.1109/iccmso67468.2025.00034,IEEE ICCMSO,Quantum-Resilient Blockchain-Integrated Covert Authentication for UAV Networks with AI-Driven Consensus Mechanism
+Crossref,2025,2025,journal-article,10.58414/scientifictemper.2025.16.2.02,The Scientific Temper,Enhancing IoT blockchain scalability through the eepos consensus algorithm
+Crossref,2025,2025,journal-article,10.3390/app151910557,Applied Sciences,Enhancing IoT-LLN Security with IbiboRPLChain Solution: A Blockchain-Based Authentication Method
+Crossref,2025,2025,proceedings-article,10.1109/icoici65217.2025.11254574,IEEE ICoICI,Blockchain-Assisted Secure IoT Transmission using Homomorphic Encryption and Distributed Consensus
+Crossref,2025,2025,proceedings-article,10.1109/gcaiot68269.2025.11275556,IEEE GCAIoT,A Hybrid Blockchain-Backed Authentication Framework for Resilient and Lightweight IoT over MQTT
+Crossref,2025,2025,journal-article,10.1016/j.comnet.2025.111241,Computer Networks,A blockchain-based medical IoT authentication scheme resistant to combined attacks
+Crossref,2025,2025,proceedings-article,10.1109/iccist67338.2025.11438760,IEEE ICCIST,A Lightweight Blockchain-Integrated Mutual Authentication Scheme for Secure IoT Communications
+Crossref,2026,2026,book-chapter,10.1201/9781003646464-15,Blockchain-Enabled Digital Security Solutions,Blockchain-enabled device authentication protocols for 5G-integrated IoT ecosystems
+Crossref,2026,2026,journal-article,10.20935/acadeng8288,Academia Engineering,Lightweight consensus for blockchain–IoT in smart cities: hierarchical framework
+Crossref,2026,2026,journal-article,10.64643/ijirtv13i1-204541-459,Int. J. Innovative Research in Technology,Blockchain-Powered Authentication Protocol for Next-Generation IoT Systems
+Crossref,2026,2026,posted-content,10.2139/ssrn.7228103,,HybridTrust: PUF-Rooted Hierarchical Blockchain with Layered Zero-Knowledge Proofs for Scalable IoT Device Authentication
+Crossref,2026,2026,book-chapter,10.1016/b978-0-44-327726-9.00020-4,Smart City Computational Paradigms,DIdA-IoT: digital identification and authentication framework for access management of IoT devices using blockchain
+Crossref,2026,2026,proceedings-article,10.1109/icosics70095.2026.11746746,IEEE ICOSICS,"Blockchain-Enabled Authentication and Pre-Authentication for Internet of Medical Things (Iomt): Taxonomy, Benchmarking, Challenges, and Future Directions"
+Crossref,2026,2026,journal-article,10.1016/j.adhoc.2026.104507,Ad Hoc Networks,Cluster-based efficient consensus: A performance-driven approach to blockchain consensus in IoT networks
+Crossref,2026,2026,journal-article,10.3389/fbloc.2026.1938993,Frontiers in Blockchain,Blockchain-assisted trust-aware authentication in industrial IoT using transformer learning
+Crossref,2026,2026,proceedings-article,10.1109/icosics70095.2026.11746788,IEEE ICOSICS,A Comprehensive Review of Blockchain-Based Access Control and Authentication Mechanisms in IoT-Assisted Smart Healthcare Systems
+Crossref,2026,2026,journal-article,10.3390/iot7020035,IoT,Privacy-Preserving Emergency Vehicle Authentication Scheme Using Zero-Knowledge Proofs and Blockchain
+Crossref,2026,2026,proceedings-article,10.1109/ccic68129.2026.11485959,IEEE CCIC,Scalable and Low-Power Blockchain-Based Authentication Framework for Heterogeneous IoT Systems
+Crossref,2026,2026,journal-article,10.1049/blc2.70038,IET Blockchain,Improved Consensus Protocol for IoT Trust Management Systems
+Crossref,2026,2026,posted-content,10.21203/rs.3.rs-11065975/v1,,Proof of Trust (PoT): A Blockchain-Based Operational Trust Consensus for Sensitive IoT Ecosystems
+Crossref,2026,2026,journal-article,10.1049/blc2.70060,IET Blockchain,PTW-EAS: A Privacy-Preserving Trust-Weighted Emergency Aware Consensus Protocol With Adaptive Sharding and Zero Knowledge Proof Authentication for Permissioned Healthcare Blockchains
+Crossref,2026,2026,proceedings-article,10.1109/icoin68469.2026.11480630,IEEE ICOIN,Adaptive Blockchain Consensus for Military UAV Data Transfer Authentication
+Crossref,2026,2026,journal-article,10.1504/ijbc.2026.10078044,Int. J. Blockchains and Cryptocurrencies,Blockchain for IoT security: securing firmware updates and device authentication
+Crossref,2026,2026,journal-article,10.1049/blc2.70050,IET Blockchain,Why No Consensus on Consensus? A Deep Dive Into Blockchain Consensus Protocols
+Crossref,2026,2026,journal-article,10.3390/telecom7030064,Telecom,Lightweight Dual Blockchain Authentication for 6G-Enabled IoT Environments
+Crossref,2026,2026,posted-content,10.21203/rs.3.rs-11000228/v1,,"Zero-Trust, Zero-Knowledge: A Lightweight Blockchain and Federated Learning Framework for Privacy-Preserving IoT Device Authentication"
+Crossref,2026,2026,journal-article,10.17559/tv-20251015003068,Tehnicki vjesnik,Adaptive PoA-DAG Consensus Mechanism for Scalable and Energy-Efficient IoT Blockchain Networks
+Crossref,2026,2026,book-chapter,10.1201/9781042046928-57,Recent Advances in Multidisciplinary Engineering,Blockchain-Enabled Decentralized Authentication and Secure Communication for IoT Systems
+Crossref,2026,2026,journal-article,10.65521/ijacte.v15i2.3309,Int. J. Advanced Computer Theory and Engineering,Trust-Aware Intelligent IoT Systems with Blockchain-Based Authentication
+Crossref,2026,2026,journal-article,10.1007/s42979-026-04964-z,SN Computer Science,Enhancing User Authentication in IoT Using Blockchain-Based Self Sovereign Identity
+Crossref,2026,2026,journal-article,10.3390/electronics15122714,Electronics,A Secure and Lightweight Authentication and Key Agreement Protocol for Blockchain-Assisted IoT Collaboration Environments
+Crossref,2026,2026,proceedings-article,10.1109/icc59461.2026.11586908,IEEE ICC 2026,PoLBFT: A Hybrid PBFT-PoL Blockchain Consensus Algorithm for Securing IoT Networks
+Crossref,2026,2026,journal-article,10.53365/nrfhh.2932,Natural Resources for Human Health,Secure Medical Authentication for IoT-Enabled Healthcare Using Hybrid Deep Learning and Blockchain-Based Audit Logging
+Crossref,2026,2026,journal-article,10.59543/jidmis.v3.946,J. Intelligent Decision Making and Information Science,Blockchain-Backed Traceable Authentication of Randomized MAC Addresses in Cyber-Physical IoT Networks
+Crossref,2026,2026,journal-article,10.55041/ijsrem64993,IJSREM,BLOCKCHAIN-ENABLED IOT DEVICE FOR LIGHTWEIGHT MESSAGE AUTHENTICATION IN INDUSTRIAL APPLICATION
+Crossref,2026,2026,journal-article,10.3390/fi18090463,Future Internet,"Blockchain-Assisted Authentication, Authorization, and Audit for MQTT-Based Smart-City IoT"
+Crossref,2026,2026,proceedings-article,10.1109/icc59461.2026.11586918,IEEE ICC 2026,LBFT: A Low-latency Blockchain and Fabric-based Trust Scheme for Efficient IoT Cross-Domain Authentication
+Crossref,2026,2026,journal-article,10.3390/iot7020045,IoT,A Decision Support Framework for Consensus Protocol Selection for Blockchain-Based IoT Networks
+Crossref,2026,2026,journal-article,10.1038/s41598-026-78327-2,Scientific Reports,"BSIDM: secure IoT data management using blockchain, AW-DAG consensus, and HABE encryption"
+Crossref,2026,2026,proceedings-article,10.1109/sin71704.2026.11797404,IEEE SIN,Priority-Aware Consensus Scheduling for Secure Federated Learning in Blockchain-Enabled IoT Networks
+Crossref,2026,2026,book-chapter,10.1201/9788743809050-17,Blockchain and AI Amalgamation for IoT Applications Beyond 5G,Exploration of Conditional Privacy Preserving and Authentication Protocols for Internet of Vehicles
+DOAJ,2026,2026,article,10.1038/s41598-026-40765-3,Scientific Reports,A hybrid blockchain based deep learning model for multivector attack detection in internet of things enabled healthcare systems
+DOAJ,2026,2026,article,10.1038/s41598-026-52193-4,Scientific Reports,RiceBlock-0.2: secured precision rice farming framework using blockchain technology
+DOAJ,2026,2026,article,10.1038/s41598-026-50169-y,Scientific Reports,Energy efficient cyber-physical control of renewable microgrids using edge-AI enabled IoT and secure blockchain coordination
+DOAJ,2026,2026,article,10.5935/jetia.v12i60.3620,ITEGAM-JETIA,Blockchain-Driven Transformer-Based Intrusion Detection and Access Control System (BDL-IDACS)
+DOAJ,2026,2026,article,10.12133/j.smartag.SA202507019,Smart Agriculture,Vegetable IoT Blockchain Anti Counterfeiting Traceability System Based on PQ-ECIES
+DOAJ,2026,2026,article,10.1051/itmconf/20268604003,ITM Web of Conferences,Towards Self-Adaptive Blockchain Security: An AI-Driven Framework for Resilient IoT Networks
+DOAJ,2026,2026,article,10.1109/OJCOMS.2026.3667693,IEEE Open Journal of the Communications Society,TAWB-SFL: Trust-Aware Blockchain-Orchestrated Split Federated Learning for Intrusion Detection in 6G Healthcare IoT
+DOAJ,2026,2026,article,10.1038/s41598-026-41771-1,Scientific Reports,Cloud assisted blockchain-enabled split federated learning framework for security and privacy-preserving of IoMT in healthcare 5.0
+DOAJ,2026,2026,article,10.1016/j.aej.2026.01.043,Alexandria Engineering Journal,A resource provision method for UAV-assisted edge computing based on improved DPoS consensus mechanism
+DOAJ,2026,2026,article,10.3389/frai.2026.1919907,Frontiers in Artificial Intelligence,AI-enabled medchain framework for secure healthcare data management
+DOAJ,2026,2026,article,10.1007/s10791-026-10034-y,Discover Computing,Adaptive blockchain framework for reliable authentication and preservation of digital forensic evidence
+DOAJ,2026,2026,article,10.1038/s41598-026-71684-y,Scientific Reports,Blockchain-assisted IoT-based smart electric vehicle network for secure data sharing and authentication
+Crossref,2022,2022,book-chapter,10.1007/978-1-4842-8179-6_5,Blockchain Consensus,Blockchain Consensus
+Crossref,2022,2022,book-chapter,10.1007/978-1-4842-8179-6_3,Blockchain Consensus,Distributed Consensus
+Crossref,2022,2022,book-chapter,10.1007/978-1-4842-8179-6_4,Blockchain Consensus,Blockchain
+Crossref,2022,2022,book-chapter,10.1007/978-1-4842-8179-6_7,Blockchain Consensus,Classical Consensus
+Crossref,2022,2022,book-chapter,10.1007/978-1-4842-8179-6_9,Blockchain Consensus,Quantum Consensus
+Crossref,2022,2022,book-chapter,10.1007/978-1-4842-8179-6_8,Blockchain Consensus,Blockchain Age Protocols
+Crossref,2022,2022,book,10.1007/978-1-4842-8179-6,,Blockchain Consensus (book)
+Crossref,2022,2022,book-chapter,10.1201/9781003203957-14,Blockchain,Cryptographic and Consensus Techniques Supporting Privacy and Security Management of Cryptocurrency Transactions
+Crossref,2022,2022,book-chapter,10.1201/9781003188247-4,Blockchain for IoT,Integration of Blockchain to IoT
+Crossref,2022,2022,book-chapter,10.1007/978-1-4842-8179-6_1,Blockchain Consensus,Introduction (Blockchain Consensus)
+Crossref,2022,2022,book-chapter,10.1007/978-981-19-6290-5_5,Predictive Data Security using AI,Blockchain-Based Secure E-voting System Using Aadhaar Authentication
+Crossref,2022,2022,book-chapter,10.1007/978-1-4842-8179-6_2,Blockchain Consensus,Cryptography (Blockchain Consensus)
+Crossref,2022,2022,book-chapter,10.1007/978-1-4842-8179-6_10,Blockchain Consensus,Conclusion (Blockchain Consensus)
+Crossref,2024,2024,posted-content,10.32920/26871439,,Efficient Consensus Architectures for Blockchain-Based IoT Systems
+Crossref,2024,2024,posted-content,10.32920/26871439.v1,,Efficient Consensus Architectures for Blockchain-Based IoT Systems
+Crossref,2024,2024,posted-content,10.22541/au.173210446.67966051/v1,,IoTSecChain: Advancing IoT Network Communications with PBFT Consensus and ECC Authentication
+Crossref,2024,2024,posted-content,10.22541/au.171668819.94496032/v1,,Secure and Efficient IoT Data Exchange: A Multilayer Authentication System with Blockchain
+Crossref,2024,2024,posted-content,10.14293/p2199-8442.1.sop-.pzhxlc.v1,,Comparison of Blockchain and Authenticated key agreement in IOT authentication
+Crossref,2024,2024,posted-content,10.2139/ssrn.4856231,,"PUF, Multi-Signature and Ascon Based Authentication Protocol for IOT Devices Using Blockchain"
+Crossref,2024,2024,posted-content,10.21203/rs.3.rs-5301694/v1,,Advancing Robotic Swarms with Blockchain Technology: A Dynamic Two-Factor Authentication Consensus Framework
+Crossref,2024,2024,posted-content,10.22541/au.172114405.55979581/v1,,Blockchain Assisted Secure Authentication Protocol for Aerial Surveillance in IoT based Smart Agriculture
+Crossref,2024,2024,posted-content,10.22541/au.170663514.49171896/v1,,"A Transformative Shift Towards Blockchain-based IoT Environments: Consensus, Smart Contracts, and Future Directions"
+Crossref,2024,2024,posted-content,10.21203/rs.3.rs-3850266/v1,,A Scalable Blockchain-based Framework for Efficient IoT Data Management Using Lightweight Consensus
+Crossref,2025,2025,posted-content,10.21203/rs.3.rs-6099263/v1,,Secure IOT Framework: Blockchain Authentication and Intrusion Detection
+Crossref,2025,2025,posted-content,10.21203/rs.3.rs-8177213/v1,,A novel robust decentralized consensus protocol for secure blockchain-enabled IoT applications
+Crossref,2025,2025,posted-content,10.20944/preprints202509.0130.v1,,Enhancing IoT-LLN Security with IbiboRPLChain Solution: A Blockchain-Based Authentication Method
+Crossref,2025,2025,posted-content,10.21203/rs.3.rs-5219539/v1,,Blockchain based authentication scheme for secure Internet of Things (IoT) data storage
+Crossref,2025,2025,book-chapter,10.4018/979-8-3373-0300-0.ch002,"Energy-Efficient Deep Learning Approaches in IoT, Fog, and Green Blockchain Revolution",Green Blockchain
+Crossref,2025,2025,proceedings-article,10.1109/icuis67429.2025.11380497,IEEE ICUIS,A Lightweight and Scalable Blockchain Authentication Scheme for IoT Mesh Environments
+Crossref,2025,2025,proceedings-article,10.1109/icces67310.2025.11337039,IEEE ICCES,Towards a Scalable Merkle-Assisted Blockchain Authentication Scheme for IoT Mesh Networks
+Crossref,2026,2026,journal-article,10.1007/s44227-026-00108-0,Int. J. Networked and Distributed Computing,Consensus-Based Lightweight Authentication for Blockchain-Integrated IoT Supply Chains Management
+Crossref+DOAJ,2026,2026,journal-article,10.1038/s41598-026-47192-4,Scientific Reports,A secure and scalable blockchain-assisted authentication framework for decentralized IoT data management
+Crossref+DOAJ,2026,2026,journal-article,10.1038/s41598-026-66050-x,Scientific Reports,A federated learning-enhanced sharded blockchain framework for privacy-enhanced authentication in IoT E-learning systems
+Crossref,2026,2026,journal-article,10.22214/ijraset.2026.78963,IJRASET,Lightweight Blockchain Architecture for Authentication and Authorization in Resource-Constrained IoT Networks
+Crossref,2026,2026,journal-article,10.1504/ijbc.2026.153900,Int. J. Blockchains and Cryptocurrencies,Blockchain for IoT security: securing firmware updates and device authentication (duplicate record)
+DOAJ,2026,2026,article,10.7307/ptt.v38i3.1129,Promet (Zagreb),Blockchain-Enhanced Security Framework for Industrial IoT with ChaCha20-Poly1305 Encryption and Zero Knowledge Proof
+DOAJ,2026,2026,article,10.1007/s10791-026-10382-9,Discover Computing,Post-quantum zero-knowledge blockchain-enabled for federated IoT security
+DOAJ,2026,2026,article,10.1109/access.2026.3713264,IEEE Access,A Hardware-Rooted Blockchain Security Framework for IoT With PUF-Based Authentication
+DOAJ,2026,2026,article,10.1038/s41598-026-70427-3,Scientific Reports,Post quantum federated authentication framework with FALCON threshold signatures and zero knowledge verification
+DOAJ,2026,2026,article,10.1007/s43926-026-00351-5,Discover Internet of Things,A trust-aware blockchain framework with deception-based edge nodes for secure and scalable IoT healthcare systems

@@ -1,0 +1,19 @@
+round,database,endpoint,query_term_groups_filters,date_range,records_retrieved,new_vs_earlier_log,note,date_accessed
+2 (broader),OpenAlex tier A,https://api.openalex.org/works,title_and_abstract.search: blockchain term group AND authentication/identity term group AND IoT/device term group AND consensus term; filter publication_year=YYYY for 2022-2026,2022-2026,700,,all hits retrieved,2026-12-07
+2 (broader),OpenAlex tier B,https://api.openalex.org/works,"same blockchain, authentication and IoT term groups without the consensus term; an authentication/identity term required in the title",2022-2026,1399,1331,union of tiers A and B = 1912; 581 already in the first round,2026-12-07
+2 (broader),IEEE Xplore,"https://ieeexplore.ieee.org/rest/search (site search request, built-in browser)","keyword query on blockchain, authentication and IoT terms; ranges 2022-2026",2022-2026,1111,617,"409 with a blockchain term in the title/abstract text, 208 without (kept for the automatic rule)",2026-12-07
+2 (broader),Crossref,https://api.crossref.org/works,"query.title='blockchain authentication' and 'blockchain identity'; type journal-article; one query per year; top 1,000 relevance-ranked per query",2022-2026,10000,7469,"per-query cap reached (10 queries x 1,000)",2026-12-07
+2 (broader),OpenAIRE,OpenAIRE search API,keywords 'blockchain authentication IoT'; accepted 2022-2026; all hits retrieved,2022-2026,1329,753,,2026-12-07
+2 (broader),DOAJ,https://doaj.org/api/search/articles,article search on blockchain authentication terms; year 2022-2026,2022-2026,164,7,,2026-12-07
+1 (first),OpenAlex,https://api.openalex.org/works,title_and_abstract.search: blockchain authentication consensus IoT; publication_year=YYYY,2022-2026,456,,"by year: 2022: 38, 2023: 49, 2024: 63, 2025: 149, 2026: 157",2026-12-07
+1 (first),DOAJ + Crossref,DOAJ/Crossref APIs,blockchain authentication consensus IoT; Crossref first 40 relevance-ranked per year,2022-2026,246,,"DOAJ 48, Crossref 196, both 2",2026-12-07
+1 (first),IEEE Xplore,site search request,blockchain authentication consensus IoT; 2022-2026,2022-2026,362,226,158 removed at title stage,2026-12-07
+1 (first),Semantic Scholar,Graph API bulk search,blockchain authentication consensus IoT; year 2022-2026,2022-2026,288,14,,2026-12-07
+1 (first),DBLP,https://dblp.org/search/publ/api,"blockchain authentication consensus iot, one query per year",2022-2026,4,0,titles and venues only,2026-12-07
+1 (first),Google Scholar,results pages (built-in browser),blockchain authentication consensus IoT; first 20 results per year,2022-2026,100,53,relevance-ranked sample only,2026-12-07
+not searched,Scopus,,,,0,,institutional sign-in required; not circumvented,2026-12-07
+not searched,Web of Science,,,,0,,sign-in required; not circumvented,2026-12-07
+not searched,ACM Digital Library,,,,0,,bot check / HTTP 403; not circumvented,2026-12-07
+not searched,SpringerLink,,,,0,,bot check or access denied; not circumvented,2026-12-07
+not searched,ScienceDirect,,,,0,,bot check or access denied; not circumvented,2026-12-07
+not searched,"BASE, CORE, Lens",,,,0,,not queried in this round,2026-12-07

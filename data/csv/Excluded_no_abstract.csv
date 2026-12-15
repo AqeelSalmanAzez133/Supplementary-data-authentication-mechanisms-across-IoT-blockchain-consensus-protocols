@@ -1,0 +1,325 @@
+record_id,year,type,title,source
+EXT:10.1007/s10586-022-03722-z,2022,article,"A blockchain scheme for authentication, data sharing and nonrepudiation to secure internet of wireless sensor things",Google Scholar
+EXT:10.1016/j.comcom.2021.11.023,2022,article,Blockchain-based group key agreement protocol for vehicular ad hoc networks,Crossref
+EXT:10.1016/j.csi.2021.103567,2022,article,Private blockchain-envisioned drones-assisted authentication scheme in IoT-enabled agricultural environment,Crossref
+EXT:S2:e3459ec6,2022,article,Securing IoT devices using Blockchain,Semantic Scholar
+V2:X:X483,2022,article,Decentralized blockchain based authentication for secure data sharing in Cloud-IoT.,OpenAIRE
+W3200062340,2022,book-chapter,A Secure and Scalable IoT Consensus Protocol,OpenAlex
+W3200663194,2022,conference-paper,A Resource-Blockchain Framework for Safeguarding IoT,OpenAlex
+W4205426993,2022,article,Provably secure blockchain privacy-preserving smart contract centric dynamic group key agreement for large WSN,OpenAlex-B
+W4206955099,2022,article,A Blockchain-Based User Identity Authentication Method for 5G,OpenAlex-B
+W4210362383,2022,article,SG-PBFT: A secure and highly efficient distributed blockchain PBFT consensus algorithm for intelligent Internet of vehicles,OpenAlex
+W4210818245,2022,article,Lightweight-Blockchain for Secured Wireless Sensor Networks: Energy Consumption of MAC Address-Based Proof-of-Authentication,OpenAlex-B
+W4213088922,2022,article,BIPP: Blockchain-Based Identity Privacy Protection Scheme in Internet of Vehicles for Remote Anonymous Communication,OpenAlex-B
+W4214584700,2022,article,Identity Management in Internet of Things with Blockchain,OpenAlex-B
+W4220700942,2022,conference-paper,Proof of Good Service Based on DAGs-To-Blockchain for IoT Applications,OpenAlex
+W4220869444,2022,article,DAG blockchain-based lightweight authentication and authorization scheme for IoT devices,OpenAlex-B
+W4221096765,2022,article,Zone of trust: blockchain assisted IoT authentication to support cross-communication between bubbles of trusted IoTs,OpenAlex-B
+W4225875560,2022,article,Towards Convergence of Blockchain and Self-sovereign Identity for Privacy-Preserving Secure Federated Learning,OpenAlex-B
+W4226019507,2022,book-chapter,Multifactor IoT Authentication System for Smart Homes Using Visual Cryptography Digital Memory and Blockchain Technologies,Crossref
+W4226532862,2022,article,Hardware-Accelerated Blockchain-Based Authentication for the Internet of Things,OpenAlex-B
+W4283715296,2022,article,Blockchain-based authentication for IIoT devices with PUF,OpenAlex-B
+W4283833173,2022,article,A secure three-factor authentication scheme for IoT environments,OpenAlex-B
+W4284963830,2022,article,A Formally Validated Authentication Algorithm for Secure Message Forwarding in Smart Home Networks,OpenAlex-B
+W4285155701,2022,article,An IoT Authentication Framework for Urban Infrastructure Security Using Blockchain and Deep Learning,OpenAlex-B
+W4285158043,2022,article,Authentication model and trust management for secured internet of things enabled smart grid using blockchain framework,OpenAlex-B
+W4285168840,2022,article,An Automatized Identity and Access Management System for IoT Combining Self-Sovereign Identity and Smart Contracts,OpenAlex-B
+W4285288732,2022,article,One Time Password-Based Two Channel Authentication Mechanism Using Blockchain,OpenAlex-B
+W4286587746,2022,article,A Blockchain-Based Authentication Scheme for 5G-Enabled IoT,OpenAlex-B
+W4287511828,2022,article,Efficient sharing of privacy-preserving sensing data on consortium blockchain via group key agreement,OpenAlex-B
+W4289209722,2022,article,A Decentralised Blockchain-Based Secure Authentication Scheme for IoT Devices,OpenAlex-B
+W4296101599,2022,article,Smart contract and IPFS-based trustworthy secure data storage and device authentication scheme in fog computing environment,OpenAlex-B
+W4296160079,2022,article,Design Flaws and Cryptanalysis of a Lightweight Mutual Authentication Protocol for V2V Communication in Internet of Vehicles,OpenAlex-B
+W4296410691,2022,article,A unique secure multimodal biometrics-based user anonymous authenticated key management protocol (SMUAAKAP) based on block chain mechanism for generic HIoTNs,OpenAlex-B
+W4296772527,2022,article,A blockchain-based conditional privacy-preserving authentication scheme for edge computing services,OpenAlex-B
+W4296962504,2022,article,Trusty authentication of devices using blockchain-cloud of things (B-CoT) for fulfilling commercial services,OpenAlex-B
+W4297088059,2022,article,Decentralized authentication and access control protocol for blockchain-based e-health systems,OpenAlex-B
+W4297311441,2022,article,IoT and Blockchain-Based Method for Device Identity Verification,OpenAlex-B
+W4300860518,2022,article,Blockchain-based Intrusion Detection System of IoT urban data with device authentication against DDoS attacks,OpenAlex-B
+W4303684813,2022,article,A blockchain assisted multi-gateway authentication scheme for IIoT based on group,OpenAlex
+W4307419931,2022,article,Design of secured blockchain based decentralized authentication protocol for sensor networks with auditing and accountability,OpenAlex-B
+W4308749891,2022,article,Industrial IoT with Secure Authentication Mechanism Through Blockchain Technology,OpenAlex-B
+W4311762951,2022,article,Sec-edge: Trusted blockchain system for enabling the identification and authentication of edge based 5G networks,OpenAlex-B
+W4311923930,2022,article,User authentication of industrial internet of things (IIoT) through Blockchain,OpenAlex-B
+W4311987955,2022,article,A secure blockchain-enabled vehicle identity management framework for intelligent transportation systems,OpenAlex-B
+W4312277324,2022,article,AP-HBSG: Authentication Protocol for Heterogeneous Blockchain-Based Smart Grid Environment,OpenAlex-B
+W4312669417,2022,article,A Distributed Authentication Mechanism Based on the Transmission Characteristics of WiFi6,OpenAlex-B
+W4312828347,2022,article,PUFchain 3.0: Hardware-Assisted Distributed Ledger for Robust Authentication in the Internet of Medical Things,OpenAlex-B
+W4312890482,2022,article,bisAUTH: A Blockchain-Inspired Secure Authentication Protocol for IoT Nodes,OpenAlex-B
+W4313166834,2022,article,Consortium Blockchain Based Anonymous and Trusted Authentication Mechanism for IoT,OpenAlex-B
+W4313263662,2022,article,When blockchain meets IoT: a comparison of the performance of communication protocols in a decentralized identity solution for IoT using blockchain,OpenAlex-B
+EXT:10.1016/j.compeleceng.2023.108703,2023,article,Secure authentication and privacy-preserving blockchain for industrial internet of things,Google Scholar
+EXT:10.1016/j.matpr.2021.03.083,2023,article,Self-sovereign identity for healthcare using blockchain,Crossref
+W4313594100,2023,article,Secure Internet of Things (IoT) using a novel Brooks Iyengar quantum Byzantine Agreement-centered blockchain Networking (BIQBA-BCN) model in smart healthcare,OpenAlex
+W4319593209,2023,article,BP-AKAA: Blockchain-enforced Privacy-preserving Authentication and Key Agreement and Access Control for IIoT,OpenAlex-B
+W4319837853,2023,article,A hybrid blockchain-based identity authentication scheme for Mobile Crowd Sensing,OpenAlex-B
+W4320473151,2023,article,Blockchain-based group authentication scheme for 6G communication network,OpenAlex-B
+W4322626618,2023,article,Ultra-lightweight blockchain-enabled RFID authentication protocol for supply chain in the domain of 5G mobile edge computing,OpenAlex-B
+W4323044063,2023,article,An in-situ authentication with privacy preservation scheme for accident response in Internet of Vehicles,OpenAlex-B
+W4324284844,2023,article,A Blockchain Based Authentication Mechanism for IoT in Agriculture 4.0,OpenAlex-B
+W4360943395,2023,article,Consensus-based mutual authentication scheme for Industrial IoT,Crossref
+W4360971873,2023,article,Secure Authentication in IoT Based Healthcare Management Environment Using Integrated Fog Computing Enabled Blockchain System,OpenAlex-B
+W4361283971,2023,article,BEPHAP: A Blockchain-based Efficient Privacy-Preserving Handover Authentication Protocol with key agreement for Internet of Vehicles,OpenAlex-B
+W4362605766,2023,article,Fog-enabled private blockchain-based identity authentication scheme for smart home,OpenAlex-B
+W4366433451,2023,article,Blockchain-Driven Hybrid Model for IoT Authentication,OpenAlex-B
+W4367459926,2023,article,A Cross-Domain Authentication Scheme Based Master-Slave Chain in Edge Computing,OpenAlex-B
+W4372342945,2023,article,A decentralized lightweight blockchain-based authentication mechanism for Internet of Vehicles,OpenAlex-B
+W4376140554,2023,article,Secure and Privacy-Preserving Framework for IoT-Enabled Smart Grid Environment,OpenAlex
+W4377081940,2023,article,Physical Unclonable Function and Smart Contract-Based Authentication Protocol for Medical Sensor Network,OpenAlex-B
+W4378419097,2023,article,Secure Mutual Authentication Scheme for IoT Smart Home Environment Using Biometric and Group Signature Verification Methods,OpenAlex-B
+W4378588416,2023,article,Secure Authentication of IoT Devices Using Upgradable Smart Contract and Fog-Blockchain Technology,OpenAlex-B
+W4379654607,2023,article,Ethereum’s Blockchain Network Mechanism for High-Performance Authentication and Efficient Block Creation,OpenAlex-B
+W4381301985,2023,article,Remote Authentication of IoT Devices Based Upon Fog Computing,OpenAlex-B
+W4383822375,2023,article,TFAS: two factor authentication scheme for blockchain enabled IoMT using PUF and fuzzy extractor,OpenAlex-B
+W4383888291,2023,article,A decentralized blockchain-based authentication scheme for cross-communication in IoT networks,OpenAlex
+W4385963121,2023,article,BPADTA: Blockchain-based privacy-preserving authentication scheme for digital twin empowered aerospace industry,OpenAlex-B
+W4385973201,2023,article,Enabling secure lightweight mobile Narrowband Internet of Things (NB-IoT) applications using blockchain,OpenAlex
+W4385977833,2023,article,Design of blockchain-based authentication and key agreement protocol for health data sharing in cooperative hospital network,OpenAlex-B
+W4386139752,2023,article,A security framework to enhance IoT device identity and data access through blockchain consensus model,OpenAlex
+W4386295749,2023,article,A blockchain-enabled privacy-preserving authentication management protocol for Internet of Medical Things,OpenAlex-B
+W4386927963,2023,article,A multilevel authentication-based blockchain powered medicine anti-counterfeiting for reliable IoT supply chain management,OpenAlex-B
+W4387167490,2023,article,Driving a key generation strategy with training-based optimization to provide safe and effective authentication using data sharing approach in IoT healthcare,OpenAlex-B
+W4387936967,2023,article,Enhanced secure and efficient mutual authentication protocol in IoT-based energy internet using blockchain,OpenAlex-B
+W4388024390,2023,article,Secure Internet of medical Things (IoMT) based on ECMQV-MAC authentication protocol and EKMC-SCP blockchain networking,OpenAlex
+W4388192948,2023,article,Agent-based blockchain model for robust authentication and authorization in IoT-based healthcare systems,Crossref
+W4388222966,2023,article,A Robust Remote User Authentication Scheme for Supply Chain Management Using Blockchain Technology,OpenAlex-B
+W4388626204,2023,article,A distributed message authentication scheme with reputation mechanism for Internet of Vehicles,OpenAlex-B
+W4388637307,2023,article,A blockchain-based security system with light cryptography for user authentication security,OpenAlex-B
+W4388683939,2023,article,Blockchain based authentication and access control protocol for IoT,Crossref
+W4388830395,2023,article,Security-Based Hook Curve Master Node Key Authentication (HC-MNKA) Using Shuffle Standard Padding Encryption Crypto Policy (S2PES),OpenAlex-B
+W4388933943,2023,article,Wiretap resisting and privacy preserving data exchange with physical layer security and blockchain based authentication in Internet of Vehicles,OpenAlex-B
+W4388966615,2023,article,Blockchain-Assisted Authentication and Key Agreement Protocol for Cloud-Edge Collaboration,OpenAlex-B
+W4389078401,2023,article,Ethereum blockchain-based three factor authentication and multi-contract access control for secure smart home environment in 5G networks,OpenAlex-B
+W4389492930,2023,article,Ensuring Data Security in the Context of IoT Forensics Evidence Preservation with Blockchain and Self-Sovereign Identities,OpenAlex-B
+W4389784791,2023,article,Fuzzy miner selection toward Blockchain-based secure communication using multifactor authentication,OpenAlex-B
+EXT:10.1007/s42979-024-03306-1,2024,article,Enhancing Privacy in VANET Cloud: A Blockchain-Powered Identity Authentication Framework,Crossref
+EXT:10.1016/j.adhoc.2023.103349,2024,article,An anonymous authentication scheme with conditional privacy-preserving for Vehicular Ad hoc Networks based on zero-knowledge proof and Blockchain,Crossref
+EXT:10.1016/j.comnet.2023.110133,2024,article,A smart contract-based robotic surgery authentication system for healthcare using 6G-Tactile Internet,Crossref
+EXT:10.1016/j.eswa.2023.121461,2024,article,D-BLAC: A dual blockchain-based decentralized architecture for authentication and communication in VANET,Crossref
+EXT:10.1016/j.future.2023.11.016,2024,article,Blockchain-assisted verifiable certificate-based searchable encryption against untrusted cloud server for Industrial Internet of Things,Crossref
+EXT:10.1016/j.iot.2024.101096,2024,article,FCA-VBN: Fog computing-based authentication scheme for 5G-assisted vehicular blockchain network,OpenAIRE
+EXT:10.1504/ijahuc.2024.10068514,2024,article,Know Your Device (KYD): a Blockchain-Based Self-sovereign Identity Management Framework for IoT Devices,Crossref
+W4390545833,2024,article,Cross-Chain Identity Authentication for BIoMT with Multi-chain Fusion Mode,OpenAlex-B
+W4391102857,2024,article,An anonymous authentication and secure data transmission scheme for the Internet of Things based on blockchain,OpenAlex-B
+W4391736265,2024,article,Managing Multiple Identities of IoT Devices Using Blockchain,OpenAlex-B
+W4391889896,2024,article,Intelligent One Step Authentication Using Machine Learning Model for Secure Interaction with Electronic Devices,OpenAlex-B
+W4391900624,2024,article,Evaluation Factors for Blockchain Identity Management Systems,OpenAlex-B
+W4392128094,2024,article,Blockchain-based cloud-fog collaborative smart home authentication scheme,OpenAlex-B
+W4392132672,2024,article,Two-Factor Authentication for Internet of Drones Using PUF and Blockchain,OpenAlex-B
+W4392306492,2024,article,An Anonymous Authentication Scheme with Low Overhead for Cross-Domain IoT,OpenAlex-B
+W4392884032,2024,conference-paper,AES-ECC and Blockchain in Optimizing the Security of Communication-Rich IoT,OpenAlex
+W4392902124,2024,article,Privacy-Preserving Cross-Domain Authentication in Internet of Things,OpenAlex-B
+W4392919079,2024,article,E3C: a tool for evaluating communication and computation costs in authentication and key exchange protocol,OpenAlex-B
+W4393204277,2024,article,Blockchain-enabled authentication framework for Maritime Transportation System empowered by 6G-IoT,Crossref
+W4393231506,2024,article,AMCB: Authenticated Medical Cyber-Physical Blockchain model,OpenAlex-B
+W4393949242,2024,article,BSAS: blockchain-based shareable authentication scheme for smart healthcare,OpenAlex-B
+W4394616068,2024,article,"IoT Identity Management Systems: The State-of-the-Art, Challenges and a Novel Architecture",OpenAlex-B
+W4394620931,2024,article,IoMT-BADT: A blockchain-envisioned secure architecture with a lightweight authentication scheme for the Digital Twin environment in the Internet of Medical Things,OpenAlex-B
+W4394680549,2024,article,Empowering Secure and Authenticated Multi-WSN Communication Through a Hybrid Blockchain Framework,OpenAlex-B
+W4394976967,2024,article,Lightweight Blockchain-Based Remote User Authentication for Fog-Enabled Iot Deployment,Crossref
+W4395007152,2024,article,A Password-Based Mutual Authenticated Key Exchange Scheme by Blockchain for WBAN,OpenAlex-B
+W4395014386,2024,article,CABC: A Cross-Domain Authentication Method Combining Blockchain with Certificateless Signature for IIoT,OpenAlex-B
+W4396866422,2024,article,Improved blockchain-based user authentication protocol with ring signature for internet of medical things,OpenAlex
+W4396951814,2024,article,AI-HybridChain: Picturized authentication and DRL based access control method with secure two fold revocation for ensuring cloud computing security,OpenAlex-B
+W4399117577,2024,article,IoEPM+: A secured and lightweight 6G-enabled pollution monitoring authentication framework using IoT and blockchain technology,OpenAlex-B
+W4399292266,2024,article,A novel blockchain-enabled zero-trust-based authentication scheme in power IoT environments,OpenAlex-B
+W4399561488,2024,article,COSIER: A comprehensive lightweight blockchain system for IoT networks,OpenAlex
+W4399709765,2024,article,DyPoA: enhanced PoA protocol with a dynamic set of validators for IoT,OpenAlex
+W4399728531,2024,article,A Secure Authentication Mechanism for IOT Devices Using Hyperledger Fabric,OpenAlex-B
+W4399753525,2024,article,A Bitcoin-Based Digital Identity Model for the Internet of Things,OpenAlex-B
+W4399964826,2024,article,An authentication mechanism based on blockchain for IoT environment,Crossref
+W4400003734,2024,article,On the Security of a Blockchain and PUF-Based Lightweight Authentication Protocol for Wireless Medical Sensor Networks,OpenAlex-B
+W4400302877,2024,article,Driving Training-Based Optimization-Enabled Key Generation Approach for Secure and Efficient Authentication with Data Sharing Approach in IoT Healthcare,OpenAlex-B
+W4400350356,2024,article,Lattice-based device-to-device authentication and key exchange protocol for IoT system,OpenAlex-B
+W4400380175,2024,article,BACP-IeFC: designing blockchain-based access control protocol in IoT-enabled fog computing environment,OpenAlex
+W4400852845,2024,article,An efficient chaotic MHT-PUF-based IoT device authentication with QPBFT for smart grid infrastructure,OpenAlex
+W4400855187,2024,article,FVF-BIoT: a formal verification framework for blockchain-based IoT authentication,Crossref
+W4400913636,2024,article,A smart contract-based 6G-enabled authentication scheme for securing Internet of Nano Medical Things network,OpenAlex-B
+W4401173300,2024,article,Authenticating IoT Devices Using Multimodal Biometric and Blockchain: A Personalised Healthcare Scenario,OpenAlex-B
+W4401852253,2024,article,A secure authentication framework for IoV based on blockchain and ensemble learning,OpenAlex-B
+W4401981568,2024,article,User-authenticated IoMT security model using blockchain authorization with data indexing and analysis,OpenAlex-B
+W4402090267,2024,article,A Lightweight Group Authentication Framework for Blockchain-Enabled IoT Network in Healthcare Systems,OpenAlex-B
+W4402357461,2024,article,LAA-D: Lightweight Authentication and Access Control Mechanism with Dual-Data Storage in Cloud-Internet of Things System Using Blockchain,OpenAlex-B
+W4402851915,2024,article,BeLAS: Blockchain-envisioned lightweight authentication scheme for securing eHealth records,OpenAlex-B
+W4403011353,2024,article,Trustworthy fog: A reputation-based consensus method for IoT with blockchain and fog computing,OpenAlex
+W4403434011,2024,article,A Secure and Fast Handover Authentication Scheme for 5G-Enabled IoT Using Blockchain Technology,OpenAlex-B
+W4403707401,2024,article,Blockchain-based fast handover authentication protocol for Internet of Vehicles in small industrial parks,OpenAlex-B
+W4403770124,2024,article,Physical unclonable functions and QKD-based authentication scheme for IoT devices using blockchain,OpenAlex-B
+W4403842039,2024,article,Internet of Things Applicable Authentication and Authorization Based on a Two-Layer Blockchain Approach,OpenAlex-B
+W4403886362,2024,article,Secure Identity Authentication Protocol Based on Blockchain in Smart Home,OpenAlex-B
+W4404117582,2024,article,A blockchain based secure authentication technique for ensuring user privacy in edge based smart city networks,OpenAlex-B
+W4404205136,2024,article,A consortium blockchain-edge enabled authentication scheme for underwater acoustic network (UAN),OpenAlex-B
+W4404753150,2024,conference-paper,Enabling Security in Healthcare IoT System Using Blockchain with Efficient Consensus Protocols and Smart Contracts,OpenAlex
+W4404917549,2024,article,A data sharing scheme based on blockchain for privacy protection certification of Internet of Vehicles,OpenAlex
+W4405793168,2024,article,Enhancing Metaverse Authentication: The Role of Zero-Knowledge Proofs and Sustainability,OpenAlex-B
+W4405817354,2024,article,Enhance IoT Security: A Blockchain and Chameleon Hashing-Based Scheme for Authentication,OpenAlex-B
+W4405856072,2024,article,Deep learning-based user authentication with hybrid encryption for secured blockchain-aided data storage and optimal task offloading in mobile edge computing,OpenAlex-B
+W4406966128,2024,article,Blockchain-Based IoT Security Framework for Critical Infrastructures,OpenAlex
+EXT:10.1007/s10586-025-05327-8,2025,article,Blockchain-enabled decentralized lightweight authentication scheme with dynamic difficulty adjustment using ECC for IoT networks,Crossref
+EXT:10.1007/s10586-025-05572-x,2025,article,"Provably secure, lightweight, privacy-preserving PUF-based authentication and key agreement scheme using blockchain technology for internet of drones in smart cities",Crossref
+EXT:10.1007/s10922-025-09960-x,2025,article,Securing and Ensuring the Confidentiality of Medical Data in the Era of Decentralized Technologies: A Blockchain and Self-Sovereign Identity-Based Approach,Crossref
+EXT:10.1007/s11227-025-07422-4,2025,article,Provably secure and lightweight authentication protocol using PUF and blockchain for smart grids,Crossref
+EXT:10.1007/s12083-025-02095-5,2025,article,A double-layer blockchain-assisted conditional privacy-preserving authentication and emergency reporting scheme for VANETs,Crossref
+EXT:10.1007/s12083-025-02109-2,2025,article,Blockchain assisted conditional privacy-preserving authentication scheme based on ring signcryption in VANETs,Crossref
+EXT:10.1007/s12083-025-02142-1,2025,article,A blockchain-based quantum-secure protocol for efficient V2I handover authentication in vehicular Ad-Hoc networks,Crossref
+EXT:10.1007/s12652-024-04880-1,2025,article,Secure and effective authentication for 5G networks (SEA-5G) using blockchain,Crossref
+EXT:10.1016/j.comcom.2025.108048,2025,article,DBVA: Double-layered blockchain architecture for enhanced security in VANET vehicular authentication,Crossref
+EXT:10.1016/j.comnet.2025.111492,2025,article,EUAV: An enhanced blockchain-based two-factor anonymous authentication key agreement protocol for UAV networks,Crossref
+EXT:10.1016/j.comnet.2025.111578,2025,article,A dual blockchain-based privacy-preserving authentication scheme for Vehicular Ad Hoc Networks,Crossref
+EXT:10.1016/j.compeleceng.2024.109947,2025,article,A secure and efficient authentication and key agreement protocol in blockchain-enabled VANETs,Crossref
+EXT:10.1016/j.csi.2025.103981,2025,article,Blockchain based lightweight authentication scheme for internet of things using lattice encryption algorithm,Google Scholar
+EXT:10.1016/j.future.2024.107530,2025,article,Blockchain-based conditional privacy-preserving authentication scheme using PUF for vehicular ad hoc networks,Crossref
+EXT:10.1016/j.iot.2025.101737,2025,article,PQ-BCDA: A post-quantum blockchain based cross-domain authentication scheme for Internet of Things,Crossref
+EXT:10.1016/j.jisa.2024.103922,2025,article,A novel blockchain-based anonymous roaming authentication scheme for VANET,Crossref
+EXT:10.1016/j.phycom.2025.102914,2025,article,Blockchain-assisted distributed lightweight anonymous two-way authentication protocol for UAV-UAV communication,Crossref
+EXT:10.1016/j.vehcom.2025.100976,2025,article,A privacy-enhanced authentication scheme for VANETs based on blockchain and zero-knowledge proof,Crossref
+EXT:10.1504/ijvics.2025.10074924,2025,article,Blockchain-based secure authentication protocol for vehicular ad-hoc networks,Crossref
+EXT:n035,2025,article,Research Framework and Anticipated Results of Key Technologies for Distributed Certificate-less Network Identity Systems,DOAJ
+W4405920706,2025,article,Self-Sovereign Identification of IoT Devices by Using Physically Unclonable Functions and Blockchain,OpenAlex-B
+W4406364262,2025,article,DBDAA: Dual blockchain and decentralized identifiers assisted anonymous authentication for building IoT,OpenAlex-B
+W4406862813,2025,article,Permissioned Blockchain-Based Multifactor Authentication Scheme for Internet of Things Devices Using Physical Unclonable Functions,OpenAlex-B
+W4407235604,2025,article,Efficient and provably secure framework for authenticating internet of medical things in smart hospitals,OpenAlex-B
+W4407364004,2025,article,Blockchain-based identity authentication and data interaction scheme for Industrial Internet of Things,OpenAlex-B
+W4407597333,2025,article,Designing secure blockchain-based authentication and key management mechanism for Internet of Drones applications,OpenAlex-B
+W4407599283,2025,article,Quantum-safe identity-based designated verifier signature for BIoMT,OpenAlex-B
+W4407631237,2025,article,An efficient privacy-preserving authentication scheme for internet of vehicles based on blockchain technology with hybrid adaptive network,OpenAlex-B
+W4407884542,2025,article,Behavioural Decentralized Biometrics-Based Trust Score Authentication (BDB-TSA) Scheme to Assess Device Legitimacy in IoT,OpenAlex-B
+W4407898444,2025,article,A Multi-key Authentication and Data-Sharing Model in Blockchain Networks,OpenAlex-B
+W4407917482,2025,article,Blockchain with Lightweight Encryption Model for Identity Management in Remote Health Care,OpenAlex-B
+W4408094870,2025,article,Enhancing IoT Security Through IOTA-Based Identity Management and Machine Learning,OpenAlex-B
+W4408237703,2025,article,"Decentralized Authentication and Data Security Scheme for IoMT Devices and Patients Using Blockchain, PUF and IPFS",OpenAlex-B
+W4408278933,2025,article,Proposing ZKP Scheme Based on the RSA Cryptosystem and Cryptographic Hash Function for IoT Devices Authentication in Smart Home Network,OpenAlex-B
+W4408287882,2025,article,A Verifiable Data Registry for Secure and Scalable Decentralised Identity Management in the IoT Context,OpenAlex-B
+W4408397279,2025,article,Verifiable decentralized identity-based meta-computing in Industrial Internet of Things (IIoT),OpenAlex-B
+W4408711683,2025,article,A distributed identity management and cross-domain authentication scheme for the Internet of Things,OpenAlex-B
+W4408920471,2025,article,A blockchain-based medical IoT authentication scheme resistant to combined attacks,Crossref
+W4409055373,2025,article,Decentralized Continuous Group Key Agreement for UAV Ad-Hoc Network,OpenAlex-B
+W4409106470,2025,article,Trust-based fog-blockchain model for scalable authentication in smart cities,OpenAlex
+W4409251090,2025,article,Ensure authentication and confidentiality in blockchain-based IoT with cryptanalysis and machine learning in 6G-enabled heterogeneous IoT-Blockchain,Crossref
+W4409372162,2025,article,Consortium Blockchain-Based Secure and Efficient Authentication Scheme for Smart Devices,OpenAlex-B
+W4409800592,2025,article,Enhancing user verification and data security scheme for fog computing using self sovereign identification,OpenAlex-B
+W4409804846,2025,article,Q-Auth: Decentralized and Quantum-Secure Authentication Protocol for Vehicular Networks,OpenAlex-B
+W4409816166,2025,article,Efficient and provably secure privacy-preserving two-factor authentication and key-agreement using blockchain and TEE for IoV environments,OpenAlex-B
+W4409886402,2025,article,ReCaLS-in-DLT: resilient consensus algorithm for leader selection in distributed ledger technology,OpenAlex
+W4410046685,2025,article,Authenticated integration of data science and IoT with Blockchain in IIoT environment,OpenAlex-B
+W4410090097,2025,article,BSCP-SG: Blockchain-enabled secure communication protocols for IoT-driven smart grid systems,OpenAlex
+W4410132363,2025,article,DAG Blockchain-Based PKI Authentication Fast Response Scheme,OpenAlex-B
+W4410200154,2025,article,LEBFL: Lightweight authentication and efficient consensus for blockchained federated learning in vehicle–road cooperation systems with AIoT,OpenAlex
+W4410201783,2025,article,AAMB: a cross-domain identity authentication scheme based on multilayered blockchains in IoMT,OpenAlex-B
+W4410263732,2025,article,Sharding Blockchain Application in Cross-Domain Authentication Management System,OpenAlex-B
+W4410543830,2025,article,Efficient multi-KGC certificateless signature scheme for cross-device authentication in internet of medical things,OpenAlex-B
+W4411202262,2025,conference-paper,Improved PBFT Consensus Algorithm Based on Clustering and Reputation Value for IoT,OpenAlex
+W4411202282,2025,article,BDIA-Sensor: Blockchain-Based Distributed Identity Authentication for Sensors in Carbon Data Tracing,OpenAlex-B
+W4411334020,2025,article,An adaptive deep learning-based user authentication with digitally signed optimal key-aided encryption for secured mobile edge computing data storage in blockchain,OpenAlex-B
+W4411341920,2025,article,TL2AB : Trusted lightweight authentication using AI and blockchain for 6G networks,OpenAlex-B
+W4411519022,2025,article,A blockchain-enabled encrypted neural network framework for trust-aware key management and node authentication in Industrial Internet of Things,OpenAlex-B
+W4411621283,2025,article,A Blockchain-Assisted Certificateless Authentication Protocol for Internet of Vehicles,OpenAlex-B
+W4412021034,2025,article,PBAS: A blockchain-assisted priority-based batch authentication scheme for secure and scalable vehicular networks,OpenAlex
+W4412414573,2025,article,Effective Authentication Methods for Wireless Body Area Networks,OpenAlex-B
+W4412553596,2025,article,Hybrid blockchain enabled authenticated fine grained access control for IoMT enabled smart healthcare systems,OpenAlex-B
+W4412718563,2025,article,A Blockchain-Based Decentralized Authentication and Access Control Protocol for Fog Computing Environments,OpenAlex-B
+W4413310137,2025,article,SDIdA-IoT: self-sovereign digital identification and authentication framework for IoT devices using blockchain,Crossref
+W4413312581,2025,article,A Blockchain-Based Self-Sovereign Identity Management Framework for Internet of Things,OpenAlex
+W4413329741,2025,article,Blockchain-based node authentication algorithm for securing electronic health record data transmission,OpenAlex-B
+W4413409113,2025,article,Blockchain-Based Identity Identification Technology: Cross-Domain Access Control in the Internet of Things,OpenAlex-B
+W4413684055,2025,article,Efficient blockchain-based mutual remote authentication for enhancing privacy and security in cloud internet of things environment,OpenAlex-B
+W4413849421,2025,article,A Lightweight Group Authentication Framework for Cross-Domain Internet of Things,OpenAlex-B
+W4414051075,2025,article,Blockchain and deep learning-enabled IoT device-to-device [...] approach for smart cities using 5th generation technology (title elided in listing),OpenAlex
+W4414193484,2025,article,A smart contract based 6G-enabled authentication framework for cloud-integrated internet of vehicles,OpenAlex-B
+W4414194778,2025,article,SKAP: secure blockchain-based key agreement protocol for healthcare environment,OpenAlex-B
+W4414194938,2025,article,CABR: a cross-domain authentication method combines blockchain and ring signatures,OpenAlex-B
+W4414411728,2025,article,L2AI: lightweight three-factor authentication and authorization in an IoMT blockchain-based environment with unsecure channel communication,OpenAlex-B
+W4414917723,2025,conference-paper,Multi-Zone DAG Blockchain with Integrated Zero Trust Security for IoT Data Protection,OpenAlex
+W4415087413,2025,article,An advanced blockchain-based mutual authentication technique for the internet of vehicles environment,OpenAlex-B
+W4415203870,2025,article,"Design, formal verification, and security analysis of SCMChain: A lightweight blockchain-based authentication protocol for IoT-enabled supply chain management",OpenAlex-B
+W4415382443,2025,conference-paper,Enhancing IoT Kernel Security Using Fuzzy Logic Authentication and Blockchain Integrated Intrusion Detection,OpenAlex
+W4415532105,2025,article,A blockchain-integrated PUF framework for secure authentication and communication,OpenAlex-B
+W4415560393,2025,article,A Blockchain-Based Cross-Layer Authentication Scheme for Edge-Terminal Collaborative IoT,OpenAlex-B
+W4415802241,2025,conference-paper,Secure Blockchain Node Certification and PBFT Consensus for Fog Computing,OpenAlex
+W4416117299,2025,article,Secure and efficient mutual authentication framework for IoT: a blockchain-integrated graph neural network approach,OpenAlex
+W4416386376,2025,article,Lightweight authentication protocol for supply chains utilizing blockchain-enabled RFID,OpenAlex-B
+W4416663105,2025,article,A blockchain-assisted lightweight authentication scheme for smart home environments,OpenAlex-B
+W4416916968,2025,article,Multi-tiered authentication framework for enhanced security in cloud and IoT systems with blockchain,Crossref
+EXT:10.1007/s10586-026-06134-5,2026,article,Correction: Blockchain-Based authentication framework for edge computing,Crossref
+EXT:10.1007/s10586-026-06352-x,2026,article,A robust and lightweight authentication protocol for the internet of drones using ASCON and blockchain,Crossref
+EXT:10.1007/s10922-025-10017-2,2026,article,T-PBFT: A Blockchain-Based Authentication Protocol with Trust-Aware Consensus for Secure and Scalable Internet of Vehicles,Google Scholar
+EXT:10.1007/s13198-026-03292-y,2026,article,Blockchain driven authentication system for counterfeit product detection in supply chain,Crossref
+EXT:10.1007/s41870-025-03069-9,2026,article,AF-SGS: Blockchain-assisted secure authentication framework for smart grid systems,Crossref
+EXT:10.1016/j.adhoc.2025.104045,2026,article,A blockchain-enhanced trust-driven batch authentication scheme for secure VANETs,Crossref
+EXT:10.1016/j.adhoc.2026.104248,2026,article,A blockchain-enhanced cross-domain handover authentication scheme for Vehicular Ad-hoc Networks,Crossref
+EXT:10.1016/j.adhoc.2026.104302,2026,article,Lightweight blockchain-based authentication for secure offline V2X communication in ad hoc IoV networks,Crossref
+EXT:10.1016/j.comnet.2025.111956,2026,article,A lightweight UAV authentication scheme in blockchain-assisted fog networks,Crossref
+EXT:10.1016/j.comnet.2026.112243,2026,article,TEBP-UAVs: A trusted and efficient blockchain-based protocol for cross-domain authentication in UAVs,Crossref
+EXT:10.1016/j.comnet.2026.112501,2026,article,eVANET: Efficient blockchain-assisted batch authentication and group key agreement scheme for scalable VANETs,Crossref
+EXT:10.1016/j.comnet.2026.112612,2026,article,An efficient anonymous batch authentication scheme based on blockchain for vehicular ad hoc networks,Crossref
+EXT:10.1016/j.eswa.2025.130163,2026,article,Quantum-resistant blockchain-assisted certificateless authentication and three-party key agreement scheme for VANET,Crossref
+EXT:10.1016/j.ijpe.2026.110228,2026,article,Who should press “start”? Blockchain initiator identity and strategic performance in a green food supply chain,Crossref
+EXT:10.1016/j.iot.2026.102140,2026,article,BAKE-UAV: Blockchain-assisted authentication and key establishment scheme for UAVs in edge-cloud collaborative environments,Crossref
+EXT:10.1016/j.jisa.2025.104369,2026,article,A lattice-based dual blockchain anonymous authentication scheme with forward security and revocability for VANETs,Crossref
+EXT:10.1016/j.jisa.2026.104551,2026,article,A blockchain-enabled privacy-preserving authentication framework for military surveillance in 6G environments,Crossref
+EXT:10.1016/j.jnca.2026.104548,2026,article,Design and evaluation of a blockchain-enhanced authentication and key agreement protocol for the Internet of Drones in smart cities,Crossref
+EXT:10.1016/j.sysarc.2025.103619,2026,article,Blockchain-assisted provably secure identity-based public key encryption with keyword search scheme for medical data sharing,Crossref
+EXT:10.1016/j.vehcom.2026.101025,2026,article,Secure and efficient blockchain-assisted group authentication scheme for vehicular digital twin,Crossref
+EXT:10.1038/s41598-026-70427-3,2026,article,Post quantum federated authentication framework with FALCON threshold signatures and zero knowledge verification,DOAJ
+EXT:10.1504/ijbc.2026.10078044,2026,article,Blockchain for IoT security: securing firmware updates and device authentication,Crossref
+EXT:10.1504/ijcse.2026.156973,2026,article,An anonymous authentication protocol for blockchain-based smart grid system,Crossref
+EXT:10.1504/ijscc.2026.10076178,2026,article,SPNet: Siamese pyramid network for malicious node detection in mobile networks with blockchain-based authentication scheme,Crossref
+EXT:10.55041/ijsrem63501,2026,article,BLOCK CHAIN BIG DATA SUPPLY CHAIN FOR PHARMA AUTHENTICATION,Crossref
+EXT:10.55041/ijsrem64513,2026,article,"Blockchain, AI and Decentralized Identity for Edge Computing",Crossref
+EXT:10.7307/ptt.v38i3.1129,2026,article,Blockchain-Enhanced Security Framework for Industrial IoT with ChaCha20-Poly1305 Encryption and Zero Knowledge Proof,DOAJ
+W4405175395,2026,article,Blockchain-PUF based two-factor authentication and key agreement scheme in IoV,OpenAlex-B
+W7117962100,2026,article,6G-IoT-Enabled Authentication Framework for Secure Waterborne Transportation Systems Using Blockchain,OpenAlex-B
+W7117964326,2026,article,"A Lightweight Authentication Framework for IoT Using Blockchain, ECC, and ZKP",OpenAlex-B
+W7117970538,2026,article,AI-Driven Blockchain Authentication Scheme for Enhancing Security in the Internet of Vehicles,OpenAlex-B
+W7117996328,2026,article,Blockchain-Driven Scalable Authentication for Urban IoT Applications,OpenAlex-B
+W7118003120,2026,article,Reference Architecture Based on DLT for Identity Management and Cybersecurity in Interconnected Robotic Systems,OpenAlex-B
+W7124975459,2026,article,Research on an Efficient Cross-Domain Authentication Scheme that is Based on Blockchain and Edge Computing,OpenAlex-B
+W7125794097,2026,article,IoT-Driven RFID Authentication in Pharma Logistics,OpenAlex-B
+W7126372611,2026,article,Reliable Authentication of IOT Using Kerberos and Blockchain,OpenAlex-B
+W7128954635,2026,article,Secure Post-quantum Authentication for Wearable Healthcare Devices,OpenAlex-B
+W7130557949,2026,article,Blockchain-Based authentication framework for edge computing,OpenAlex-B
+W7130642222,2026,book-chapter,DIdA-IoT: digital identification and authentication framework for access management of IoT devices using blockchain,Crossref
+W7135010293,2026,article,A blockchain based authentication protocol for secure autonomous vehicles communication in acoustic networks,OpenAlex-B
+W7140116626,2026,article,Energy efficient optimization of grid event authentication using blockchain and transformer-based anomaly detection,OpenAlex
+W7140383761,2026,conference-paper,TrustRank-PKI: A Blockchain-Based PKI Using Adaptive Trust-Aware Consensus for Identity and Certificate Management,OpenAlex
+W7147590425,2026,article,[paraphrased in listing] blockchain and Bayesian-regularized neural network authentication for wearable medical devices in IoT healthcare,OpenAlex
+W7147675842,2026,article,Secure Device Authentication and Data Encryption Using Fog-Blockchain Integration in H-IoT,OpenAlex-B
+W7151838081,2026,article,On the Design of PUF-Based Authentication Protocols for IIoT,OpenAlex-B
+W7154122380,2026,article,Enhancing User Authentication in IoT Using Blockchain-Based Self Sovereign Identity,Crossref
+W7154905862,2026,conference-paper,A Blockchain-Enabled Lightweight Protocol Stack for Secure Inter-Device Communication in NB-IoT Networks,OpenAlex
+W7155365911,2026,article,TACA: Blockchain-Based Traceable and Anonymous Cross-Domain Authentication Scheme for IIoT,OpenAlex-B
+W7155697724,2026,conference-paper,Lightweight Authentication Methods Using Blockchain for Secure Interoperable Electronic Assembly Line IoT Devices,OpenAlex
+W7160067091,2026,article,A Blockchain-Based Four-Factor Authentication and Key Agreement Protocol for Wireless Medical Sensor Networks,OpenAlex-B
+W7160135100,2026,article,A Re-authentication Scheme Based on Blockchain and Reinforcement Learning,OpenAlex-B
+W7160252581,2026,conference-paper,"Secure and Compliant Identity Management Using Blockchain, Cryptography, and Machine Learning",OpenAlex
+W7160451540,2026,article,Scalable and Secure Remote Authentication for Resource-Constrained IoT-Based Smart Homes,OpenAlex-B
+W7160821468,2026,article,Matrix-based blockchain-integrated certificateless signature scheme for secure Industrial Internet of Things edge device authentication,OpenAlex-B
+W7161846590,2026,article,An Efficient and Trusted Authentication Scheme for Devices Supply Chain Based on Transitive Signature and Merkle Tree,OpenAlex-B
+W7163143691,2026,article,"Blockchain-enabled secure, lightweight self-sovereign identification and authentication framework for access management of IoT devices",OpenAlex-B
+W7164022313,2026,article,Risk-Aware Break-Glass Authentication Mechanism for Smart Healthcare,OpenAlex-B
+W7164891597,2026,article,BLOCKCHAIN-ENABLED IOT DEVICE FOR LIGHTWEIGHT MESSAGE AUTHENTICATION IN INDUSTRIAL APPLICATION,Crossref
+W7165055989,2026,article,Big data authentication and security management in smart dairy farming using blockchain with expressive ontology-based access control mechanism,OpenAlex-B
+W7165912833,2026,article,BEdX25519: A lightweight authenticated key exchange protocol for secure IoT device-to-device (D2D) communication using blockchain and elliptic curve cryptography,OpenAlex-B
+W7167260698,2026,article,Privacy-Preserving Cross-Domain Authentication in IoV with Lightweight SM2 Group Signatures,OpenAlex-B
+W7167414782,2026,article,BEIT: Blockchain-Enabled Internet of Vehicles Trust with Vehicle Authentication Handover,OpenAlex
+W7167705863,2026,article,Dual-Level Contextual Attention Scalable Quantum Non-local Network–Driven Cryptographic Authentication for Secure IoT Data Protection and Intrusion Detection,OpenAlex-B
+W7168090994,2026,article,Blockchain Integration in IoMT for Secure Device Authentication in Remote Patient Monitoring,OpenAlex-B
+W7169599595,2026,article,Blockchain‑Anchored Security for IoT–Edge Cyber‑Physical Systems: A Zero‑Trust Architecture with Decentralized Identity and Smart Contracts,OpenAlex
+W7170038390,2026,article,Blockchain-based zero-trust continuous authentication scheme for medical IoT,OpenAlex-B
+W7172115416,2026,article,Blockchain-driven authenticated cryptography-based Canetti–Krawczyk security leakage policy for energy transition in e-shared mobility transportation and charging station with applied renewable diversified utilization and social-travel welfare in sustainable cities,OpenAlex-B
+W7172224447,2026,article,Residual network-based authentication scheme with cooperative weight sharing for the Internet of Vehicles,OpenAlex-B
+W7172295986,2026,article,Blockchain-Enabled Secure Identity Management with ML-Driven Threat Analytics,OpenAlex-B
+W7172552774,2026,article,Research on Identity Authentication and Management with PUF Integration on Blockchain Trusted Sensors,OpenAlex-B
+W7196958118,2026,article,Blockchain-Based Lightweight Anonymous Authentication Scheme for Security Enhancement in Internet of Medical Things Environment,OpenAlex-B
+W7202075036,2026,article,AI-assisted wireless edge authentication with Hyperelliptic Curve Cryptography and optimized blockchain for intelligent vehicular networks,OpenAlex-B
+W7202356947,2026,article,A Privacy-by-Design Framework for Secure Handover and Authentication in 5G Mobile Networks,OpenAlex-B
+W7204263794,2026,article,A Blockchain-Enabled Cybersecurity Framework for IoT-Driven Smart Campuses: Toward Decentralized Authentication and Access Governance,OpenAlex-B
+W7208822545,2026,article,Blockchain based intelligent authentication and privacy-preserving information sharing in internet of vehicles networks for smart cities using temporal dynamic graph neural network,OpenAlex-B
+W7211894842,2026,article,SSI-guard: A blockchain-based self-sovereign identity framework with machine learning-augmented authentication for smart city [truncated],OpenAlex
+W7211974653,2026,article,Blockchain-assisted cross-domain batch authentication and key agreement scheme for IIoT,OpenAlex-B
+W7212419993,2026,article,Quantum-safe UAV-assisted blockchain authentication for secure vehicle communications in ITS,OpenAlex-B
+W7214062634,2026,article,Blockchain-ECC-Based Mutual Authentication for Secure IoMT in 5G Sensor,OpenAlex-B
+W7214230618,2026,article,A secure federated learning framework with blockchain-based authentication for anomaly detection in cooperative smart farming,OpenAlex
+W7214231992,2026,article,BAS-IoV: lightweight blockchain-based authentication for secure and scalable internet of vehicles,OpenAlex-B
+W7220853617,2026,article,A lightweight distributed authentication and key agreement protocol for IoT based on public blockchain and PUFs,OpenAlex-B
+W7225161532,2026,article,Hybrid Chunking and Blockchain-Oriented Secure Deduplication with Federated Authentication for ScalableIIoT–Cloud Ecosystem,OpenAlex-B

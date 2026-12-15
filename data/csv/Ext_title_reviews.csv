@@ -1,0 +1,128 @@
+year,type,doi,venue,title,source
+2022,book-chapter,10.1201/9781003188247-3,Blockchain for IoT,A Review on Blockchain-Based Device Authentication Schemes for IoT,Crossref
+2022,book-chapter,10.1007/978-3-031-25506-9_5,Blockchain for Cybersecurity in Cyber-Physical Systems,Blockchain-Based Authentication in IoT Environments: A Survey,Crossref
+2022,article,10.1049/icp.2022.0398,IET Conference Proceedings,Authentication in IoT devices using blockchain technology: A review,Crossref
+2024,conference-paper,10.1109/iscs61804.2024.10581316,IEEE ISCS,Authentication in Blockchain-Based IoT Devices: A Review,Crossref
+2025,conference-paper,10.1109/icicnis66685.2025.11315832,IEEE ICICNIS,Authentication and Access Control in Fog-IoT Enabled Framework based on Blockchain Technology: A Survey,Crossref
+2026,conference-paper,10.1109/icosics70095.2026.11746746,IEEE ICOSICS,"Blockchain-Enabled Authentication and Pre-Authentication for Internet of Medical Things (Iomt): Taxonomy, Benchmarking, Challenges, and Future Directions",Crossref
+2026,conference-paper,10.1109/icosics70095.2026.11746788,IEEE ICOSICS,A Comprehensive Review of Blockchain-Based Access Control and Authentication Mechanisms in IoT-Assisted Smart Healthcare Systems,Crossref
+2026,book-chapter,10.1201/9788743809050-17,Blockchain and AI Amalgamation for IoT Applications Beyond 5G,Exploration of Conditional Privacy Preserving and Authentication Protocols for Internet of Vehicles,Crossref
+2023,conference-paper,10.1109/accthpa57160.2023.10083337,2023 Advanced Computing and Communication Technologies for High Performance Applications (ACCTHPA),Blockchain Technology as a Solution for Vulnerabilities in Internet of Things-A Survey,IEEE
+2023,conference-paper,10.1109/teeccon59234.2023.10335786,"2023 Second International Conference on Trends in Electrical, Electronics, and Computer Engineering (TEECCON)","Blockchain-Enabled IoT (B-IoT): Overview, Security, Scalability & Challenges",IEEE
+2023,conference-paper,10.1109/rasse60029.2023.10363557,2023 IEEE International Conference on Recent Advances in Systems Science and Engineering (RASSE),Pioneering Efficient Blockchain in IoT: A Review of Tailored Protocols for Modern Devices,IEEE
+2024,conference-paper,10.1109/swc62898.2024.00368,2024 IEEE Smart World Congress (SWC),Survey on Blockchain-Based Internet of Things Security Technologies,IEEE
+2026,conference-paper,10.1109/icisessc68634.2026.11542618,"2026 International Conference on Intelligent Systems in Engineering, Secured Systems and Cybersecurity (ICISESSC)",Blockchain-Based Authentication and Access Control Mechanisms for Healthcare Systems: A Systematic Review,IEEE
+2024,article,10.1109/comst.2024.3355222,IEEE Communications Surveys & Tutorials,Post-Quantum Blockchain Security for the Internet of Things: Survey and Research Directions,IEEE
+2026,article,10.1109/comst.2025.3631362,IEEE Communications Surveys & Tutorials,Trustworthy IoT Services With Blockchain and Information-Centric Networking: A Survey,IEEE
+2026,conference-paper,10.1109/3scea68071.2026.11602794,2026 IEEE International Conference on Smart Sustainable Systems for Computer and Engineering Applications (3SCEA),Towards Secure Blockchain-Integrated IoT: Attack Taxonomy and Countermeasures,IEEE
+2022,article,10.1109/comst.2022.3160925,IEEE Communications Surveys & Tutorials,A Comprehensive Survey on the Applications of Blockchain for Securing Vehicular Networks,IEEE
+2026,conference-paper,10.1109/ictest69239.2026.11722650,2026 3rd International Conference on Trends in Engineering Systems and Technologies (ICTEST),An Analytical Review on Security Models for Internet of Things Based Systems,IEEE
+2026,article,10.70917/ijcisim-2026-2415,International Journal of Computer Information Systems and Industrial Management Applications,Toward Resilient Smart Cities: A Systematic Comparative Survey of Blockchain-Integrated Deep Learning Architectures for IoT Authentication and Secure Communication,Semantic Scholar
+2026,article,10.55041/ijcope.v2i10.175,International Journal of Creative and Open Research in Engineering and Management,Blockchain-Based Security for IOT and Wireless Sensor Networks: A Critical Review and Roadmap for Lightweight Intrusion Detection,Semantic Scholar
+2026,article,10.32996/jcsts.2026.8.7.14,Journal of Computer Science and Technology Studies,"Decentralizing the Internet of Things: A Systematic Exploration of Blockchain Integration, Architectures, and Cross-Domain Applications",Semantic Scholar
+2022,article,10.3390/computers12010006,Computers,"Blockchain-Based Internet of Things: Review, Current Trends, Applications, and Future Challenges",Google Scholar
+2022,article,10.1109/access.2022.3189998,IEEE Access,"A Blockchain Footprint for Authentication of IoT-Enabled Smart Devices in Smart Cities: State-of-the-Art Advancements, Challenges and Future Research Directions",Google Scholar
+2022,article,10.1109/access.2022.3223370,IEEE Access,Internet of Things (IoT) Security With Blockchain Technology: A State-of-the-Art Review,Google Scholar
+2022,article,10.3390/s22218188,Sensors,A Survey and Ontology of Blockchain Consensus Algorithms for Resource-Constrained IoT Systems,Google Scholar
+2023,article,10.1002/spy2.308,Security and Privacy,"A transformative shift toward blockchain-based IoT environments: Consensus, smart contracts, and future directions",Google Scholar
+2023,article,10.3897/jucs.94929,Journal of Universal Computer Science,Survey on Integration of Consensus Mechanisms in IoT-based Blockchains,Google Scholar
+2024,article,10.3390/su162310177,Sustainability,Blockchain Technology for IoT Security and Trust: A Comprehensive SLR,Google Scholar
+2025,article,10.1016/j.dcan.2024.12.007,Digital Communications and Networks,Lightweight consensus mechanisms in the Internet of Blockchained Things: Thorough analysis and research directions,Google Scholar
+2026,article,10.1007/s10462-025-11434-0,Artificial Intelligence Review,Synergizing blockchain and AI to fortify IoT security: a comprehensive review,Google Scholar
+2026,conference-paper,10.1109/icaiss68683.2026.11526365,International Conference on Augmented Intelligence and Sustainable Systems (ICAISS),"A Comprehensive Review of Blockchain and Distributed Ledger Integration in IoT: Consensus Mechanisms, Security Challenges and Future Directions",Google Scholar
+2022,conference-paper,10.1109/icpects56089.2022.10046922,"International Conference on Power, Energy, Control and Transmission Systems (ICPECTS)",Authentication in the Internet of Vehicles using Blockchain Technology: Review,OpenAlex-B
+2022,conference-paper,10.1007/978-3-031-05237-8_6,Lecture notes on data engineering and communications technologies,A Survey on Authentication Issues for the Internet of Things,OpenAlex-B
+2022,review,10.3390/s22145168,Sensors,"A Comparative Analysis on Blockchain versus Centralized Authentication Architectures for IoT-Enabled Smart Devices in Smart Cities: A Comprehensive Review, Recent Advances, and Future Research Directions",OpenAlex-B
+2022,review,10.1109/access.2022.3180367,IEEE Access,Blockchain-Based Identity Management Systems in Health IoT: A Systematic Review,OpenAlex-B
+2022,article,10.54851/v4i1y202209,Romanian Cyber Security Journal,A Note on Blockchain Authentication Methods for Mobile Devices in Healthcare,OpenAlex-B
+2022,article,10.1016/j.measen.2022.100591,Measurement Sensors,Access management of IoT devices using access control mechanism and decentralized authentication: A review,OpenAlex-B
+2022,book-chapter,10.1007/978-981-16-5987-4_58,Lecture notes in networks and systems,Blockchain-Based Authentication Scheme to Secure Supermarket Transactions—A Survey,OpenAlex-B
+2022,conference-paper,10.1109/icmnwc56175.2022.10031781,International Conference on Mobile Networks and Wireless Communications (ICMNWC),Secured Authentication Schemes of 6G Driven Vehicular Communication Network in Industry 5.0 Internet-of-Everything (IoE) Applications: Challenges and Opportunities,OpenAlex-B
+2022,article,10.1016/j.jmsy.2022.01.005,Journal of Manufacturing Systems,"A bibliometric review of research on digital identity: Research streams, influential works and future research paths",OpenAlex-B
+2023,article,10.3390/electronics12081812,Electronics,Authentication Technology in Internet of Things and Privacy Security Issues in Typical Application Scenarios,OpenAlex-B
+2023,review,10.1016/j.iot.2023.100844,Internet of Things,Blockchain-based multi-factor authentication: A systematic literature review,OpenAlex-B
+2023,book-chapter,10.1007/978-3-031-51097-7_18,EAI/Springer Innovations in Communication and Computing,A Comparative Analysis of Blockchain-Based Authentication Models for IoT Networks,OpenAlex-B
+2023,conference-paper,10.1007/978-981-99-2271-0_29,Lecture notes in electrical engineering,Enigmas of Various Techniques to Implementing Authentication and Integrity in Blockchain-Based Wireless Sensor Networks,OpenAlex-B
+2023,conference-paper,10.1109/incoft60753.2023.10425535,International Conference on Futuristic Technologies (INCOFT),Comprehensive Analysis of Blockchain for Applicability in User Authentication,OpenAlex-B
+2023,conference-paper,10.1007/978-3-031-38318-2_40,Lecture notes in networks and systems,Decentralized Identifiers for IoT Systems: Current Status and Future Vision,OpenAlex-B
+2023,article,10.55248/gengpi.234.4.38223,International Journal of Research Publication and Reviews,Survey on A User Authentication Scheme Using Block Chain-Enabled Fog Nodes,OpenAlex-B
+2023,conference-paper,10.1109/icsgteis60500.2023.10424327,International Conference on Smart-Green Technology in Electrical and Information Systems (ICSGTEIS),Comprehensive Taxonomy and Advancements in IoT Device Authentication Schemes,OpenAlex-B
+2023,article,10.33899/csmj.2023.181632,Maǧallaẗ al-rāfidayn li-ʿulūm al-ḥāsibāt wa-al-riyāḍiyyāẗ/Al-Rafidain journal for computer sciences and mathematics,Lightweight Authentication for Devices in Internet of Thing Environment: A Survey,OpenAlex-B
+2023,book-chapter,10.1007/978-981-99-0377-1_5,Advanced technologies and societal change,Authentication Schemes for Healthcare Data Using Emerging Computing Technologies,OpenAlex-B
+2023,book-chapter,10.1201/9781003244592-7,CRC Press eBooks,Authentication of edge-AI-based smart healthcare systemA review-based study,OpenAlex-B
+2024,conference-paper,10.1007/978-981-97-5791-6_45,Algorithms for intelligent systems,Review on: Authentication in Blockchain-Based Internet of Things,OpenAlex-B
+2024,book-chapter,10.4018/979-8-3693-3451-5.ch008,"Advances in information security, privacy, and ethics book series",User Authentication in the IoT and IIoT Environment,OpenAlex-B
+2024,article,10.1016/j.csa.2024.100057,Cyber Security and Applications,"Authentication, access control and scalability models in Internet of Things Security–A review",OpenAlex-B
+2024,review,10.3390/sym16080993,Symmetry,Emerging Authentication Technologies for Zero Trust on the Internet of Things,OpenAlex-B
+2024,article,10.1145/3643867,ACM Transactions on Internet of Things,"Authentication, Authorization, Access Control, and Key Exchange in Internet of Things",OpenAlex-B
+2024,article,10.52710/cfs.66,Computer Fraud & Security,Security Challenges in the Internet of Things: A Focus on Authentication Mechanisms,OpenAlex-B
+2024,article,,Journal of Propulsion Technology,Review on Physically Unclonable Functions and Chaotic Maps in Providing Authentication in Blockchain Based Internet of Things,OpenAlex-B
+2024,conference-paper,10.1109/issc61953.2024.10603175,Irish Signals and Systems Conference,Authentication and Authorization in Zero Trust IoT: A Survey,OpenAlex-B
+2024,article,10.1109/tsusc.2024.3492152,IEEE Transactions on Sustainable Computing,"IoT Authentication Protocols: Classification, Trend and Opportunities",OpenAlex-B
+2024,conference-paper,10.1109/codit62066.2024.10708078,"International Conference on Control, Decision and Information Technologies (CoDIT)",IoHT System Authentication Through the Blockchain Technology: A Review,OpenAlex-B
+2024,article,10.52783/jes.8243,Journal of Electrical Systems,"A Comprehensive Review of IoT Security: Challenges, Authentication Mechanisms",OpenAlex-B
+2024,book-chapter,10.1201/9781003462033-9,CRC Press eBooks,The use of self-sovereign identity in blockchain systems,OpenAlex-B
+2024,article,10.11591/ijece.v14i1.pp479-487,International Journal of Power Electronics and Drive Systems/International Journal of Electrical and Computer Engineering,"Enhancing cryptographic protection, authentication, and authorization in cellular networks: a comprehensive research study",OpenAlex-B
+2024,book-chapter,10.1016/b978-0-443-13951-2.00004-0,Elsevier eBooks,Authentication protocols for securing IoMT: current state and technological advancements,OpenAlex-B
+2024,review,10.1016/j.iot.2024.101111,Internet of Things,A systematic state-of-art review on digital identity challenges with solutions using conjugation of IOT and blockchain in healthcare,OpenAlex-B
+2024,article,10.3390/smartcities7060122,Smart Cities,"Review of Authentication, Blockchain, Driver ID Systems, Economic Aspects, and Communication Technologies in DWC for EVs in Smart Cities Applications",OpenAlex-B
+2024,book-chapter,10.1201/9781003477327-9,CRC Press eBooks,"Secure Identity, Access, and Mobility Management in the Internet of Things",OpenAlex-B
+2025,article,10.30574/wjarr.2025.26.1.0999,World Journal of Advanced Research and Reviews,"Securing Internet of Things (IoT) ecosystems: Addressing scalability, authentication, and privacy challenges",OpenAlex-B
+2025,review,10.1016/j.bcra.2025.100383,Blockchain Research and Applications,Blockchain adoption for authentication: A survey,OpenAlex-B
+2025,review,10.3390/s25061649,Sensors,"A Review of the Authentication Techniques for Internet of Things Devices in Smart Cities: Opportunities, Challenges, and Future Directions",OpenAlex-B
+2025,book-chapter,10.1007/978-3-031-74885-1_19,Information systems engineering and management,A Survey on Various Secure Access Control and Authentication in a Block Chain-Enable Cloud IoT,OpenAlex-B
+2025,article,10.22214/ijraset.2025.67467,International Journal for Research in Applied Science and Engineering Technology,A Review of Blockchain-Based Security and Authentication Systems,OpenAlex-B
+2025,article,10.3390/s25247619,Sensors,"IoT Authentication in Federated Learning: Methods, Challenges, and Future Directions",OpenAlex-B
+2025,article,10.3390/iot6040065,IoT,"Blockchain for Secure IoT: A Review of Identity Management, Access Control, and Trust Mechanisms",OpenAlex-B
+2025,book-chapter,10.1201/9781003586456-1,CRC Press eBooks,Next-Generation Authentication and Key Exchange Protocols for 6G and IoT,OpenAlex-B
+2025,conference-paper,10.1007/978-3-031-84426-3_2,"Lecture notes of the Institute for Computer Sciences, Social Informatics and Telecommunications Engineering",Survey on IoT Device Authentication Protocols from Hash Based Schemes to Blockchain Based Schemes,OpenAlex-B
+2025,book-chapter,10.1201/9781032711379-9,Chapman & Hall/CRC eBooks,An Analysis of Identity Management for Digital Healthcare and the Importance of the Medical Internet of Things,OpenAlex-B
+2025,article,,International Journal of Environmental Sciences,Evaluative Study of Recent Developments in Secure Mobile and Biometric Authentication for IoT Infrastructure,OpenAlex-B
+2025,article,10.5455/njeas.289896,Nile Journal of Engineering and Applied Science,"Review of Decentralized Identity Management for IoT using Blockchain Technology: Architecture, Applications, and Challenges",OpenAlex-B
+2025,book-chapter,10.1201/9781003483267-8,CRC Press eBooks,An Overview of Authentication Protocols for Critical Infrastructure,OpenAlex-B
+2025,conference-paper,10.1109/iccike67021.2025.11318198,International Conference on Computational Intelligence and Knowledge Economy (ICCIKE),AI-Driven Authentication and Blockchain-Enabled Access Control in Healthcare Systems: a Comprehensive Survey,OpenAlex-B
+2025,conference-paper,10.1109/icbds67396.2025.11376791,IEEE International Conference on Blockchain and Distributed Systems Security (ICBDS),Bibliometric Analysis of Authentication Systems for Products Using Near Field Communication & Blockchain Technology,OpenAlex-B
+2025,review,10.1109/jiot.2025.3597356,IEEE Internet of Things Journal,A Systematic Review on Blockchain-Enabled eKYC: Leveraging SSI and DID for Secure and Efficient Identity Verification,OpenAlex-B
+2025,article,10.55041/ijsrem52710,INTERANTIONAL JOURNAL OF SCIENTIFIC RESEARCH IN ENGINEERING AND MANAGEMENT,"Evolution of SIM and ESIM Security: Authentication, Fraud, and Emerging Defenses",OpenAlex-B
+2025,conference-paper,10.1109/iccsc66714.2025.11135200,"International Conference on Circuit, Systems and Communication (ICCSC)",Revolutionizing IoMT Security: Cutting-Edge Authentication Mechanisms and Trends,OpenAlex-B
+2025,article,10.58812/esiscs.v3i02.862,The Eastasouth Journal of Information System and Computer Science,Mapping Blockchain Identity Management Research: A Bibliometric Analysis (2010–2025),OpenAlex-B
+2025,book-chapter,10.1201/9781003731689-95,CRC Press eBooks,A comparative study of authentication schemes in IoDN: From traditional cryptography to post-quantum innovations,OpenAlex-B
+2025,book-chapter,10.1016/b978-0-443-34125-0.00020-9,Elsevier eBooks,Identity and access management for IOT devices,OpenAlex-B
+2025,conference-paper,10.1109/icbctis66509.2025.11387704,International Conference on Blockchain Technology and Information Security (ICBCTIS),Decentralized Identity: A Comprehensive Review of Current Trends and Future Directions,OpenAlex-B
+2026,book-chapter,10.1201/9781003646464-18,CRC Press eBooks,Authentication and access control in blockchain,OpenAlex-B
+2026,article,10.70267/cai.26v3n2.6577,Computers and artificial intelligence.,Current Status and Challenges of IoT Device Identity Authentication Technology,OpenAlex-B
+2026,review,10.65204/djes.v3i3.957,Dijlah Journal of Engineering Sciences,Capability-Aware Authentication Mechanisms in the Internet of Medical Things (IoMT): A Systematic Literature Review,OpenAlex-B
+2026,article,,Annual Methodological Archive Research Review,"Internet of Things Security: Emerging Threats, Authentication Systems, and Privacy-Preserving Mechanisms",OpenAlex-B
+2026,review,10.1177/18761364261475606,Journal of Ambient Intelligence and Smart Environments,Securing Internet of Things environment—A systematic review of authentication mechanisms and emerging paradigms,OpenAlex-B
+2026,conference-paper,10.23919/ccictcps00010.2026.00082,International Conference on Computational Intelligence and Communication Technologies (CCICT),Comparative Analysis of Lightweight PrivacyPreserving Authentication Schemes for Secure Internet of Vehicles,OpenAlex-B
+2026,conference-paper,10.1109/cmss69636.2026.11689529,International Conference on Modern Sustainable Systems (CMSS),Blockchain-Based Security Mechanisms for Decentralized Identity and Authentication: A Comprehensive Review,OpenAlex-B
+2026,review,10.52015/nijec.v4i2.113,NUML International Journal of Engineering and Computing,A Systematic Literature Review on Modern Cryptographic and Authentication Schemes for Securing the Internet of Things,OpenAlex-B
+2026,article,10.5281/zenodo.22076193,Zenodo (CERN European Organization for Nuclear Research),Lightweight IoT Authentication Protocols: A Comparative Review,OpenAlex-B
+2026,book-chapter,10.1201/9781003683599-6,CRC Press eBooks,6G-Enabled Blockchain for Authentication and Access Control,OpenAlex-B
+2026,book-chapter,10.1002/9781394389629.ch8,Wiley eBooks,Self‐Sovereign Identity and Blockchain,OpenAlex-B
+2026,conference-paper,10.1007/978-3-032-22242-8_3,Communications in computer and information science,A Systematic Review of Experimentally Validated Authentication Schemes for 5G/6G Smart Healthcare Edge Devices,OpenAlex-B
+2026,review,10.32604/jcs.2026.083953,Journal of Cyber Security,Lightweight Secure Authentication for IoT Devices: A Systematic Literature Review,OpenAlex-B
+2026,article,10.3390/s26185893,Sensors,"Authentication Mechanisms in the Internet of Things: A Comparative Analysis Across RFID, Smart Grids, Vehicular Networks, and Smart Homes",OpenAlex-B
+2026,article,10.1109/jiot.2026.3750374,IEEE Internet of Things Journal,A Survey on Security Evaluation and Authentication Technologies for Cloud–Edge Integrated IoT,OpenAlex-B
+2026,review,10.35842/ijicom.v8i2.294,International Journal of Informatics and Computation,Blockchain-Driven Self-Sovereign Identity for Resource-Constrained IoT Smart Egg Incubators: A Systematic Review,OpenAlex-B
+2026,book-chapter,10.4018/979-8-3373-6299-1.ch001,Advances in computational intelligence and robotics book series,Introduction to Secured AIoT and Authentication Challenges,OpenAlex-B
+2026,article,10.1109/comst.2026.3691266,IEEE Communications Surveys & Tutorials,"Lightweight Authentication Protocols for Secure IoT Communication Networks: A Comprehensive Survey, Taxonomy, and Open Challenges",OpenAlex-B
+2026,conference-paper,10.1007/978-3-032-02979-9_16,EAI/Springer Innovations in Communication and Computing,A Comprehensive Survey of Efficient Authentication Protocols for the IoV in VANETs,OpenAlex-B
+2026,article,10.17148/ijarcce.2026.1511285,IJARCCE,Review of Different Authentication approaches used in Medical Scenario model,OpenAlex-B
+2026,conference-paper,10.1016/j.procs.2026.10.489,Procedia Computer Science,Emerging Authentication Mechanisms for Secure Cloud Computing: A PRISMA-Informed Comparative Review,OpenAlex-B
+2026,review,10.1016/j.adhoc.2026.104198,Ad Hoc Networks,A review of indirect authentication in LEO satellite networks: Three decades of progress,OpenAlex-B
+2026,review,10.33003/fjs-2026-1004-4650,FUDMA Journal of Sciences,A COMPREHENSIVE REVIEW OF BLOCKCHAIN-ENABLED MULTIMODAL BIOMETRIC AUTHENTICATION FOR PRIVACY-PRESERVING ACCESS CONTROL IN NEXT-GENERATION E-HEALTH SYSTEMS,OpenAlex-B
+2026,review,10.33506/insect.v12i2.5882,Insect (Informatics and Security) Jurnal Teknik Informatika,Pendekatan Self-Sovereign Identity dan Blockchain pada Smart Egg Incubator: Systematic Literature Review,OpenAlex-B
+2026,review,10.3390/info17070713,Information,Cryptography-Based Security Authentication and Privacy Preservation of Cyber-Physical Power Systems: An Overview,OpenAlex-B
+2026,article,10.36948/ijfmr.2026.v08i04.83840,International Journal For Multidisciplinary Research,"Recent Developments, Challenges and Future Directions of Graph Isomorphism Based Zero-Knowledge Authentication Protocols.",OpenAlex-B
+2026,conference-paper,10.1109/iccraids67816.2026.11519743,International Conference on Current Research in Artificial Intelligence and Data Science (ICCRAIDS),From Biometric Surfaces to Contextual Intelligence: A Comprehensive Survey of Multimodal Authentication and the Trimodal Fusion Paradigm,OpenAlex-B
+2026,article,10.5120/ijcaea892d5a439d,International Journal of Computer Applications,"Securing the Decentralized Future: A Comprehensive Survey of Blockchain-Integrated Architectures for Identity, Privacy, and Access Control in Multi-Domain Systems",OpenAlex-B
+2026,article,10.47191/etj/v11i10.11,Engineering and Technology Journal,Recent Advances in Blockchain-Based Identity and Access Management for Cybersecurity,OpenAlex-B
+2026,book-chapter,10.1201/9781003600442-12,CRC Press eBooks,"A Review on Changing Trends in Mobile Security Utilizing FPGA-Based Lightweight Cryptography, AI-Based Threat Analytics, and Decentralized Identity Protocols",OpenAlex-B
+2026,article,10.5281/zenodo.21577721,Zenodo (CERN European Organization for Nuclear Research),A Comprehensive Review on Revocable Storage Identity-Based Encryption for Secure Data Sharing in Cloud Computing,OpenAlex-B
+2022,conference-paper,10.1109/comsnets53615.2022.9668412,International Conference on Communication Systems & Networks (COMSNETS),An Overview of Blockchain Technology for Identity and Access Management in the IoT Ecosystem,OpenAlex
+2023,review,10.1145/3638584.3638632,,"A Systematic Literature Review of Blockchain Technology: Applications Fields, Platforms, and Consensus Protocols",OpenAlex
+2024,review,10.52783/jes.7669,Journal of Electrical Systems,Blockchain-IoT Integration: A Systematic Review of Security Challenges and Future Directions,OpenAlex
+2026,conference-paper,10.1007/978-3-032-12827-0_19,Lecture notes in networks and systems,Exploring Security Challenges and Framework Gaps in Internet of Medical Things with Blockchain: A Review,OpenAlex
+2026,article,10.1007/s42979-026-04725-y,SN Computer Science,"Blockchain for Secure and Scalable Internet of Vehicles: A Comprehensive Survey on Architectures, Consensus Mechanisms, and Privacy",OpenAlex
+2026,review,10.1007/s43926-026-00530-4,Discover Internet of Things,A systematic review and conceptual hybrid framework for integrating blockchain and internet of medical things in secure healthcare systems,OpenAlex

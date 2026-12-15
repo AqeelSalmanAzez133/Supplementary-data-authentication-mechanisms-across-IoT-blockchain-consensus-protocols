@@ -1,0 +1,643 @@
+record_id,year,source,title,doi,rule_reason,pool,in_Abstract_coding
+OA:W4311923930,2022,OpenAlex-B,User authentication of industrial internet of things (IIoT) through Blockchain,10.1007/s11042-022-14154-7,NR,OpenAlex,1
+OA:W4312828347,2022,OpenAlex-B,PUFchain 3.0: Hardware-Assisted Distributed Ledger for Robust Authentication in the Internet of Medical Things,10.1007/978-3-031-18872-5_2,NR,OpenAlex,1
+OA:W4283715296,2022,OpenAlex-B,Blockchain-based authentication for IIoT devices with PUF,10.1016/j.sysarc.2022.102638,NR,OpenAlex,1
+OA:W4226532862,2022,OpenAlex-B,Hardware-Accelerated Blockchain-Based Authentication for the Internet of Things,10.1007/978-3-030-98002-3_21,NR,OpenAlex,1
+OA:W4220869444,2022,OpenAlex-B,DAG blockchain-based lightweight authentication and authorization scheme for IoT devices,10.1016/j.jisa.2022.103134,NR,OpenAlex,1
+OA:W4214584700,2022,OpenAlex-B,Identity Management in Internet of Things with Blockchain,10.1007/978-981-16-9260-4_9,NR,OpenAlex,1
+OA:W4286587746,2022,OpenAlex-B,A Blockchain-Based Authentication Scheme for 5G-Enabled IoT,10.1007/s10922-022-09680-6,NR,OpenAlex,1
+OA:W4308749891,2022,OpenAlex-B,Industrial IoT with Secure Authentication Mechanism Through Blockchain Technology,10.1007/978-981-19-3148-2_25,NR,OpenAlex,1
+OA:W4206955099,2022,OpenAlex-B,A Blockchain-Based User Identity Authentication Method for 5G,10.1007/978-981-16-9576-6_23,NR,OpenAlex,1
+OA:W4283833173,2022,OpenAlex-B,A secure three-factor authentication scheme for IoT environments,10.1016/j.jpdc.2022.06.011,NR,OpenAlex,1
+OA:W4289209722,2022,OpenAlex-B,A Decentralised Blockchain-Based Secure Authentication Scheme for IoT Devices,10.1007/978-981-19-1012-8_9,NR,OpenAlex,1
+OA:W4300860518,2022,OpenAlex-B,Blockchain-based Intrusion Detection System of IoT urban data with device authentication against DDoS attacks,10.1016/j.compeleceng.2022.108287,NR,OpenAlex,1
+OA:W4313166834,2022,OpenAlex-B,Consortium Blockchain Based Anonymous and Trusted Authentication Mechanism for IoT,10.1007/978-981-19-4775-9_36,NR,OpenAlex,1
+OA:W4312890482,2022,OpenAlex-B,bisAUTH: A Blockchain-Inspired Secure Authentication Protocol for IoT Nodes,10.1007/978-3-031-17081-2_7,NR,OpenAlex,1
+OA:W4221096765,2022,OpenAlex-B,Zone of trust: blockchain assisted IoT authentication to support cross-communication between bubbles of trusted IoTs,10.1007/s10586-022-03583-6,NR,OpenAlex,1
+OA:W4297311441,2022,OpenAlex-B,IoT and Blockchain-Based Method for Device Identity Verification,10.1007/978-981-19-2821-5_23,NR,OpenAlex,1
+OA:W4285158043,2022,OpenAlex-B,Authentication model and trust management for secured internet of things enabled smart grid using blockchain framework,10.1504/ijitst.2022.10048604,NR,OpenAlex,1
+OA:W4311762951,2022,OpenAlex-B,Sec-edge: Trusted blockchain system for enabling the identification and authentication of edge based 5G networks,10.1016/j.comcom.2022.12.001,NR,OpenAlex,1
+OA:W4285155701,2022,OpenAlex-B,An IoT Authentication Framework for Urban Infrastructure Security Using Blockchain and Deep Learning,10.1007/978-3-031-08223-8_24,NR,OpenAlex,1
+OA:W4296160079,2022,OpenAlex-B,Design Flaws and Cryptanalysis of a Lightweight Mutual Authentication Protocol for V2V Communication in Internet of Vehicles,10.1007/978-981-19-2828-4_12,NR,OpenAlex,1
+OA:W4210818245,2022,OpenAlex-B,Lightweight-Blockchain for Secured Wireless Sensor Networks: Energy Consumption of MAC Address-Based Proof-of-Authentication,10.1007/978-3-030-94188-8_18,NR,OpenAlex,1
+OA:W4297088059,2022,OpenAlex-B,Decentralized authentication and access control protocol for blockchain-based e-health systems,10.1016/j.jnca.2022.103512,NR,OpenAlex,1
+OA:W4296772527,2022,OpenAlex-B,A blockchain-based conditional privacy-preserving authentication scheme for edge computing services,10.1016/j.jisa.2022.103334,NR,OpenAlex,1
+OA:W4307419931,2022,OpenAlex-B,Design of secured blockchain based decentralized authentication protocol for sensor networks with auditing and accountability,10.1016/j.comcom.2022.10.016,NR,OpenAlex,1
+OA:W4285288732,2022,OpenAlex-B,One Time Password-Based Two Channel Authentication Mechanism Using Blockchain,10.1007/978-981-19-2211-4_20,NR,OpenAlex,1
+OA:W4312277324,2022,OpenAlex-B,AP-HBSG: Authentication Protocol for Heterogeneous Blockchain-Based Smart Grid Environment,10.1007/978-981-19-8445-7_12,NR,OpenAlex,1
+OA:W4312669417,2022,OpenAlex-B,A Distributed Authentication Mechanism Based on the Transmission Characteristics of WiFi6,10.1007/978-981-19-6901-0_8,NR,OpenAlex,1
+OA:W4285168840,2022,OpenAlex-B,An Automatized Identity and Access Management System for IoT Combining Self-Sovereign Identity and Smart Contracts,10.1007/978-3-031-08147-7_14,NR,OpenAlex,1
+OA:W4284963830,2022,OpenAlex-B,A Formally Validated Authentication Algorithm for Secure Message Forwarding in Smart Home Networks,10.1007/s42979-022-01269-9,NR,OpenAlex,1
+OA:W4296962504,2022,OpenAlex-B,Trusty authentication of devices using blockchain-cloud of things (B-CoT) for fulfilling commercial services,10.1007/s13198-022-01774-3,NR,OpenAlex,1
+OA:W4296410691,2022,OpenAlex-B,A unique secure multimodal biometrics-based user anonymous authenticated key management protocol (SMUAAKAP) based on block chain mechanism for generic HIoTNs,10.1016/j.tcs.2022.09.020,NR,OpenAlex,1
+OA:W4311987955,2022,OpenAlex-B,A secure blockchain-enabled vehicle identity management framework for intelligent transportation systems,10.1016/j.compeleceng.2022.108535,NR,OpenAlex,1
+OA:W4225875560,2022,OpenAlex-B,Towards Convergence of Blockchain and Self-sovereign Identity for Privacy-Preserving Secure Federated Learning,10.1007/978-981-19-0852-1_19,NR,OpenAlex,1
+OA:W4296101599,2022,OpenAlex-B,Smart contract and IPFS-based trustworthy secure data storage and device authentication scheme in fog computing environment,10.1007/s12083-022-01376-7,NR,OpenAlex,1
+OA:W4213088922,2022,OpenAlex-B,BIPP: Blockchain-Based Identity Privacy Protection Scheme in Internet of Vehicles for Remote Anonymous Communication,10.1007/978-3-030-95388-1_32,NR,OpenAlex,1
+OA:W4313263662,2022,OpenAlex-B,When blockchain meets IoT: a comparison of the performance of communication protocols in a decentralized identity solution for IoT using blockchain,10.1007/s10586-022-03921-8,NR,OpenAlex,1
+OA:W4287511828,2022,OpenAlex-B,Efficient sharing of privacy-preserving sensing data on consortium blockchain via group key agreement,10.1016/j.comcom.2022.07.035,NR,OpenAlex,1
+OA:W4205426993,2022,OpenAlex-B,Provably secure blockchain privacy-preserving smart contract centric dynamic group key agreement for large WSN,10.1007/s11227-021-04175-8,NR,OpenAlex,1
+OA:W4386295749,2023,OpenAlex-B,A blockchain-enabled privacy-preserving authentication management protocol for Internet of Medical Things,10.1016/j.eswa.2023.121329,NR,OpenAlex,1
+OA:W4319593209,2023,OpenAlex-B,BP-AKAA: Blockchain-enforced Privacy-preserving Authentication and Key Agreement and Access Control for IIoT,10.1016/j.jisa.2023.103443,NR,OpenAlex,1
+OA:W4361283971,2023,OpenAlex-B,BEPHAP: A Blockchain-based Efficient Privacy-Preserving Handover Authentication Protocol with key agreement for Internet of Vehicles,10.1016/j.sysarc.2023.102869,NR,OpenAlex,1
+OA:W4372342945,2023,OpenAlex-B,A decentralized lightweight blockchain-based authentication mechanism for Internet of Vehicles,10.1007/s12083-022-01442-0,NR,OpenAlex,1
+OA:W4388966615,2023,OpenAlex-B,Blockchain-Assisted Authentication and Key Agreement Protocol for Cloud-Edge Collaboration,10.1007/978-981-99-8101-4_6,NR,OpenAlex,1
+OA:W4366433451,2023,OpenAlex-B,Blockchain-Driven Hybrid Model for IoT Authentication,10.1007/978-3-031-30258-9_50,NR,OpenAlex,1
+OA:W4324284844,2023,OpenAlex-B,A Blockchain Based Authentication Mechanism for IoT in Agriculture 4.0,10.1007/978-3-031-28451-9_6,NR,OpenAlex,1
+OA:W4388626204,2023,OpenAlex-B,A distributed message authentication scheme with reputation mechanism for Internet of Vehicles,10.1016/j.sysarc.2023.103029,NR,OpenAlex,1
+OA:W4319837853,2023,OpenAlex-B,A hybrid blockchain-based identity authentication scheme for Mobile Crowd Sensing,10.1016/j.future.2023.01.013,NR,OpenAlex,1
+OA:W4362605766,2023,OpenAlex-B,Fog-enabled private blockchain-based identity authentication scheme for smart home,10.1016/j.comcom.2023.04.005,NR,OpenAlex,1
+OA:W4385977833,2023,OpenAlex-B,Design of blockchain-based authentication and key agreement protocol for health data sharing in cooperative hospital network,10.1007/s11227-023-05577-6,NR,OpenAlex,1
+OA:W4378588416,2023,OpenAlex-B,Secure Authentication of IoT Devices Using Upgradable Smart Contract and Fog-Blockchain Technology,10.1007/978-981-99-1414-2_60,NR,OpenAlex,1
+OA:W4320473151,2023,OpenAlex-B,Blockchain-based group authentication scheme for 6G communication network,10.1016/j.phycom.2023.102005,NR,OpenAlex,1
+OA:W4323044063,2023,OpenAlex-B,An in-situ authentication with privacy preservation scheme for accident response in Internet of Vehicles,10.1016/j.iot.2023.100728,NR,OpenAlex,1
+OA:W4388933943,2023,OpenAlex-B,Wiretap resisting and privacy preserving data exchange with physical layer security and blockchain based authentication in Internet of Vehicles,10.1016/j.micpro.2023.104965,NR,OpenAlex,1
+OA:W4388637307,2023,OpenAlex-B,A blockchain-based security system with light cryptography for user authentication security,10.1007/s11042-023-17643-5,NR,OpenAlex,1
+OA:W4387936967,2023,OpenAlex-B,Enhanced secure and efficient mutual authentication protocol in IoT-based energy internet using blockchain,10.1007/s12083-023-01580-z,NR,OpenAlex,1
+OA:W4386927963,2023,OpenAlex-B,A multilevel authentication-based blockchain powered medicine anti-counterfeiting for reliable IoT supply chain management,10.1007/s11227-023-05654-w,NR,OpenAlex,1
+OA:W4383822375,2023,OpenAlex-B,TFAS: two factor authentication scheme for blockchain enabled IoMT using PUF and fuzzy extractor,10.1007/s11227-023-05507-6,NR,OpenAlex,1
+OA:W4360971873,2023,OpenAlex-B,Secure Authentication in IoT Based Healthcare Management Environment Using Integrated Fog Computing Enabled Blockchain System,10.1007/978-3-031-22959-6_8,NR,OpenAlex,1
+OA:W4381301985,2023,OpenAlex-B,Remote Authentication of IoT Devices Based Upon Fog Computing,10.1007/978-981-99-0085-5_24,NR,OpenAlex,1
+OA:W4389492930,2023,OpenAlex-B,Ensuring Data Security in the Context of IoT Forensics Evidence Preservation with Blockchain and Self-Sovereign Identities,10.1007/978-3-031-49099-6_20,NR,OpenAlex,1
+OA:W4379654607,2023,OpenAlex-B,Ethereum’s Blockchain Network Mechanism for High-Performance Authentication and Efficient Block Creation,10.1007/s42979-023-01889-9,NR,OpenAlex,1
+OA:W4385963121,2023,OpenAlex-B,BPADTA: Blockchain-based privacy-preserving authentication scheme for digital twin empowered aerospace industry,10.1016/j.compeleceng.2023.108889,NR,OpenAlex,1
+OA:W4389784791,2023,OpenAlex-B,Fuzzy miner selection toward Blockchain-based secure communication using multifactor authentication,10.1007/s11227-023-05844-6,NR,OpenAlex,1
+OA:W4388222966,2023,OpenAlex-B,A Robust Remote User Authentication Scheme for Supply Chain Management Using Blockchain Technology,10.1007/978-981-99-6755-1_38,NR,OpenAlex,1
+OA:W4322626618,2023,OpenAlex-B,Ultra-lightweight blockchain-enabled RFID authentication protocol for supply chain in the domain of 5G mobile edge computing,10.1007/s11276-023-03234-7,NR,OpenAlex,1
+OA:W4378419097,2023,OpenAlex-B,Secure Mutual Authentication Scheme for IoT Smart Home Environment Using Biometric and Group Signature Verification Methods,10.1007/978-3-031-31956-3_30,NR,OpenAlex,1
+OA:W4387167490,2023,OpenAlex-B,Driving a key generation strategy with training-based optimization to provide safe and effective authentication using data sharing approach in IoT healthcare,10.1016/j.comcom.2023.09.016,NR,OpenAlex,1
+OA:W4389078401,2023,OpenAlex-B,Ethereum blockchain-based three factor authentication and multi-contract access control for secure smart home environment in 5G networks,10.1007/s10586-023-04202-8,NR,OpenAlex,1
+OA:W4367459926,2023,OpenAlex-B,A Cross-Domain Authentication Scheme Based Master-Slave Chain in Edge Computing,10.1007/978-3-031-31275-5_5,NR,OpenAlex,1
+OA:W4377081940,2023,OpenAlex-B,Physical Unclonable Function and Smart Contract-Based Authentication Protocol for Medical Sensor Network,10.1007/978-981-19-9379-4_13,NR,OpenAlex,1
+OA:W4388830395,2023,OpenAlex-B,Security-Based Hook Curve Master Node Key Authentication (HC-MNKA) Using Shuffle Standard Padding Encryption Crypto Policy (S2PES),10.1007/s42979-023-02305-y,NR,OpenAlex,1
+OA:W4391102857,2024,OpenAlex-B,An anonymous authentication and secure data transmission scheme for the Internet of Things based on blockchain,10.1007/s11704-023-2595-x,NR,OpenAlex,1
+OA:W4395014386,2024,OpenAlex-B,CABC: A Cross-Domain Authentication Method Combining Blockchain with Certificateless Signature for IIoT,10.1016/j.future.2024.04.042,NR,OpenAlex,1
+OA:W4403842039,2024,OpenAlex-B,Internet of Things Applicable Authentication and Authorization Based on a Two-Layer Blockchain Approach,10.1007/978-981-97-6710-6_30,NR,OpenAlex,1
+OA:W4394620931,2024,OpenAlex-B,IoMT-BADT: A blockchain-envisioned secure architecture with a lightweight authentication scheme for the Digital Twin environment in the Internet of Medical Things,10.1007/s11227-024-06026-8,NR,OpenAlex,1
+OA:W4403707401,2024,OpenAlex-B,Blockchain-based fast handover authentication protocol for Internet of Vehicles in small industrial parks,10.1016/j.vehcom.2024.100848,NR,OpenAlex,1
+OA:W4392902124,2024,OpenAlex-B,Privacy-Preserving Cross-Domain Authentication in Internet of Things,10.1007/978-3-031-54075-2_4,NR,OpenAlex,1
+OA:W4403886362,2024,OpenAlex-B,Secure Identity Authentication Protocol Based on Blockchain in Smart Home,10.1007/978-981-97-8746-3_13,NR,OpenAlex,1
+OA:W4405817354,2024,OpenAlex-B,Enhance IoT Security: A Blockchain and Chameleon Hashing-Based Scheme for Authentication,10.1007/978-981-96-0154-7_14,NR,OpenAlex,1
+OA:W4402090267,2024,OpenAlex-B,A Lightweight Group Authentication Framework for Blockchain-Enabled IoT Network in Healthcare Systems,10.1007/978-981-97-5504-2_31,NR,OpenAlex,1
+OA:W4401173300,2024,OpenAlex-B,Authenticating IoT Devices Using Multimodal Biometric and Blockchain: A Personalised Healthcare Scenario,10.1007/978-3-031-65522-7_45,NR,OpenAlex,1
+OA:W4403770124,2024,OpenAlex-B,Physical unclonable functions and QKD-based authentication scheme for IoT devices using blockchain,10.1016/j.iot.2024.101404,NR,OpenAlex,1
+OA:W4399292266,2024,OpenAlex-B,A novel blockchain-enabled zero-trust-based authentication scheme in power IoT environments,10.1007/s11227-024-06262-y,NR,OpenAlex,1
+OA:W4399117577,2024,OpenAlex-B,IoEPM+: A secured and lightweight 6G-enabled pollution monitoring authentication framework using IoT and blockchain technology,10.1016/j.comnet.2024.110554,NR,OpenAlex,1
+OA:W4402357461,2024,OpenAlex-B,LAA-D: Lightweight Authentication and Access Control Mechanism with Dual-Data Storage in Cloud-Internet of Things System Using Blockchain,10.1007/s40998-024-00748-4,NR,OpenAlex,1
+OA:W4392128094,2024,OpenAlex-B,Blockchain-based cloud-fog collaborative smart home authentication scheme,10.1016/j.comnet.2024.110240,NR,OpenAlex,1
+OA:W4403434011,2024,OpenAlex-B,A Secure and Fast Handover Authentication Scheme for 5G-Enabled IoT Using Blockchain Technology,10.1007/s11277-024-11559-5,NR,OpenAlex,1
+OA:W4401852253,2024,OpenAlex-B,A secure authentication framework for IoV based on blockchain and ensemble learning,10.1016/j.vehcom.2024.100836,NR,OpenAlex,1
+OA:W4393949242,2024,OpenAlex-B,BSAS: blockchain-based shareable authentication scheme for smart healthcare,10.1007/s10586-024-04358-x,NR,OpenAlex,1
+OA:W4393231506,2024,OpenAlex-B,AMCB: Authenticated Medical Cyber-Physical Blockchain model,10.1007/s11042-024-18904-7,NR,OpenAlex,1
+OA:W4392306492,2024,OpenAlex-B,An Anonymous Authentication Scheme with Low Overhead for Cross-Domain IoT,10.1007/978-981-97-0862-8_7,NR,OpenAlex,1
+OA:W4392132672,2024,OpenAlex-B,Two-Factor Authentication for Internet of Drones Using PUF and Blockchain,10.1007/978-981-99-7814-4_4,NR,OpenAlex,1
+OA:W4400350356,2024,OpenAlex-B,Lattice-based device-to-device authentication and key exchange protocol for IoT system,10.1007/s41870-024-02049-9,NR,OpenAlex,1
+OA:W4402851915,2024,OpenAlex-B,BeLAS: Blockchain-envisioned lightweight authentication scheme for securing eHealth records,10.1007/s12083-024-01779-8,NR,OpenAlex,1
+OA:W4399728531,2024,OpenAlex-B,A Secure Authentication Mechanism for IOT Devices Using Hyperledger Fabric,10.1007/978-981-97-1841-2_27,NR,OpenAlex,1
+OA:W4404205136,2024,OpenAlex-B,A consortium blockchain-edge enabled authentication scheme for underwater acoustic network (UAN),10.1016/j.iot.2024.101426,NR,OpenAlex,1
+OA:W4400003734,2024,OpenAlex-B,On the Security of a Blockchain and PUF-Based Lightweight Authentication Protocol for Wireless Medical Sensor Networks,10.1007/s11277-024-11318-6,NR,OpenAlex,1
+OA:W4395007152,2024,OpenAlex-B,A Password-Based Mutual Authenticated Key Exchange Scheme by Blockchain for WBAN,10.1007/978-981-97-2458-1_5,NR,OpenAlex,1
+OA:W4390545833,2024,OpenAlex-B,Cross-Chain Identity Authentication for BIoMT with Multi-chain Fusion Mode,10.1007/978-981-99-9331-4_5,NR,OpenAlex,1
+OA:W4394680549,2024,OpenAlex-B,Empowering Secure and Authenticated Multi-WSN Communication Through a Hybrid Blockchain Framework,10.1007/978-981-99-9531-8_34,NR,OpenAlex,1
+OA:W4401981568,2024,OpenAlex-B,User-authenticated IoMT security model using blockchain authorization with data indexing and analysis,10.1007/s41870-024-02151-y,NR,OpenAlex,1
+OA:W4391900624,2024,OpenAlex-B,Evaluation Factors for Blockchain Identity Management Systems,10.1007/978-981-99-6974-6_4,NR,OpenAlex,1
+OA:W4404117582,2024,OpenAlex-B,A blockchain based secure authentication technique for ensuring user privacy in edge based smart city networks,10.1016/j.jnca.2024.104052,NR,OpenAlex,1
+OA:W4405793168,2024,OpenAlex-B,Enhancing Metaverse Authentication: The Role of Zero-Knowledge Proofs and Sustainability,10.1007/978-981-97-7831-7_13,NR,OpenAlex,1
+OA:W4394616068,2024,OpenAlex-B,"IoT Identity Management Systems: The State-of-the-Art, Challenges and a Novel Architecture",10.1007/978-3-031-57853-3_11,NR,OpenAlex,1
+OA:W4392919079,2024,OpenAlex-B,E3C: a tool for evaluating communication and computation costs in authentication and key exchange protocol,10.1007/s42044-024-00176-x,NR,OpenAlex,1
+OA:W4405856072,2024,OpenAlex-B,Deep learning-based user authentication with hybrid encryption for secured blockchain-aided data storage and optimal task offloading in mobile edge computing,10.1007/s11276-024-03886-z,NR,OpenAlex,1
+OA:W4400302877,2024,OpenAlex-B,Driving Training-Based Optimization-Enabled Key Generation Approach for Secure and Efficient Authentication with Data Sharing Approach in IoT Healthcare,10.1007/978-981-97-0562-7_14,NR,OpenAlex,1
+OA:W4399753525,2024,OpenAlex-B,A Bitcoin-Based Digital Identity Model for the Internet of Things,10.1007/978-3-031-60391-4_9,NR,OpenAlex,1
+OA:W4400913636,2024,OpenAlex-B,A smart contract-based 6G-enabled authentication scheme for securing Internet of Nano Medical Things network,10.1016/j.adhoc.2024.103606,NR,OpenAlex,1
+OA:W4391736265,2024,OpenAlex-B,Managing Multiple Identities of IoT Devices Using Blockchain,10.1007/978-3-031-53728-8_11,NR,OpenAlex,1
+OA:W4391889896,2024,OpenAlex-B,Intelligent One Step Authentication Using Machine Learning Model for Secure Interaction with Electronic Devices,10.1007/978-981-99-8451-0_44,NR,OpenAlex,1
+OA:W4396951814,2024,OpenAlex-B,AI-HybridChain: Picturized authentication and DRL based access control method with secure two fold revocation for ensuring cloud computing security,10.1016/j.future.2024.04.054,NR,OpenAlex,1
+OA:W4407364004,2025,OpenAlex-B,Blockchain-based identity authentication and data interaction scheme for Industrial Internet of Things,10.1016/j.compeleceng.2025.110143,NR,OpenAlex,1
+OA:W4406364262,2025,OpenAlex-B,DBDAA: Dual blockchain and decentralized identifiers assisted anonymous authentication for building IoT,10.1016/j.sysarc.2025.103334,NR,OpenAlex,1
+OA:W4408711683,2025,OpenAlex-B,A distributed identity management and cross-domain authentication scheme for the Internet of Things,10.1016/j.future.2025.107818,NR,OpenAlex,1
+OA:W4411519022,2025,OpenAlex-B,A blockchain-enabled encrypted neural network framework for trust-aware key management and node authentication in Industrial Internet of Things,10.1007/s11227-025-07566-3,NR,OpenAlex,1
+OA:W4408397279,2025,OpenAlex-B,Verifiable decentralized identity-based meta-computing in Industrial Internet of Things (IIoT),10.1016/j.sysarc.2025.103391,NR,OpenAlex,1
+OA:W4410046685,2025,OpenAlex-B,Authenticated integration of data science and IoT with Blockchain in IIoT environment,10.1016/b978-0-443-27434-3.00008-8,NR,OpenAlex,1
+OA:W4411621283,2025,OpenAlex-B,A Blockchain-Assisted Certificateless Authentication Protocol for Internet of Vehicles,10.1007/978-981-96-8731-2_42,NR,OpenAlex,1
+OA:W4415087413,2025,OpenAlex-B,An advanced blockchain-based mutual authentication technique for the internet of vehicles environment,10.1007/s11227-025-07934-z,NR,OpenAlex,1
+OA:W4409372162,2025,OpenAlex-B,Consortium Blockchain-Based Secure and Efficient Authentication Scheme for Smart Devices,10.1007/978-981-96-4063-8_41,NR,OpenAlex,1
+OA:W7117884789,2025,OpenAlex-B,SECURE USER AUTHENTICATION AND KEY AGREEMENT IN SMART NETWORKS WITH BLOCKCHAIN GATEWAYS,10.5281/zenodo.18109346,PREPRINT,OpenAlex,0
+OA:W4413849421,2025,OpenAlex-B,A Lightweight Group Authentication Framework for Cross-Domain Internet of Things,10.1007/978-3-031-94458-1_2,NR,OpenAlex,1
+OA:W4406862813,2025,OpenAlex-B,Permissioned Blockchain-Based Multifactor Authentication Scheme for Internet of Things Devices Using Physical Unclonable Functions,10.1007/978-981-97-8457-8_14,NR,OpenAlex,1
+OA:W4407235604,2025,OpenAlex-B,Efficient and provably secure framework for authenticating internet of medical things in smart hospitals,10.1016/b978-0-443-34226-4.00011-3,NR,OpenAlex,1
+OA:W4410543830,2025,OpenAlex-B,Efficient multi-KGC certificateless signature scheme for cross-device authentication in internet of medical things,10.1007/s11235-025-01292-0,NR,OpenAlex,1
+OA:W4407631237,2025,OpenAlex-B,An efficient privacy-preserving authentication scheme for internet of vehicles based on blockchain technology with hybrid adaptive network,10.1007/s12083-024-01864-y,NR,OpenAlex,1
+OA:W4413684055,2025,OpenAlex-B,Efficient blockchain-based mutual remote authentication for enhancing privacy and security in cloud internet of things environment,10.1007/s12083-025-02083-9,NR,OpenAlex,1
+OA:W4410201783,2025,OpenAlex-B,AAMB: a cross-domain identity authentication scheme based on multilayered blockchains in IoMT,10.1007/s11227-025-07309-4,NR,OpenAlex,1
+OA:W4415560393,2025,OpenAlex-B,A Blockchain-Based Cross-Layer Authentication Scheme for Edge-Terminal Collaborative IoT,10.1007/978-981-95-1581-3_22,NR,OpenAlex,1
+OA:W4409816166,2025,OpenAlex-B,Efficient and provably secure privacy-preserving two-factor authentication and key-agreement using blockchain and TEE for IoV environments,10.1016/j.sysarc.2025.103422,NR,OpenAlex,1
+OA:W4414193484,2025,OpenAlex-B,A smart contract based 6G-enabled authentication framework for cloud-integrated internet of vehicles,10.1007/s10586-025-05395-w,NR,OpenAlex,1
+OA:W4415532105,2025,OpenAlex-B,A blockchain-integrated PUF framework for secure authentication and communication,10.1016/j.adhoc.2025.104059,NR,OpenAlex,1
+OA:W4416663105,2025,OpenAlex-B,A blockchain-assisted lightweight authentication scheme for smart home environments,10.1016/j.jnca.2025.104397,NR,OpenAlex,1
+OA:W4411202282,2025,OpenAlex-B,BDIA-Sensor: Blockchain-Based Distributed Identity Authentication for Sensors in Carbon Data Tracing,10.1007/978-981-96-6232-6_8,NR,OpenAlex,1
+OA:W4410132363,2025,OpenAlex-B,DAG Blockchain-Based PKI Authentication Fast Response Scheme,10.1007/978-981-96-4229-8_12,NR,OpenAlex,1
+OA:W4410263732,2025,OpenAlex-B,Sharding Blockchain Application in Cross-Domain Authentication Management System,10.1007/978-981-96-3686-0_9,NR,OpenAlex,1
+OA:W4407898444,2025,OpenAlex-B,A Multi-key Authentication and Data-Sharing Model in Blockchain Networks,10.1007/978-981-97-8074-7_29,NR,OpenAlex,1
+OA:W4416386376,2025,OpenAlex-B,Lightweight authentication protocol for supply chains utilizing blockchain-enabled RFID,10.1007/s11276-025-04036-9,NR,OpenAlex,1
+OA:W4414194938,2025,OpenAlex-B,CABR: a cross-domain authentication method combines blockchain and ring signatures,10.1007/s10586-025-05421-x,NR,OpenAlex,1
+OA:W4413329741,2025,OpenAlex-B,Blockchain-based node authentication algorithm for securing electronic health record data transmission,10.1007/s10586-025-05214-2,NR,OpenAlex,1
+OA:W4411341920,2025,OpenAlex-B,TL2AB : Trusted lightweight authentication using AI and blockchain for 6G networks,10.1016/j.iot.2025.101661,NR,OpenAlex,1
+OA:W4407597333,2025,OpenAlex-B,Designing secure blockchain-based authentication and key management mechanism for Internet of Drones applications,10.1016/j.sysarc.2025.103365,NR,OpenAlex,1
+OA:W4412718563,2025,OpenAlex-B,A Blockchain-Based Decentralized Authentication and Access Control Protocol for Fog Computing Environments,10.1007/978-981-96-5238-9_19,NR,OpenAlex,1
+OA:W4414411728,2025,OpenAlex-B,L2AI: lightweight three-factor authentication and authorization in an IoMT blockchain-based environment with unsecure channel communication,10.1007/s10586-025-05569-6,NR,OpenAlex,1
+OA:W4415203870,2025,OpenAlex-B,"Design, formal verification, and security analysis of SCMChain: A lightweight blockchain-based authentication protocol for IoT-enabled supply chain management",10.1007/s12083-025-02141-2,NR,OpenAlex,1
+OA:W4408237703,2025,OpenAlex-B,"Decentralized Authentication and Data Security Scheme for IoMT Devices and Patients Using Blockchain, PUF and IPFS",10.1007/978-3-031-83783-8_5,NR,OpenAlex,1
+OA:W4412414573,2025,OpenAlex-B,Effective Authentication Methods for Wireless Body Area Networks,10.1007/978-981-96-3725-6_3,NR,OpenAlex,1
+OA:W4412553596,2025,OpenAlex-B,Hybrid blockchain enabled authenticated fine grained access control for IoMT enabled smart healthcare systems,10.1016/j.compeleceng.2025.110538,NR,OpenAlex,1
+OA:W4413409113,2025,OpenAlex-B,Blockchain-Based Identity Identification Technology: Cross-Domain Access Control in the Internet of Things,10.1007/978-981-95-1337-6_35,NR,OpenAlex,1
+OA:W4405920706,2025,OpenAlex-B,Self-Sovereign Identification of IoT Devices by Using Physically Unclonable Functions and Blockchain,10.1007/978-3-031-81247-7_26,NR,OpenAlex,1
+OA:W4407884542,2025,OpenAlex-B,Behavioural Decentralized Biometrics-Based Trust Score Authentication (BDB-TSA) Scheme to Assess Device Legitimacy in IoT,10.1007/978-3-031-76152-2_7,NR,OpenAlex,1
+OA:W4408094870,2025,OpenAlex-B,Enhancing IoT Security Through IOTA-Based Identity Management and Machine Learning,10.1007/978-3-031-81928-5_32,NR,OpenAlex,1
+OA:W4407917482,2025,OpenAlex-B,Blockchain with Lightweight Encryption Model for Identity Management in Remote Health Care,10.1007/978-981-97-9266-5_3,NR,OpenAlex,1
+OA:W4409804846,2025,OpenAlex-B,Q-Auth: Decentralized and Quantum-Secure Authentication Protocol for Vehicular Networks,10.1007/978-3-031-89350-6_1,NR,OpenAlex,1
+OA:W4408278933,2025,OpenAlex-B,Proposing ZKP Scheme Based on the RSA Cryptosystem and Cryptographic Hash Function for IoT Devices Authentication in Smart Home Network,10.1007/978-3-031-80943-9_47,NR,OpenAlex,1
+OA:W4408287882,2025,OpenAlex-B,A Verifiable Data Registry for Secure and Scalable Decentralised Identity Management in the IoT Context,10.1007/978-3-031-76459-2_25,NR,OpenAlex,1
+OA:W4411334020,2025,OpenAlex-B,An adaptive deep learning-based user authentication with digitally signed optimal key-aided encryption for secured mobile edge computing data storage in blockchain,10.1016/j.comnet.2025.111482,NR,OpenAlex,1
+OA:W4414194778,2025,OpenAlex-B,SKAP: secure blockchain-based key agreement protocol for healthcare environment,10.1007/s10586-025-05447-1,NR,OpenAlex,1
+OA:W7215120988,2025,OpenAlex-B,A Novel Authentication Method Using Cryptarithmetic Puzzle with Data Confidentiality Using RSA-2048 bit for E-Commerce Applications,10.5220/0014844200004938,NOBC,OpenAlex,1
+OA:W4409055373,2025,OpenAlex-B,Decentralized Continuous Group Key Agreement for UAV Ad-Hoc Network,10.1007/978-981-96-4566-4_4,NR,OpenAlex,1
+OA:W4409800592,2025,OpenAlex-B,Enhancing user verification and data security scheme for fog computing using self sovereign identification,10.1016/j.adhoc.2025.103876,NR,OpenAlex,1
+OA:W4407599283,2025,OpenAlex-B,Quantum-safe identity-based designated verifier signature for BIoMT,10.1016/j.sysarc.2025.103362,NR,OpenAlex,1
+OA:W7160821468,2026,OpenAlex-B,Matrix-based blockchain-integrated certificateless signature scheme for secure Industrial Internet of Things edge device authentication,10.1016/j.compeleceng.2026.111227,NR,OpenAlex,1
+OA:W7220665677,2026,OpenAlex-B,Unlocking Internet of Things Security: Blockchain Authentication Breakthroughs,10.5281/zenodo.24472019,PREPRINT,OpenAlex,0
+OA:W7211974653,2026,OpenAlex-B,Blockchain-assisted cross-domain batch authentication and key agreement scheme for IIoT,10.1016/j.sysarc.2026.103986,NR,OpenAlex,1
+OA:W7220853617,2026,OpenAlex-B,A lightweight distributed authentication and key agreement protocol for IoT based on public blockchain and PUFs,10.1016/j.comnet.2026.112822,NR,OpenAlex,1
+OA:W7117970538,2026,OpenAlex-B,AI-Driven Blockchain Authentication Scheme for Enhancing Security in the Internet of Vehicles,10.1007/978-981-96-9239-2_27,NR,OpenAlex,1
+OA:W7126372611,2026,OpenAlex-B,Reliable Authentication of IOT Using Kerberos and Blockchain,10.1007/978-3-032-14534-5_17,NR,OpenAlex,1
+OA:W7163143691,2026,OpenAlex-B,"Blockchain-enabled secure, lightweight self-sovereign identification and authentication framework for access management of IoT devices",10.1007/s10586-026-06005-z,NR,OpenAlex,1
+OA:W7214220241,2026,OpenAlex-B,Development Of Blockchain Authentication Model In IOT Network,10.5281/zenodo.22912456,PREPRINT,OpenAlex,0
+OA:W7196958118,2026,OpenAlex-B,Blockchain-Based Lightweight Anonymous Authentication Scheme for Security Enhancement in Internet of Medical Things Environment,10.22967/hcis.2026.16.039,NR,OpenAlex,1
+OA:W7214231992,2026,OpenAlex-B,BAS-IoV: lightweight blockchain-based authentication for secure and scalable internet of vehicles,10.1007/s10586-026-06595-8,NR,OpenAlex,1
+OA:W4405175395,2026,OpenAlex-B,Blockchain-PUF based two-factor authentication and key agreement scheme in IoV,10.1016/j.jisa.2026.104494,NR,OpenAlex,1
+OA:W7117996328,2026,OpenAlex-B,Blockchain-Driven Scalable Authentication for Urban IoT Applications,10.1007/978-3-032-10122-8_4,NR,OpenAlex,1
+OA:W7172552774,2026,OpenAlex-B,Research on Identity Authentication and Management with PUF Integration on Blockchain Trusted Sensors,10.1007/978-981-92-2973-4_8,NR,OpenAlex,1
+OA:W7155365911,2026,OpenAlex-B,TACA: Blockchain-Based Traceable and Anonymous Cross-Domain Authentication Scheme for IIoT,10.1007/978-3-032-23447-6_10,NR,OpenAlex,1
+OA:W7151838081,2026,OpenAlex-B,On the Design of PUF-Based Authentication Protocols for IIoT,10.1007/978-3-032-16995-2_33,NR,OpenAlex,1
+OA:W7118210453,2026,OpenAlex-B,Evaluating Student Awareness And Acceptance Of Block-Chain Authentication framework In IoT Applications,10.13140/rg.2.2.30305.77920,PREPRINT,OpenAlex,0
+OA:W7160067091,2026,OpenAlex-B,A Blockchain-Based Four-Factor Authentication and Key Agreement Protocol for Wireless Medical Sensor Networks,10.1007/978-3-032-23456-8_3,NR,OpenAlex,1
+OA:W7117964326,2026,OpenAlex-B,"A Lightweight Authentication Framework for IoT Using Blockchain, ECC, and ZKP",10.1007/978-3-032-03695-7_18,NR,OpenAlex,1
+OA:W7162430344,2026,OpenAlex-B,Blockchain-Based Authentication Protocols for IoT-Enabled Smart Cities,10.5281/zenodo.20392187,PREPRINT,OpenAlex,0
+OA:W7170038390,2026,OpenAlex-B,Blockchain-based zero-trust continuous authentication scheme for medical IoT,10.1016/j.jpdc.2026.105333,NR,OpenAlex,1
+OA:W7130557949,2026,OpenAlex-B,Blockchain-Based authentication framework for edge computing,10.1007/s10586-026-05952-x,NR,OpenAlex,1
+OA:W7172224447,2026,OpenAlex-B,Residual network-based authentication scheme with cooperative weight sharing for the Internet of Vehicles,10.1016/j.comnet.2026.112627,NR,OpenAlex,1
+OA:W7160135100,2026,OpenAlex-B,A Re-authentication Scheme Based on Blockchain and Reinforcement Learning,10.1007/978-3-032-23456-8_4,NR,OpenAlex,1
+OA:W7125794097,2026,OpenAlex-B,IoT-Driven RFID Authentication in Pharma Logistics,10.1007/978-3-032-13803-3_8,NR,OpenAlex,1
+OA:W7161476821,2026,OpenAlex-B,AUTHENTICATING IOT DEVICES WITHOUT REVEALING THEIR RF FINGERPRINTS: A ZERO-KNOWLEDGE FRAMEWORK ON BLOCKCHAIN,10.5281/zenodo.20253094,PREPRINT,OpenAlex,0
+OA:W7147675842,2026,OpenAlex-B,Secure Device Authentication and Data Encryption Using Fog-Blockchain Integration in H-IoT,10.1007/978-3-032-14186-6_10,NR,OpenAlex,1
+OA:W7117962100,2026,OpenAlex-B,6G-IoT-Enabled Authentication Framework for Secure Waterborne Transportation Systems Using Blockchain,10.1007/978-981-96-6941-7_2,NR,OpenAlex,1
+OA:W7224991497,2026,OpenAlex-B,IMPLEMENTATION OF A BLOCKCHAIN-ENABLED SECURE IOT NETWORKING FRAMEWORK FOR DECENTRALIZED DEVICE AUTHENTICATION AND DATA INTEGRITY,10.5281/zenodo.23832081,PREPRINT,OpenAlex,0
+OA:W7214062634,2026,OpenAlex-B,Blockchain-ECC-Based Mutual Authentication for Secure IoMT in 5G Sensor,10.1007/978-3-032-28100-5_37,NR,OpenAlex,1
+OA:W7168090994,2026,OpenAlex-B,Blockchain Integration in IoMT for Secure Device Authentication in Remote Patient Monitoring,10.1007/978-3-032-24929-6_28,NR,OpenAlex,1
+OA:W7204263794,2026,OpenAlex-B,A Blockchain-Enabled Cybersecurity Framework for IoT-Driven Smart Campuses: Toward Decentralized Authentication and Access Governance,10.55041/ijsrem66951,NR,OpenAlex,1
+OA:W7124975459,2026,OpenAlex-B,Research on an Efficient Cross-Domain Authentication Scheme that is Based on Blockchain and Edge Computing,10.1007/978-981-95-5294-8_37,NR,OpenAlex,1
+OA:W7208822545,2026,OpenAlex-B,Blockchain based intelligent authentication and privacy-preserving information sharing in internet of vehicles networks for smart cities using temporal dynamic graph neural network,10.1016/j.compeleceng.2026.111354,NR,OpenAlex,1
+OA:W7225161532,2026,OpenAlex-B,Hybrid Chunking and Blockchain-Oriented Secure Deduplication with Federated Authentication for ScalableIIoT–Cloud Ecosystem,10.1007/s42417-026-02846-5,NR,OpenAlex,1
+OA:W7135010293,2026,OpenAlex-B,A blockchain based authentication protocol for secure autonomous vehicles communication in acoustic networks,10.1016/j.ins.2026.123361,NR,OpenAlex,1
+OA:W7160451540,2026,OpenAlex-B,Scalable and Secure Remote Authentication for Resource-Constrained IoT-Based Smart Homes,10.1007/978-3-032-20533-9_45,NR,OpenAlex,1
+OA:W7212419993,2026,OpenAlex-B,Quantum-safe UAV-assisted blockchain authentication for secure vehicle communications in ITS,10.1016/j.vehcom.2026.101080,NR,OpenAlex,1
+OA:W7222344475,2026,OpenAlex-B,APELS: An Adaptive PUF-ECC Lightweight Security Framework for Encryption and Authentication in Resource-Constrained IoT Networks (A Survey and Novel Framework for Securing the Internet of Things),10.5281/zenodo.23393394,PREPRINT,OpenAlex,0
+OA:W7165912833,2026,OpenAlex-B,BEdX25519: A lightweight authenticated key exchange protocol for secure IoT device-to-device (D2D) communication using blockchain and elliptic curve cryptography,10.1016/j.jisa.2026.104539,NR,OpenAlex,1
+OA:W7130694692,2026,OpenAlex-B,Decentralised Data Logging Architecture Secured by Dual Authentication,10.5281/zenodo.18712953,PREPRINT,OpenAlex,0
+OA:W7128954635,2026,OpenAlex-B,Secure Post-quantum Authentication for Wearable Healthcare Devices,10.1007/978-3-032-16038-6_22,NR,OpenAlex,1
+OA:W7202075036,2026,OpenAlex-B,AI-assisted wireless edge authentication with Hyperelliptic Curve Cryptography and optimized blockchain for intelligent vehicular networks,10.1016/j.compeleceng.2026.111435,NR,OpenAlex,1
+OA:W7164022313,2026,OpenAlex-B,Risk-Aware Break-Glass Authentication Mechanism for Smart Healthcare,10.1007/s40009-026-02319-z,NR,OpenAlex,1
+OA:W7202356947,2026,OpenAlex-B,A Privacy-by-Design Framework for Secure Handover and Authentication in 5G Mobile Networks,10.1007/978-3-032-32726-0_20,NR,OpenAlex,1
+OA:W7223222636,2026,OpenAlex-B,Survey on IoT-Based Smart Ration Dispensing System Using RFID Authentication and STM32-Controlled Weight-Verified Dispensing,10.5281/zenodo.23561463,PREPRINT,OpenAlex,0
+OA:W7161846590,2026,OpenAlex-B,An Efficient and Trusted Authentication Scheme for Devices Supply Chain Based on Transitive Signature and Merkle Tree,10.1007/978-3-032-20080-8_8,NR,OpenAlex,1
+OA:W7172295986,2026,OpenAlex-B,Blockchain-Enabled Secure Identity Management with ML-Driven Threat Analytics,10.1007/978-3-032-30005-8_6,NR,OpenAlex,1
+OA:W7167705863,2026,OpenAlex-B,Dual-Level Contextual Attention Scalable Quantum Non-local Network–Driven Cryptographic Authentication for Secure IoT Data Protection and Intrusion Detection,10.1007/s40998-026-01148-6,NR,OpenAlex,1
+OA:W7165055989,2026,OpenAlex-B,Big data authentication and security management in smart dairy farming using blockchain with expressive ontology-based access control mechanism,10.1007/s10586-026-06207-5,NR,OpenAlex,1
+OA:W7235095360,2026,OpenAlex-B,"A Comprehensive Architectural, Cryptographic, and Trust-Theoretic Analysis of Blockchain-Enabled 6G Internet of Vehicles (IoV) and Autonomous Vehicular Ad-Hoc Networks (VANETs): From Zero Knowledge Handover Authentication to Subjective-Logic Reputation and Edge Offloading",10.5281/zenodo.24305850,PREPRINT,OpenAlex,0
+OA:W7167260698,2026,OpenAlex-B,Privacy-Preserving Cross-Domain Authentication in IoV with Lightweight SM2 Group Signatures,10.1007/978-3-032-22503-0_16,NR,OpenAlex,1
+OA:W7118003120,2026,OpenAlex-B,Reference Architecture Based on DLT for Identity Management and Cybersecurity in Interconnected Robotic Systems,10.1007/978-3-032-05877-5_28,NR,OpenAlex,1
+OA:W7172115416,2026,OpenAlex-B,Blockchain-driven authenticated cryptography-based Canetti–Krawczyk security leakage policy for energy transition in e-shared mobility transportation and charging station with applied renewable diversified utilization and social-travel welfare in sustainable cities,10.1016/j.scs.2026.107764,NR,OpenAlex,1
+OA:W7160904808,2026,OpenAlex-B,B-Ipv6: A Blockchain-Based Decentralized Identity And Access Control Framework For Secure Ipv6 Networks,10.5281/zenodo.20145958,PREPRINT,OpenAlex,0
+OA:W4303684813,2022,OpenAlex,A blockchain assisted multi-gateway authentication scheme for IIoT based on group,10.1007/s12083-022-01386-5,NR,OpenAlex,1
+OA:W7213644638,2022,OpenAlex,Blockchain-Enabled Trust Management for Autonomous Multi-Robot Systems,10.5281/zenodo.22843851,PREPRINT,OpenAlex,0
+OA:W4388024390,2023,OpenAlex,Secure Internet of medical Things (IoMT) based on ECMQV-MAC authentication protocol and EKMC-SCP blockchain networking,10.1016/j.ins.2023.119783,NR,OpenAlex,1
+OA:W4396866422,2024,OpenAlex,Improved blockchain-based user authentication protocol with ring signature for internet of medical things,10.1007/s12083-024-01716-9,NR,OpenAlex,1
+OA:W4404917549,2024,OpenAlex,A data sharing scheme based on blockchain for privacy protection certification of Internet of Vehicles,10.1016/j.vehcom.2024.100864,NR,OpenAlex,1
+OA:W4413312581,2025,OpenAlex,A Blockchain-Based Self-Sovereign Identity Management Framework for Internet of Things,10.1007/978-981-96-4741-5_26,NR,OpenAlex,1
+OA:W4414051075,2025,OpenAlex,Blockchain and deep learning-enabled IoT device-to-device authentication approach for smart cities using 5th generation technology,10.1016/j.engappai.2025.112141,NR,OpenAlex,1
+OA:W4412021034,2025,OpenAlex,PBAS: A blockchain-assisted priority-based batch authentication scheme for secure and scalable vehicular networks,10.1016/j.comnet.2025.111500,NR,OpenAlex,1
+OA:W4410200154,2025,OpenAlex,LEBFL: Lightweight authentication and efficient consensus for blockchained federated learning in vehicle–road cooperation systems with AIoT,10.1016/j.comcom.2025.108196,NR,OpenAlex,1
+OA:W7211894842,2026,OpenAlex,SSI-guard: A blockchain-based self-sovereign identity framework with machine learning-augmented authentication for smart city IoT,10.1016/j.comnet.2026.112731,NR,OpenAlex,1
+OA:W7167414782,2026,OpenAlex,BEIT: Blockchain-Enabled Internet of Vehicles Trust with Vehicle Authentication Handover,10.1007/978-981-95-7350-9_15,NR,OpenAlex,1
+OA:W7147590425,2026,OpenAlex,An Advanced Security Authentication Integrating Blockchain and Bayesian Regularization Back Propagation Neural Network for Protection of Wearable and Implantable Medical Devices in IoT Based Healthcare Environment,10.1007/s44174-025-00612-x,NR,OpenAlex,1
+OA:W7169599595,2026,OpenAlex,Blockchain‑Anchored Security for IoT–Edge Cyber‑Physical Systems: A Zero‑Trust Architecture with Decentralized Identity and Smart Contracts,10.1007/978-3-032-22249-7_17,NR,OpenAlex,1
+OA:W7244095550,2026,OpenAlex,Conceptual Architecture of a Secure IoT System for Geotechnical Landslide Monitoring Based on Fiber-Optic Sensors and Blockchain Technology,10.5281/zenodo.24870681,PREPRINT,OpenAlex,0
+IEEE:IEEE12,2024,IEEE,A Review of Blockchain based Decentralised Authentication Solutions and their improvement through Metamask,10.1109/aibthings63359.2024.10863348,OFFSCOPE,IEEE,0
+IEEE:IEEE34,2022,IEEE,Blockchain-Based Identity Management System and Self-Sovereign Identity Ecosystem: A Comprehensive Survey,10.1109/access.2022.3216643,OFFSCOPE,IEEE,0
+IEEE:IEEE40,2022,IEEE,Retracted: Investigating the Role of Block Chain to Secure Identity in IoT for Industrial Automation,10.1109/smart55829.2022.10047385,RETRACT,IEEE,0
+IEEE:IEEE49,2025,IEEE,Decentralized Secure Identity and Access System with Integrated Blockchain Technique,10.1109/i-smac65734.2025.11597637,OFFSCOPE,IEEE,0
+IEEE:IEEE52,2023,IEEE,Building a Cross-Chain Identity: A Self-Sovereign Identity-Based Framework,10.1109/dapps57946.2023.00029,OFFSCOPE,IEEE,0
+IEEE:IEEE59,2023,IEEE,Combining Verifiable Credentials and Blockchain Tokens for Traceable and Offline Token Operations,10.1109/wf-iot58464.2023.10539518,OFFSCOPE,IEEE,0
+IEEE:IEEE65,2022,IEEE,A New Approach to Constructing Decentralized Identifier for Secure and Flexible Key Rotation,10.1109/jiot.2021.3121722,OFFSCOPE,IEEE,0
+IEEE:IEEE68,2026,IEEE,Distributed Ledger Technology (DLT) based Blockchain-based Architecture for Decentralized Identity Management Systems,10.1109/evst69093.2026.11660628,OFFSCOPE,IEEE,0
+IEEE:IEEE70,2022,IEEE,Self-Sovereign Identity as a Service: Architecture in Practice,10.1109/compsac54236.2022.00244,OFFSCOPE,IEEE,0
+IEEE:IEEE76,2025,IEEE,Decentralized Approach to 4G Identity Management Using Self-Sovereign Identity and Blockchain,10.1109/iceccme64568.2025.11277640,OFFSCOPE,IEEE,0
+IEEE:IEEE80,2024,IEEE,Blockchain Based Digital Identity Solution,10.1109/idciot59759.2024.10467241,OFFSCOPE,IEEE,0
+IEEE:IEEE86,2026,IEEE,Orchestrating Multi-Issuer Credentials in Self-Sovereign Identity: An Implementation with Proof of Ownership,10.1109/iscc70364.2026.11740056,OFFSCOPE,IEEE,0
+IEEE:IEEE103,2024,IEEE,zkSSI: A Zero-Knowledge-Based Self-Sovereign Identity Framework,10.1109/blockchain62396.2024.00043,OFFSCOPE,IEEE,0
+IEEE:IEEE106,2024,IEEE,A Trustworthy Framework for Multi-Cloud Service Management: Self-Sovereign Identity Integration,10.1109/tnse.2024.3361809,OFFSCOPE,IEEE,0
+IEEE:IEEE113,2025,IEEE,Decentralized and Cyber Security Solutions for Life Long Learning Through Micro-Credentials: an Approach Taken by the University of Ljubljana,10.23919/softcom66362.2025.11197407,OFFSCOPE,IEEE,0
+IEEE:IEEE116,2024,IEEE,Data Aggregation Management With Self-Sovereign Identity in Decentralized Networks,10.1109/tnsm.2024.3451995,OFFSCOPE,IEEE,0
+IEEE:IEEE124,2025,IEEE,SoK: A Taxonomy for Distributed-Ledger-Based Identity Management,10.1109/cvc65719.2025.00015,OFFSCOPE,IEEE,0
+IEEE:IEEE126,2026,IEEE,Secure Identity Verification with Distributed Ledger Technology to Manage Decentralized Trust,10.1109/icctwc68241.2026.11583283,OFFSCOPE,IEEE,0
+IEEE:IEEE127,2022,IEEE,Retracted: The Multi-Layer Security Network Authentication System Development Through Blockchain Technology,10.1109/ic3i56241.2022.10072859,RETRACT,IEEE,0
+IEEE:IEEE132,2025,IEEE,Introduction to Self-Sovereign Identity: Foundations and Barriers to Adoption,10.1109/icdlt66400.2025.11466669,OFFSCOPE,IEEE,0
+IEEE:IEEE134,2025,IEEE,RadChain Connect: Integration Between Blockchain and FreeRADIUS for Secure Authentication in Wi-Fi Networks/Web Environment,10.1109/icoin63865.2025.10992748,OFFSCOPE,IEEE,0
+IEEE:IEEE137,2023,IEEE,Blockchain-based Distributed Identity Cryptography Key Management,10.1109/iccrd56364.2023.10080490,OFFSCOPE,IEEE,0
+IEEE:IEEE139,2024,IEEE,Building Trustworthy Twin-Based Systems With Self-Sovereign Identities,10.1109/access.2024.3507924,OFFSCOPE,IEEE,0
+IEEE:IEEE140,2024,IEEE,Distributed Authentication using Self Sovereign Identities,10.1109/iceti63946.2024.10777147,OFFSCOPE,IEEE,0
+IEEE:IEEE152,2023,IEEE,Blockchain-based Mutual Authentication Model for Customer Services,10.1109/icoict58202.2023.10262409,OFFSCOPE,IEEE,0
+IEEE:IEEE155,2022,IEEE,Retracted: Blockchain-Based Secure Mengers Authentication for Industrial IoT,10.1109/smart55829.2022.10046934,RETRACT,IEEE,0
+IEEE:IEEE156,2025,IEEE,"B-DDIM: Blockchain-Driven Decentralized Digital Identity Management Framework to Ensure Security, Privacy, and Interoperability",10.1109/iot69654.2025.11297704,OFFSCOPE,IEEE,0
+IEEE:IEEE162,2025,IEEE,Enhancing Digital KYC Processes with Blockchain-Based Self-Sovereign Identity,10.1109/icdlt66400.2025.11466527,OFFSCOPE,IEEE,0
+IEEE:IEEE164,2022,IEEE,Retracted: Examining the Role of Block Chain to Secure Identity in IOT for Industry 4.0,10.1109/ic3i56241.2022.10072516,RETRACT,IEEE,0
+IEEE:IEEE168,2022,IEEE,Distributed ledger-based authentication and authorization for Industrie 4.0 components,10.1109/indin51773.2022.9976141,OFFSCOPE,IEEE,0
+IEEE:IEEE175,2023,IEEE,Blockchain-based Identity and Access Management in a Community Cloud,10.23919/softcom58365.2023.10271602,OFFSCOPE,IEEE,0
+IEEE:IEEE184,2026,IEEE,High-Accuracy Detection In AI-Enhanced Blockchain-based Identity and Access Management System,10.1109/icima68728.2026.11564218,OFFSCOPE,IEEE,0
+IEEE:IEEE190,2022,IEEE,Distributed Authentication Method for Power Grid Based on Consortium Blockchain,10.1109/icwcapp57292.2022.00014,OFFSCOPE,IEEE,0
+IEEE:IEEE199,2022,IEEE,Retracted: The Development of the Multi-Layer Security Network Authentication System using Blockchain Technology,10.1109/smart55829.2022.10046927,RETRACT,IEEE,0
+IEEE:IEEE202,2024,IEEE,CMS: A Consortium Management Solution for Decentralized Identifier Resolution,10.1109/i-coste63786.2024.11024649,OFFSCOPE,IEEE,0
+IEEE:IEEE204,2022,IEEE,Leveraging Self-Sovereign Identity in Decentralized Data Aggregation,10.1109/sds57574.2022.10062918,OFFSCOPE,IEEE,0
+IEEE:IEEE206,2026,IEEE,Blockchain-Based Privacy-Preserving Intellectual Property Authentication Method,10.1109/icitsif69060.2026.11608446,OFFSCOPE,IEEE,0
+IEEE:IEEE209,2024,IEEE,Improved LTE-R Access Authentication Scheme Based on Blockchain and Secgear,10.1109/jiot.2023.3325904,OFFSCOPE,IEEE,0
+IEEE:IEEE211,2025,IEEE,Accountable Many-to-One Signature With Short Verification Key for Self-Sovereign Identity,10.1109/tdsc.2025.3564853,OFFSCOPE,IEEE,0
+IEEE:IEEE216,2025,IEEE,Hierarchical Batch Optimized Merkle Trees: An Efficient Blockchain Based Approach for Credential Revocation in SSI System,10.1109/icirca65293.2025.11089602,OFFSCOPE,IEEE,0
+IEEE:IEEE218,2024,IEEE,T-ATMChain: Blockchain-based identity authentication for air traffic management,10.23919/jcc.ea.2021-0718.202401,OFFSCOPE,IEEE,0
+IEEE:IEEE223,2023,IEEE,Research Progress of Identity Management Based on Blockchain Technology,10.1109/cac59555.2023.10450204,OFFSCOPE,IEEE,0
+IEEE:IEEE230,2025,IEEE,"A Scalable and Secure Smart Voting Framework using Dual-Storage, Blockchain Ledger, and Facial Recognition for Tamper-Proof Biometric Authentication",10.1109/ic3it66137.2025.11341438,OFFSCOPE,IEEE,0
+IEEE:IEEE238,2023,IEEE,Decentralized Identity Management for Secure Resource Sharing in O-RAN,10.1109/cloudnet59005.2023.10490052,OFFSCOPE,IEEE,0
+IEEE:IEEE239,2025,IEEE,A Trustworthy and Traceable Identity Authentication Framework Leveraging Zero-Knowledge Proofs,10.1109/bigdata66926.2025.11402389,OFFSCOPE,IEEE,0
+IEEE:IEEE240,2025,IEEE,SoK: Credential-Based Trust Management in Decentralized Ledger Systems,10.1109/trustcom66490.2025.00197,OFFSCOPE,IEEE,0
+IEEE:IEEE241,2025,IEEE,Protecting Virtual Economies: A Blockchain-Based Anti-Phishing Authentication Protocol for Metaverse Applications,10.1109/jiot.2025.3554788,OFFSCOPE,IEEE,0
+IEEE:IEEE245,2026,IEEE,A Survey on Credential Revocation and DID Deactivation in Self-Sovereign Identity Systems,10.1109/access.2025.3649792,OFFSCOPE,IEEE,0
+IEEE:IEEE248,2025,IEEE,Enhanced Blockchain-Based Big Data Authentication for Distributed Environments: An Analytical Study,10.1109/iatmsi64286.2025.10984486,OFFSCOPE,IEEE,0
+IEEE:IEEE249,2024,IEEE,Blockchain-Based Privacy-Preserving Authentication With Hierarchical Access Control Using Polynomial Commitment for Mobile Cloud Computing,10.1109/jiot.2024.3361506,OFFSCOPE,IEEE,0
+IEEE:IEEE256,2025,IEEE,Decentralizing Trust: A Comparative Analysis of Sovrin and EBSI in Self-Sovereign Identity Frameworks,10.1109/icrito66076.2025.11241809,OFFSCOPE,IEEE,0
+IEEE:IEEE258,2025,IEEE,Decentralized Authentication Scheme Incorporating Reputation and Attribute Signature for Cross-Web3 Applications,10.1109/jiot.2025.3525698,OFFSCOPE,IEEE,0
+IEEE:IEEE268,2022,IEEE,11 Digital Forensics Identity to Improve Transparency in Block Chain Technology Using Artificial Intelligence,,OFFSCOPE,IEEE,0
+IEEE:IEEE270,2026,IEEE,AnonHire: A Decentralized Framework for Private and Verifiable Credentials,10.1109/ic3et64989.2026.11467232,OFFSCOPE,IEEE,0
+IEEE:IEEE271,2024,IEEE,EduCredPH: Towards a Permissioned Blockchain Network for Educational Credentials Verification System,10.1109/iciet60671.2024.10542756,OFFSCOPE,IEEE,0
+IEEE:IEEE274,2025,IEEE,Securing Biometric Authentication System using Blockchain Technology,10.1109/icstsn67075.2025.11397935,OFFSCOPE,IEEE,0
+IEEE:IEEE298,2024,IEEE,Artificial Intelligence for Detecting Cyber Attacks in Deepfake & Identity Theft,10.1109/iccubea61740.2024.10774771,OFFSCOPE,IEEE,0
+IEEE:IEEE299,2025,IEEE,Tokenizing Trust: Leveraging Blockchain and AI to Develop Next-Generation Two-Factor Authentication,10.1109/qpain66474.2025.11172166,OFFSCOPE,IEEE,0
+IEEE:IEEE309,2025,IEEE,IVBlock: A Blockchain-Based Digital Identity Verification System,10.1109/southeastcon56624.2025.10971644,OFFSCOPE,IEEE,0
+IEEE:IEEE317,2024,IEEE,Advancing Digital Forensics: Harnessing Blockchain for Evidence Authentication,10.1109/icacctech65084.2024.00044,OFFSCOPE,IEEE,0
+IEEE:IEEE320,2026,IEEE,Securing Legal Identity for Third-Gender Individuals Using Distributed Ledger-Based Verification Systems,10.1109/ic3et64989.2026.11467284,OFFSCOPE,IEEE,0
+IEEE:IEEE322,2026,IEEE,HAIGS: A Heterogeneous Handover Authentication Scheme Based on Identity Group Signcryption,10.1109/jiot.2026.3707787,OFFSCOPE,IEEE,0
+IEEE:IEEE324,2025,IEEE,A Blockchain-Integrated Biometric Authentication Framework Using Fingerprint Recognition and Machine Learning,10.1109/swc65939.2025.00048,OFFSCOPE,IEEE,0
+IEEE:IEEE325,2024,IEEE,BAKA: Biometric Authentication and Key Agreement Scheme Based on Fuzzy Extractor for Wireless Body Area Networks,10.1109/jiot.2023.3302620,OFFSCOPE,IEEE,0
+IEEE:IEEE328,2026,IEEE,Zero-Trust Access Control Via Blockchain-Backed Identity and AI-Based Anomaly Detection,10.1109/signass67826.2026.11480024,OFFSCOPE,IEEE,0
+IEEE:IEEE331,2024,IEEE,FutureDID: A Fully Decentralized Identity System With Multi-Party Verification,10.1109/tc.2024.3398509,OFFSCOPE,IEEE,0
+IEEE:IEEE333,2024,IEEE,A Taxonomy of Challenges for Self-Sovereign Identity Systems,10.1109/access.2024.3357940,OFFSCOPE,IEEE,0
+IEEE:IEEE341,2026,IEEE,Academic Credential Verification with Blockchain and Skill-Based Role Prediction,10.1109/icosics70095.2026.11746598,OFFSCOPE,IEEE,0
+IEEE:IEEE344,2026,IEEE,Leveraging Identity and Access Management to Mitigate Insider Threats,10.1109/menacomm69507.2026.11532885,OFFSCOPE,IEEE,0
+IEEE:IEEE345,2022,IEEE,A Blockchain-based Privacy-Preserving Scheme for Cross-domain Authentication,10.1109/trustcom56396.2022.00136,OFFSCOPE,IEEE,0
+IEEE:IEEE347,2026,IEEE,A Mobile-Centric Decentralized Authentication Framework with On-Chain Revocation and Real-Time Verification,10.1109/icadcs70036.2026.11582997,OFFSCOPE,IEEE,0
+IEEE:IEEE352,2025,IEEE,TSS-ZKP: Enabling Blockchain Account Supervision Without Compromising User Identity,10.1109/jiot.2025.3577616,OFFSCOPE,IEEE,0
+IEEE:IEEE353,2024,IEEE,Blockchain-Based Fellowship Management System with Zero-Knowledge Credential Verification,10.1109/smart63812.2024.10882489,OFFSCOPE,IEEE,0
+IEEE:IEEE354,2023,IEEE,The Impact of Adopting Blockchain-based Identity Access Management: Current Applications and Potential Directions,10.1109/icaaic56838.2023.10140585,OFFSCOPE,IEEE,0
+IEEE:IEEE355,2026,IEEE,Quantum-Resilient Blockchain Authentication for Secure Cloud Applications,10.1109/tqcebt67648.2026.11681913,OFFSCOPE,IEEE,0
+IEEE:IEEE361,2023,IEEE,An Identity-Based Adaptor Signature Scheme and its Applications in the Blockchain System,10.1109/ojcs.2023.3309836,OFFSCOPE,IEEE,0
+IEEE:IEEE363,2025,IEEE,Decentralized Blockchain-Based Digital Identity Management for Fraud Prevention in the U.S.,10.1109/icecet63943.2025.11472520,OFFSCOPE,IEEE,0
+IEEE:IEEE364,2025,IEEE,VeilLock: Privacy-First Decentralized Cloud Access – Anonymous Authentication and Secure Data Management in Cloud Environments,10.1109/iceca66444.2025.11382935,OFFSCOPE,IEEE,0
+IEEE:IEEE366,2025,IEEE,Blockchain-Enabled Multi-Factor Identity Authentication Using Bcrypt Algorithm for Secure Cloud Access,10.1109/icercs65898.2025.11580715,OFFSCOPE,IEEE,0
+IEEE:IEEE370,2022,IEEE,Cross-Domain Self-Authentication Based Consortium Blockchain for Autonomous Valet Parking System,10.1109/access.2022.3199874,OFFSCOPE,IEEE,0
+IEEE:IEEE371,2024,IEEE,Enhanced Cyber Logic: A Robust Design of Identity based Encryption Mechanism to Secure Data using Blockchain Technology,10.1109/conit61985.2024.10626097,OFFSCOPE,IEEE,0
+IEEE:IEEE377,2026,IEEE,Unified Seamless Authenticated Key Agreement for Heterogeneous Train-to-Train Direct Communications Based on Distributed SDN,10.1109/tits.2026.3679971,OFFSCOPE,IEEE,0
+IEEE:IEEE380,2025,IEEE,DeepSecurePay: A Hybrid LSTM-Based Model with Multi-Factor Authentication for Real-Time Fraud Prevention,10.1109/ssitcon66133.2025.11342202,OFFSCOPE,IEEE,0
+IEEE:IEEE381,2026,IEEE,ZK-Sandbox: Zero-Knowledge Data Sandbox System for Enhancing End-to-End Security and Privacy of Verifiable Credentials,10.1109/jiot.2026.3662381,OFFSCOPE,IEEE,0
+IEEE:IEEE388,2022,IEEE,An access control and authentication scheme for secure data sharing in the decentralized cloud storage system,10.1109/ciot53061.2022.9766634,OFFSCOPE,IEEE,0
+IEEE:IEEE390,2025,IEEE,Assessing Robustness and Resistance to Attacks of an Authentication System Based on OpenID Connect Protocol and Ethereum Blockchain,10.1109/iceeng64546.2025.11031345,OFFSCOPE,IEEE,0
+IEEE:IEEE402,2023,IEEE,SPIDVerify: A Secure and Privacy-Preserving Decentralised Identity Verification Framework,10.1109/smartnets58706.2023.10215588,OFFSCOPE,IEEE,0
+IEEE:IEEE415,2023,IEEE,Smart Contract-based Authorization and Authentication in Cyber security,10.1109/peect59566.2023.00028,OFFSCOPE,IEEE,0
+IEEE:IEEE416,2026,IEEE,Proof-by-Asset: A Blockchain-Backed Model for Asset-Based Authentication,10.1109/isdfs69419.2026.11458918,OFFSCOPE,IEEE,0
+IEEE:IEEE419,2026,IEEE,CertiChain: A Cryptographic Ledger for Immutable Academic Credential Verification,10.1109/scse70081.2026.11499761,OFFSCOPE,IEEE,0
+IEEE:IEEE428,2025,IEEE,Integration of Fingerprint and Face Recognition for Voter Authentication using Convolutional Neural Networks,10.1109/ic2nc67409.2025.11376439,OFFSCOPE,IEEE,0
+IEEE:IEEE453,2023,IEEE,Cost-Efficient Anonymous Authentication Scheme Based on Set-Membership Zero-Knowledge Proof,10.1109/brains59668.2023.10316788,OFFSCOPE,IEEE,0
+IEEE:IEEE454,2025,IEEE,CONSENTIS - An Innovative Framework for Identity and Consent Management for EU Digital and Data Strategies,10.1109/csr64739.2025.11130087,OFFSCOPE,IEEE,0
+IEEE:IEEE458,2026,IEEE,Identity-Based Stealth Addresses: Enhancing Convenience and Regulation in Blockchain,10.1109/jiot.2026.3738089,OFFSCOPE,IEEE,0
+IEEE:IEEE465,2024,IEEE,Integrating Blockchain and Multi-Factor Authentication for Enhanced Cloud Security in Certificate Verification Systems,10.1109/icdcot61034.2024.10516190,OFFSCOPE,IEEE,0
+IEEE:IEEE467,2026,IEEE,Securing Digital Academic Credentials: An RBAC-Modified ERC-721 Smart Contract on Ethereum Sepolia,10.1109/icoseit71717.2026.11789875,OFFSCOPE,IEEE,0
+IEEE:IEEE469,2023,IEEE,Optimization with Blockchain based Secure Authentication and Collaborative Data Sharing Model in Cloud,10.1109/icccnt56998.2023.10306855,OFFSCOPE,IEEE,0
+IEEE:IEEE471,2024,IEEE,Oracle Based Privacy-Preserving Cross-Domain Authentication Scheme,10.1109/tsusc.2024.3350343,OFFSCOPE,IEEE,0
+IEEE:IEEE474,2024,IEEE,An Empirical Review of Security Models Used for Issuing Tamper Proof Certificates for Authentic Credentials,10.1109/idciot59759.2024.10467298,OFFSCOPE,IEEE,0
+IEEE:IEEE475,2023,IEEE,Online/Offline and History Indexing Identity-Based Fuzzy Message Detection,10.1109/tifs.2023.3309477,OFFSCOPE,IEEE,0
+IEEE:IEEE476,2024,IEEE,A Trustworthy Biological Assets Governance System Using Decentralized Identity,10.1109/cscloud62866.2024.00014,OFFSCOPE,IEEE,0
+IEEE:IEEE477,2024,IEEE,MPV: Enabling Fine-Grained Query Authentication in Hybrid-Storage Blockchain,10.1109/tkde.2024.3359173,OFFSCOPE,IEEE,0
+IEEE:IEEE483,2024,IEEE,Rivercare: Shaping the Decentralized Identity of Mother Nature on Blockchain through Care Activities of Stewards,10.1109/ithings-greencom-cpscom-smartdata-cybermatics62450.2024.00084,OFFSCOPE,IEEE,0
+IEEE:IEEE487,2026,IEEE,Artificial Intelligence Driven User Authentication and Authorization Integrity Framework for Secure Data Communication,10.1109/icriset69660.2026.11759036,OFFSCOPE,IEEE,0
+IEEE:IEEE489,2024,IEEE,A Secured Multiple Party Key Agreement Protocol Design Over Cloud Computing Platform by Using Statistical Data Analysis Logic,10.1109/icscss60660.2024.10624739,OFFSCOPE,IEEE,0
+IEEE:IEEE494,2023,IEEE,Secure Decentralized Identity Management using Blockchain,10.1109/trustcom60117.2023.00185,OFFSCOPE,IEEE,0
+IEEE:IEEE500,2023,IEEE,Confidential Certified Notification Protocol Using Rejectable Soulbound Tokens and Identity-Based Cryptography,10.1109/access.2023.3342446,OFFSCOPE,IEEE,0
+IEEE:IEEE502,2023,IEEE,Securing Online Quiz Management through Blockchain Technology and Three-Tier Cryptography with Hash-based Authentication,10.1109/i-smac58438.2023.10290272,OFFSCOPE,IEEE,0
+IEEE:IEEE503,2024,IEEE,Decentralized identity management based on autonomous identity in e-commerce and its application to key opinion leader,10.1049/icp.2024.4247,OFFSCOPE,IEEE,0
+IEEE:IEEE511,2026,IEEE,VN-Dict: Lightweight Authenticated Spatial Queries over Hybrid-Storage Blockchain,10.1109/icc59461.2026.11587901,OFFSCOPE,IEEE,0
+IEEE:IEEE514,2026,IEEE,Blockchain-Enabled Digital Credential Verification for Higher Education,10.1109/i-smac70384.2026.11747865,OFFSCOPE,IEEE,0
+IEEE:IEEE515,2025,IEEE,Defeating Multimodal Information Manipulation By A Web 3.0 Decentralized Identity (DID)-Based Accountability Framework,10.1109/aiiot65859.2025.11105270,OFFSCOPE,IEEE,0
+IEEE:IEEE520,2025,IEEE,Secure Data Transmission via Hybrid Lightweight Authentication Framework,10.1109/icscss64956.2025.11501115,OFFSCOPE,IEEE,0
+IEEE:IEEE522,2026,IEEE,"Privacy-Preserved Face Recognition Biometric Authentication Using FaceNet and Zero-Knowledge Proofs for Secure, Access Control on Decentralized Blockchain Networks",10.1109/iciscn67954.2026.11566528,OFFSCOPE,IEEE,0
+IEEE:IEEE523,2024,IEEE,Ethnos: An Ethereum-based Online Social Networking System with Two-Factor Authentication and Trust Score,10.1109/incacct61598.2024.10551197,OFFSCOPE,IEEE,0
+IEEE:IEEE527,2026,IEEE,Decentralized Digital Identity Management for Large Language Model Agents,10.1109/mcomstd.2025.3648666,OFFSCOPE,IEEE,0
+IEEE:IEEE529,2025,IEEE,"Cybersecurity and Behavioral Biometrics: Advancements, Challenges, and Future Directions in Authentication Systems",10.1109/icccit62592.2025.10928063,OFFSCOPE,IEEE,0
+IEEE:IEEE531,2026,IEEE,Toward Enhanced Security with Scalable Blockchain-Based Multi-Factor Authentication,10.1109/iwcmc69287.2026.11579808,OFFSCOPE,IEEE,0
+IEEE:IEEE532,2025,IEEE,Privacy-Preserving Data Analysis using Decentralized Blockchain-Based Authentication with Zero-Knowledge Cloud Auditing,10.1109/icdsis65355.2025.11070587,OFFSCOPE,IEEE,0
+IEEE:IEEE534,2025,IEEE,VChain: Establishing Trust Based on Verifiable Credential Chains,10.1109/icin64016.2025.10943065,OFFSCOPE,IEEE,0
+IEEE:IEEE536,2023,IEEE,Securing Zero Trust Networks: the Decentralized Host-to-Host Authentication Policy Enforcement,10.1109/trustcom60117.2023.00207,OFFSCOPE,IEEE,0
+IEEE:IEEE540,2024,IEEE,Overview on Credit Card Authentication System,10.1109/ic3iot60841.2024.10550241,OFFSCOPE,IEEE,0
+IEEE:IEEE541,2024,IEEE,Exploring the Future of Key Management and Authentication in Public Key Infrastructures,10.1109/ic3se62002.2024.10593204,OFFSCOPE,IEEE,0
+IEEE:IEEE545,2026,IEEE,Secure Farmer Identity Management Using Post-Quantum Cryptography and Blockchain Technology,10.1109/icosics70095.2026.11746776,OFFSCOPE,IEEE,0
+IEEE:IEEE550,2023,IEEE,An Efficient Decentralized Mutual Authentication Scheme Between Avatars for Metaverse,10.1109/ispa-bdcloud-socialcom-sustaincom59178.2023.00123,OFFSCOPE,IEEE,0
+IEEE:IEEE552,2026,IEEE,"A Multi-Layered Secure Online Voting Architecture with Simulated-Aadhaar Authentication, Biometric Liveness Detection, and Cryptographic Audit Control",10.1109/ecai69016.2026.11613677,OFFSCOPE,IEEE,0
+IEEE:IEEE560,2026,IEEE,Zero-Shot Disentanglement of Identity and Empathy in Native Full-Duplex Voice LLMs via Prosody-Preserving AdaIN Fusion,10.1109/aibthings71029.2026.11771307,OFFSCOPE,IEEE,0
+IEEE:IEEE562,2026,IEEE,PDRAA: An Efficient Privacy Data Retrieval Protocol With Anonymous Authorization Based on Verifiable Credential,10.1109/tnsm.2026.3681957,OFFSCOPE,IEEE,0
+IEEE:IEEE566,2026,IEEE,Self-Owned Digital Identity for Rural Farmers Using Sui Move Smart Contract,10.1109/percomworkshops68308.2026.11585240,OFFSCOPE,IEEE,0
+IEEE:IEEE574,2023,IEEE,"A Survey on Identity and Access Management for Cross-Domain Dynamic Users: Issues, Solutions, and Challenges",10.1109/access.2023.3279492,OFFSCOPE,IEEE,0
+IEEE:IEEE598,2025,IEEE,Beyond Passwords: The Essence and Impact of Multi-Factor Authentication in Cybersecurity,10.1109/incet64471.2025.11140909,OFFSCOPE,IEEE,0
+IEEE:IEEE602,2025,IEEE,Quantum-Resistant Identity and Access Management (IAM) System for Enterprises,10.1109/icicnis66685.2025.11315833,OFFSCOPE,IEEE,0
+IEEE:IEEE607,2024,IEEE,An Anti-Disguise Authentication System Using the First Impression of Avatar in Metaverse,10.1109/tifs.2024.3410527,OFFSCOPE,IEEE,0
+IEEE:IEEE613,2023,IEEE,Architectural Insights into TRUSTEE’s Authentication Manager: Leveraging SSI and eIDAS,10.1109/camad59638.2023.10478431,OFFSCOPE,IEEE,0
+X:X0,2022,Crossref,Anonymous Authentication on Trust in Blockchain-Based Mobile Crowdsourcing,10.1109/jiot.2020.3018878,DUP,Other,0
+X:X1,2022,Crossref,Blockchain-Based Data Storage With Privacy and Authentication in Internet of Things,10.1109/jiot.2020.3019074,DUP,Other,0
+X:X6,2022,Crossref,BPAF: Blockchain-Enabled Reliable and Privacy-Preserving Authentication for Fog-Based IoT Devices,10.1109/mce.2021.3061808,DUP,Other,0
+X:X7,2022,Crossref,A Blockchain-Based Mutual Authentication Scheme for Collaborative Edge Computing,10.1109/tcss.2021.3056540,DUP,Other,0
+X:X10,2022,Crossref,Private blockchain-envisioned drones-assisted authentication scheme in IoT-enabled agricultural environment,10.1016/j.csi.2021.103567,NR,Other,0
+X:X11,2022,Crossref,Blockchain-Based Secure and Lightweight Authentication for Internet of Things,10.1109/jiot.2021.3098007,DUP,Other,0
+X:X16,2022,Crossref,A Blockchain-Based Multidomain Authentication Scheme for Conditional Privacy Preserving in Vehicular Ad-Hoc Network,10.1109/jiot.2021.3107443,DUP,Other,0
+X:X18,2022,Crossref,Identity-Based Key Agreement for Blockchain-Powered Intelligent Edge,10.1109/jiot.2021.3111552,DUP,Other,0
+X:X21,2022,Crossref,Toward Cross-Domain Dynamic Accumulator Authentication Based on Blockchain in Internet of Things,10.1109/tii.2021.3116049,DUP,Other,0
+X:X23,2022,Crossref,Blockchain and PUF-Based Lightweight Authentication Protocol for Wireless Medical Sensor Networks,10.1109/jiot.2021.3117762,DUP,Other,0
+X:X28,2022,Crossref,CyberChain: Cybertwin Empowered Blockchain for Lightweight and Privacy-Preserving Authentication in Internet of Vehicles,10.1109/tvt.2021.3132961,DUP,Other,0
+X:X29,2022,Crossref,Blockchain-based group key agreement protocol for vehicular ad hoc networks,10.1016/j.comcom.2021.11.023,NR,Other,0
+X:X30,2022,Crossref,Sharing of encrypted lock keys in the blockchain-based renting house system from time- and identity-based proxy reencryption,10.23919/jcc.2021.00.010,DUP,Other,0
+X:X35,2022,Crossref,Blockchain-Assisted Distributed and Lightweight Authentication Service for Industrial Unmanned Aerial Vehicles,10.1109/jiot.2022.3142251,DUP,Other,0
+X:X36,2022,Crossref,DT-SSIM: A Decentralized Trustworthy Self-Sovereign Identity Management Framework,10.1109/jiot.2021.3112537,DUP,Other,0
+X:X40,2023,Crossref,Self-sovereign identity for healthcare using blockchain,10.1016/j.matpr.2021.03.083,NR,Other,0
+X:X45,2023,Crossref,Blockchain-Based Privacy-Preserving Authentication Model Intelligent Transportation Systems,10.1109/tits.2022.3158320,DUP,Other,0
+X:X46,2023,Crossref,BDRA: Blockchain and Decentralized Identifiers Assisted Secure Registration and Authentication for VANETs,10.1109/jiot.2022.3164147,DUP,Other,0
+X:X47,2023,Crossref,An Efficient Blockchain-Based Conditional Privacy-Preserving Authentication Protocol for VANETs,10.1109/tvt.2022.3204582,DUP,Other,0
+X:X50,2023,Crossref,Blockchain-Based One-Time Authentication for Secure V2X Communication Against Insiders and Authority Compromise Attacks,10.1109/jiot.2022.3224465,DUP,Other,0
+X:X55,2023,Crossref,Blockchain-Based Physically Secure and Privacy-Aware Anonymous Authentication Scheme for Fog-Based Vanets,10.1109/access.2022.3230448,DUP,Other,0
+X:X67,2024,Crossref,Blockchain-Enabled Privacy-Preserving Authentication Mechanism for Transportation CPS With Cloud-Edge Computing,10.1109/tem.2022.3159311,DUP,Other,0
+X:X69,2024,Crossref,A Blockchain-Based Mutual Authentication Method to Secure the Electric Vehicles’ TPMS,10.1109/tii.2023.3257294,DUP,Other,0
+X:X72,2024,Crossref,TokenDoc: Source Authentication With a Hybrid Approach of Smart Contract and RNN-Based Models With AES Encryption,10.1109/tem.2023.3282293,DUP,Other,0
+X:X73,2024,Crossref,Blockchain-Based Certificate-Free Cross-Domain Authentication Mechanism for Industrial Internet,10.1109/jiot.2023.3296506,DUP,Other,0
+X:X76,2024,Crossref,Cooperative Authentication Scheme for Heterogeneous Networks Based on Identity Group Signature and Blockchain,10.1109/tvt.2023.3303201,DUP,Other,0
+X:X77,2024,Crossref,Blockchain-Based Self-Sovereign Identity for Routing in Inter-Domain Networks,10.1109/mcom.004.2300244,DUP,Other,0
+X:X78,2024,Crossref,BAP: A Blockchain-Assisted Privacy-Preserving Authentication Protocol With User-Controlled Data Linkability for VANETs,10.1109/tiv.2023.3307699,DUP,Other,0
+X:X80,2024,Crossref,D-BLAC: A dual blockchain-based decentralized architecture for authentication and communication in VANET,10.1016/j.eswa.2023.121461,NR,Other,0
+X:X81,2024,Crossref,A Blockchain-Based Distributed and Intelligent Clustering-Enabled Authentication Protocol for UAV Swarms,10.1109/tmc.2023.3319544,DUP,Other,0
+X:X84,2024,Crossref,Lightweight Blockchain-Enhanced Mutual Authentication Protocol for UAVs,10.1109/jiot.2023.3324543,DUP,Other,0
+X:X85,2024,Crossref,Design of Blockchain and ECC-Based Robust and Efficient Batch Authentication Protocol for Vehicular Ad-Hoc Networks,10.1109/tits.2023.3310514,DUP,Other,0
+X:X88,2024,Crossref,An anonymous authentication scheme with conditional privacy-preserving for Vehicular Ad hoc Networks based on zero-knowledge proof and Blockchain,10.1016/j.adhoc.2023.103349,NR,Other,0
+X:X89,2024,Crossref,Blockchain-assisted verifiable certificate-based searchable encryption against untrusted cloud server for Industrial Internet of Things,10.1016/j.future.2023.11.016,NR,Other,0
+X:X90,2024,Crossref,A smart contract-based robotic surgery authentication system for healthcare using 6G-Tactile Internet,10.1016/j.comnet.2023.110133,NR,Other,0
+X:X99,2024,Crossref,HAFC: Handover Authentication Scheme Based on Fog Computing for 5G-Assisted Vehicular Blockchain Networks,10.1109/access.2024.3351278,DUP,Other,0
+X:X100,2024,Crossref,Retracted: Self-Sovereign Identity for Consented and Content-Based Access to Medical Records Using Blockchain,10.1155/2024/9851257,RETRACT,Other,0
+X:X107,2024,Crossref,RETRACTED: A novel DAG-blockchain structure for trusted routing in secure MANET-IoT environment,10.3233/jifs-232924,RETRACT,Other,0
+X:X111,2024,Crossref,Blockchain-based Traceability for Teak Identity: A Transformational Approach,10.13052/jmm1550-4646.2022,DUP,Other,0
+X:X113,2024,Crossref,Enhancing Privacy in VANET Cloud: A Blockchain-Powered Identity Authentication Framework,10.1007/s42979-024-03306-1,NR,Other,0
+X:X120,2024,Crossref,SS-DID: A Secure and Scalable Web3 Decentralized Identity Utilizing Multilayer Sharding Blockchain,10.1109/jiot.2024.3380068,DUP,Other,0
+X:X121,2024,Crossref,Know Your Device (KYD): a Blockchain-Based Self-sovereign Identity Management Framework for IoT Devices,10.1504/ijahuc.2024.10068514,NR,Other,0
+X:X123,2024,Crossref,RSHealth: A Ring Signature Scheme for Identity Anonymization and Transaction Privacy in Blockchain Based E-Healthcare Systems,10.1109/access.2024.3439611,DUP,Other,0
+X:X147,2025,Crossref,A novel blockchain-based anonymous roaming authentication scheme for VANET,10.1016/j.jisa.2024.103922,NR,Other,0
+X:X151,2025,Crossref,Blockchain-based secure authentication protocol for vehicular ad-hoc networks,10.1504/ijvics.2025.10074924,NR,Other,0
+X:X154,2025,Crossref,Blockchain-Assisted Revocable Cross-Domain Authentication for Vehicular Ad-Hoc Networks,10.1109/tdsc.2025.3549748,DUP,Other,0
+X:X155,2025,Crossref,Blockchain Heterogeneous Network Authentication Scheme Based on Batch Verification Group Signature,10.1109/jiot.2025.3530693,DUP,Other,0
+X:X162,2025,Crossref,Secure and effective authentication for 5G networks (SEA-5G) using blockchain,10.1007/s12652-024-04880-1,NR,Other,0
+X:X167,2025,Crossref,BAZAM: A Blockchain-Assisted Zero-Trust Authentication in Multi-UAV Wireless Networks,10.1109/jiot.2025.3602114,DUP,Other,0
+X:X168,2025,Crossref,BCCG: Blockchain-Assisted Cross-Domain and Group Authentication Protocol for Vehicle Networks,10.1109/jiot.2025.3603173,DUP,Other,0
+X:X169,2025,Crossref,DBVA: Double-layered blockchain architecture for enhanced security in VANET vehicular authentication,10.1016/j.comcom.2025.108048,NR,Other,0
+X:X170,2025,Crossref,A Redactable Blockchain-Assisted Application-Aware Authentication System for Internet of Drones,10.1109/jiot.2025.3562857,DUP,Other,0
+X:X180,2025,Crossref,Blockchain-assisted distributed lightweight anonymous two-way authentication protocol for UAV-UAV communication,10.1016/j.phycom.2025.102914,NR,Other,0
+X:X181,2025,Crossref,A secure and efficient authentication and key agreement protocol in blockchain-enabled VANETs,10.1016/j.compeleceng.2024.109947,NR,Other,0
+X:X186,2025,Crossref,Provably secure and lightweight authentication protocol using PUF and blockchain for smart grids,10.1007/s11227-025-07422-4,NR,Other,0
+X:X188,2025,Crossref,Blockchain assisted conditional privacy-preserving authentication scheme based on ring signcryption in VANETs,10.1007/s12083-025-02109-2,NR,Other,0
+X:X190,2025,Crossref,A dual blockchain-based privacy-preserving authentication scheme for Vehicular Ad Hoc Networks,10.1016/j.comnet.2025.111578,NR,Other,0
+X:X192,2025,Crossref,An Efficient Cross-Domain Authentication Scheme for Spectrum Sensing Based on Consortium Blockchain,10.1109/jiot.2025.3561753,DUP,Other,0
+X:X200,2025,Crossref,Blockchain-based conditional privacy-preserving authentication scheme using PUF for vehicular ad hoc networks,10.1016/j.future.2024.107530,NR,Other,0
+X:X206,2025,Crossref,A privacy-enhanced authentication scheme for VANETs based on blockchain and zero-knowledge proof,10.1016/j.vehcom.2025.100976,NR,Other,0
+X:X207,2025,Crossref,A Blockchain-Driven Hierarchical Authentication and Key Agreement Scheme for VANETs With Cloud-Edge Collaboration,10.1109/tifs.2025.3581022,DUP,Other,0
+X:X208,2025,Crossref,EUAV: An enhanced blockchain-based two-factor anonymous authentication key agreement protocol for UAV networks,10.1016/j.comnet.2025.111492,NR,Other,0
+X:X212,2025,Crossref,PQ-BCDA: A post-quantum blockchain based cross-domain authentication scheme for Internet of Things,10.1016/j.iot.2025.101737,NR,Other,0
+X:X214,2025,Crossref,Blockchain-enabled decentralized lightweight authentication scheme with dynamic difficulty adjustment using ECC for IoT networks,10.1007/s10586-025-05327-8,NR,Other,0
+X:X215,2025,Crossref,A double-layer blockchain-assisted conditional privacy-preserving authentication and emergency reporting scheme for VANETs,10.1007/s12083-025-02095-5,NR,Other,0
+X:X216,2025,Crossref,Blockchain-Based Secure and Efficient ADS-B Authentication via Certificateless Signature With Packet Loss Tolerance,10.1109/jiot.2024.3511627,DUP,Other,0
+X:X219,2025,Crossref,A blockchain-based quantum-secure protocol for efficient V2I handover authentication in vehicular Ad-Hoc networks,10.1007/s12083-025-02142-1,NR,Other,0
+X:X225,2025,Crossref,Lightweight and Resilient Blockchain-Enabled Mutual Authentication and Key Establishment Protocol for Smart Health Devices in IoMT,10.1504/ijahuc.2025.10075031,DUP,Other,0
+X:X235,2025,Crossref,"Provably secure, lightweight, privacy-preserving PUF-based authentication and key agreement scheme using blockchain technology for internet of drones in smart cities",10.1007/s10586-025-05572-x,NR,Other,0
+X:X271,2025,Crossref,Securing and Ensuring the Confidentiality of Medical Data in the Era of Decentralized Technologies: A Blockchain and Self-Sovereign Identity-Based Approach,10.1007/s10922-025-09960-x,NR,Other,0
+X:X285,2026,Crossref,Correction: Blockchain-Based authentication framework for edge computing,10.1007/s10586-026-06134-5,NR,Other,0
+X:X289,2026,Crossref,An anonymous authentication protocol for blockchain-based smart grid system,10.1504/ijcse.2026.156973,NR,Other,0
+X:X290,2026,Crossref,BAGAS: Blockchain-Assisted Group Authentication Scheme for Internet of Drones,10.1109/jiot.2026.3720602,DUP,Other,0
+X:X293,2026,Crossref,Blockchain for IoT security: securing firmware updates and device authentication,10.1504/ijbc.2026.10078044,NR,Other,0
+X:X294,2026,Crossref,A lightweight UAV authentication scheme in blockchain-assisted fog networks,10.1016/j.comnet.2025.111956,NR,Other,0
+X:X301,2026,Crossref,Blockchain-Based Asynchronous Authentication and Key Agreement Scheme for Securing VANETs,10.1109/tdsc.2026.3670172,DUP,Other,0
+X:X302,2026,Crossref,A blockchain-enhanced trust-driven batch authentication scheme for secure VANETs,10.1016/j.adhoc.2025.104045,NR,Other,0
+X:X304,2026,Crossref,Blockchain driven authentication system for counterfeit product detection in supply chain,10.1007/s13198-026-03292-y,NR,Other,0
+X:X306,2026,Crossref,AF-SGS: Blockchain-assisted secure authentication framework for smart grid systems,10.1007/s41870-025-03069-9,NR,Other,0
+X:X311,2026,Crossref,Secure and efficient blockchain-assisted group authentication scheme for vehicular digital twin,10.1016/j.vehcom.2026.101025,NR,Other,0
+X:X312,2026,Crossref,Blockchain-Based SDN-Enabled Lightweight Authentication Protocol for IoV Using zk-SNARK,10.1109/tnsm.2025.3613415,DUP,Other,0
+X:X315,2026,Crossref,LAPQ-BDTH: Lightweight Authentication for Postquantum Secure Blockchain in Digital Twin Healthcare,10.1109/jiot.2025.3629806,DUP,Other,0
+X:X324,2026,Crossref,A blockchain-enabled privacy-preserving authentication framework for military surveillance in 6G environments,10.1016/j.jisa.2026.104551,NR,Other,0
+X:X330,2026,Crossref,A blockchain-enhanced cross-domain handover authentication scheme for Vehicular Ad-hoc Networks,10.1016/j.adhoc.2026.104248,NR,Other,0
+X:X333,2026,Crossref,BliChain: A Blockchain-Assisted and Lightweight Cross-Domain Authentication Scheme for 6G-Enabled VANET,10.1109/jiot.2026.3701442,DUP,Other,0
+X:X337,2026,Crossref,Blockchain-Based Adaptive Multifactor Authentication With Threshold Traceability and Seamless Handover for Vehicular Networks,10.1109/jiot.2026.3732459,DUP,Other,0
+X:X339,2026,Crossref,SEBA: A Secure and Efficient Blockchain-Based Cross-Domain Authentication Scheme for Vehicular Networks,10.1109/jiot.2026.3697965,DUP,Other,0
+X:X340,2026,Crossref,Lightweight blockchain-based authentication for secure offline V2X communication in ad hoc IoV networks,10.1016/j.adhoc.2026.104302,NR,Other,0
+X:X342,2026,Crossref,BASL-IoD: A Blockchain-Assisted Secure and Lightweight Authentication Scheme for Internet of Drones,10.1109/jiot.2026.3676570,DUP,Other,0
+X:X343,2026,Crossref,An efficient anonymous batch authentication scheme based on blockchain for vehicular ad hoc networks,10.1016/j.comnet.2026.112612,NR,Other,0
+X:X345,2026,Crossref,eVANET: Efficient blockchain-assisted batch authentication and group key agreement scheme for scalable VANETs,10.1016/j.comnet.2026.112501,NR,Other,0
+X:X346,2026,Crossref,Quantum-resistant blockchain-assisted certificateless authentication and three-party key agreement scheme for VANET,10.1016/j.eswa.2025.130163,NR,Other,0
+X:X348,2026,Crossref,BCADS: Blockchain-Assisted Cross-Domain Authentication With Decentralized Identity for VANETs Under Strict Oversight,10.1109/tdsc.2026.3653027,DUP,Other,0
+X:X352,2026,Crossref,A lattice-based dual blockchain anonymous authentication scheme with forward security and revocability for VANETs,10.1016/j.jisa.2025.104369,NR,Other,0
+X:X354,2026,Crossref,Privacy-Preserving Blockchain-Driven Authentication With Adaptive Trust Orchestration for 6G-Enabled Music Consumer Electronics,10.1109/tce.2026.3716271,DUP,Other,0
+X:X356,2026,Crossref,TEBP-UAVs: A trusted and efficient blockchain-based protocol for cross-domain authentication in UAVs,10.1016/j.comnet.2026.112243,NR,Other,0
+X:X357,2026,Crossref,Lightweight Authentication for Drone Service Collaboration Using Blockchain-Based Decentralized Identity and Physically Unclonable Functions,10.1109/tifs.2026.3698606,DUP,Other,0
+X:X358,2026,Crossref,Blockchain and Decentralized Identifier-Assisted Fine-Grained Cross-Domain Authentication With Conditional Traceability for VANETs,10.1109/jiot.2026.3729979,DUP,Other,0
+X:X359,2026,Crossref,A robust and lightweight authentication protocol for the internet of drones using ASCON and blockchain,10.1007/s10586-026-06352-x,NR,Other,0
+X:X362,2026,Crossref,SPNet: Siamese pyramid network for malicious node detection in mobile networks with blockchain-based authentication scheme,10.1504/ijscc.2026.10076178,NR,Other,0
+X:X363,2026,Crossref,BAKE-UAV: Blockchain-assisted authentication and key establishment scheme for UAVs in edge-cloud collaborative environments,10.1016/j.iot.2026.102140,NR,Other,0
+X:X367,2026,Crossref,BAKAPE-UIoV: Blockchain-Assisted ECC-Based Authentication and Key Agreement Protocol for UAV-Supported IoV Network,10.1109/tits.2026.3728289,DUP,Other,0
+X:X371,2026,Crossref,A Blockchain-Based Cross-Domain Authentication and Flight Trajectory Privacy Protection Scheme for Unmanned Aerial Vehicle Networks,10.1109/jiot.2025.3627629,DUP,Other,0
+X:X372,2026,Crossref,BSGAKA-IoD: Blockchain-Enabled Scalable Group Authentication and Key Agreement Scheme for the Dynamic Internet of Drones,10.1109/tmc.2026.3664384,DUP,Other,0
+X:X373,2026,Crossref,LBCAK: A Lightweight Blockchain-Assisted Anonymous Cross-Domain Authentication and Key Agreement Scheme for the Industrial Internet,10.1109/jiot.2026.3699942,DUP,Other,0
+X:X382,2026,Crossref,Design and evaluation of a blockchain-enhanced authentication and key agreement protocol for the Internet of Drones in smart cities,10.1016/j.jnca.2026.104548,NR,Other,0
+X:X402,2026,Crossref,BLOCK CHAIN BIG DATA SUPPLY CHAIN FOR PHARMA AUTHENTICATION,10.55041/ijsrem63501,NR,Other,0
+X:X410,2026,Crossref,"Blockchain, AI and Decentralized Identity for Edge Computing",10.55041/ijsrem64513,NR,Other,0
+X:X434,2026,Crossref,Who should press “start”? Blockchain initiator identity and strategic performance in a green food supply chain,10.1016/j.ijpe.2026.110228,NR,Other,0
+X:X435,2026,Crossref,A Blockchain-Based Secure Data Sharing Mechanism in Crowdsourcing Using Continuous Leakage-Resilient Identity-Based Encryption,10.23919/cje.2025.00.161,DUP,Other,0
+X:X437,2026,Crossref,Blockchain-assisted provably secure identity-based public key encryption with keyword search scheme for medical data sharing,10.1016/j.sysarc.2025.103619,NR,Other,0
+X:X439,2026,Crossref,SCOOP: Scalable On-Chain-Off-Chain Storage in Blockchain-Based Decentralized Identity for Cyber-Physical-Social Systems,10.1109/tcss.2026.3667662,DUP,Other,0
+X:X462,2024,OpenAIRE,Emerging Authentication Technologies for Zero Trust in IoT Systems,10.5281/zenodo.14166891,PREPRINT,Other,0
+X:X464,2023,OpenAIRE,RETRACTED: A New Blockchain-Based Authentication Framework for Secure IoT Networks,10.3390/electronics12173618,RETRACT,Other,0
+X:X468,2023,OpenAIRE,Enhanced Authentication and Device Integrity Protection for GDOI using Blockchain,10.22541/au.169262355.55014870/v1,DUP,Other,0
+X:X469,2025,OpenAIRE,Enhancing IoT-LLN Security with IbiboRPLChain Solution: A Blockchain-Based Authentication Method,10.20944/preprints202509.0130.v1,PREPRINT,Other,0
+X:X471,2024,OpenAIRE,FCA-VBN: Fog computing-based authentication scheme for 5G-assisted vehicular blockchain network,10.1016/j.iot.2024.101096,NR,Other,0
+X:X473,2022,OpenAIRE,Blockchain-assisted authentication and key agreement scheme for IoT based Healthcare System,10.21203/rs.3.rs-1996550/v1,PREPRINT,Other,0
+X:X474,2023,OpenAIRE,Blockchain-Based Group Signature for Secure Authentication of Iot Systems in Smart Home Environments,10.2139/ssrn.4402928,PREPRINT,Other,0
+X:X475,2022,OpenAIRE,Retracted: Blockchain-Based Secure Mengers Authentication for Industrial IoT,10.1109/smart55829.2022.10046934,DUP,Other,0
+X:X479,2026,OpenAIRE,IMPLEMENTATION OF A BLOCKCHAIN-ENABLED SECURE IOT NETWORKING FRAMEWORK FOR DECENTRALIZED DEVICE AUTHENTICATION AND DATA INTEGRITY,10.5281/zenodo.23832082,DUP,Other,0
+X:X480,2025,OpenAIRE,Design of Blockchain-Based Secure Device Authentication for IoT Plant Monitoring Systems,10.1109/icce-taiwan66881.2025.11207821,DUP,Other,0
+X:X483,2022,OpenAIRE,Decentralized blockchain based authentication for secure data sharing in Cloud-IoT.,,NR,Other,0
+X:X488,2025,OpenAIRE,An authentication protocol using blockchain for IoT networks,10.5281/zenodo.17180151,PREPRINT,Other,0
+X:X489,2026,OpenAIRE,Development Of Blockchain Authentication Model In IOT Network,10.5281/zenodo.22912457,DUP,Other,0
+X:X492,2023,OpenAIRE,An Efficient Blockchain-based Access Control Framework for IoT-Healthcare System,10.21203/rs.3.rs-2839405/v1,PREPRINT,Other,0
+X:X496,2024,OpenAIRE,A Decentralized  Authentication Scheme for Smart Factory based on Blockchain,10.21203/rs.3.rs-4919936/v1,DUP,Other,0
+X:X497,2025,OpenAIRE,"Securing the Next-Generation IoT: An Integrated Security Framework with AI, Blockchain, and Edge Computing",10.36227/techrxiv.175695569.93777810/v1,PREPRINT,Other,0
+X:X499,2025,OpenAIRE,Internet Of Things(IOT) Security Enhancement Using Blockchain Technology,10.5281/zenodo.16978397,PREPRINT,Other,0
+X:X500,2022,OpenAIRE,Blockchain based Data Sharing Framework for Secure IoT Communication,10.2139/ssrn.4295637,PREPRINT,Other,0
+X:X502,2025,OpenAIRE,"Decentralized Voting using Ethereum based Blockchain, IoT, and Facial Recognition with EVM Ecosystem",10.5281/zenodo.15019411,PREPRINT,Other,0
+X:X507,2025,OpenAIRE,Secure-Layered: A Multi-Factor Authentication Protocol on Blockchain Platform with Flexible Access Control for IoT Systems,10.5281/zenodo.17180074,PREPRINT,Other,0
+X:X508,2025,OpenAIRE,Blockchain enabled authentication system for edge and fog computering,10.5281/zenodo.15277135,PREPRINT,Other,0
+X:X510,2023,OpenAIRE,Fairness Resource Allocation Based on Blockchain for Secure Communication in Integrated IoT,10.21203/rs.3.rs-3287636/v1,PREPRINT,Other,0
+X:X512,2023,OpenAIRE,Decentralized IoT Security Gateway System,10.5281/zenodo.18345926,PREPRINT,Other,0
+X:X521,2025,OpenAIRE,Facial Fingerprint-Based IoT Access,10.2139/ssrn.5240249,PREPRINT,Other,0
+X:X525,2022,OpenAIRE,Fog -Enabled Private Blockchain-Based Identity Authentication Scheme for Smart Home,10.2139/ssrn.4052337,DUP,Other,0
+X:X526,2023,OpenAIRE,Proposed Authentication Platform for E-Voting IoT System,,DUP,Other,0
+X:X527,2025,OpenAIRE,Securing IoT with Blockchain-Based System for Attendance Management,10.5281/zenodo.23840102,PREPRINT,Other,0
+X:X529,2025,OpenAIRE,Improving Vehicular Network Authentication with Teegraph: A Hashgraph-Based Efficiency Approach,10.20944/preprints202506.0236.v1,DUP,Other,0
+X:X538,2023,OpenAIRE,A Lightweight Hybrid Intrusion Detection Framework for IoT: Comparing Machine Learning Anomaly Detection at the Edge vs. the Gateway,10.5281/zenodo.18146391,PREPRINT,Other,0
+X:X544,2026,OpenAIRE,Blockchain-Based Authentication Protocols for IoT-Enabled Smart Cities,10.5281/zenodo.20392188,DUP,Other,0
+X:X546,2025,OpenAIRE,Voice Biometric Access Control in Blockchain-Enhanced Electronic Health Records,10.20944/preprints202510.1587.v1,PREPRINT,Other,0
+X:X557,2023,OpenAIRE,Research on Blockchain Lightweight Authentication Technology for Industrial Internet of Things,10.21203/rs.3.rs-3437635/v1,PREPRINT,Other,0
+X:X560,2024,OpenAIRE,BPPFL: A Blockchain-Based Framework for Privacy-Preserving Federated Learning,10.21203/rs.3.rs-4662864/v1,PREPRINT,Other,0
+X:X565,2026,OpenAIRE,Security And Privacy Issues In IoT Systems,10.5281/zenodo.20283431,PREPRINT,Other,0
+X:X572,2026,OpenAIRE,Blockchain-Enabled Drug Supply Chain for Secure Pharmaceutical Tracking,10.5281/zenodo.21707831,PREPRINT,Other,0
+X:X573,2024,OpenAIRE,L2AI: lightweight three-factor authentication and authorization in IOMT blockchain-based environment,10.48550/arxiv.2407.12187,PREPRINT,Other,0
+X:X576,2025,OpenAIRE,SAFNet-IoT: Secure Adaptive and Cloud supported Federated Network for IoT-Based Industrial Anomaly Detection,10.21203/rs.3.rs-6376809/v1,PREPRINT,Other,0
+X:X581,2024,OpenAIRE,Emerging Authentication Technologies for Zero Trust on the Internet of Things,10.20944/preprints202407.0053.v1,PREPRINT,Other,0
+X:X582,2024,OpenAIRE,SECURING THE FUTURE: ADDRESSING IOT VULNERABILITIES IN HEALTHCARE THROUGH ROBUST SECURITY STRATEGIES,10.5281/zenodo.13679784,PREPRINT,Other,0
+X:X591,2022,OpenAIRE,A Novel MWKF-LSTM Based Intrusion Detection System for the IoT-Cloud Platform with Efficient User Authentication and Data Encryption Models,10.21203/rs.3.rs-1840953/v1,PREPRINT,Other,0
+X:X595,2025,OpenAIRE,"A Survey on AIoT, Applications of Blockchain Authentication and OAuth Mechanisms",10.5281/zenodo.14717005,PREPRINT,Other,0
+X:X596,2022,OpenAIRE,Energy Aware Clustered Blockchain Data for IoT: An End-to-End Lightweight Secure &amp; Enroute Filtering Approach,10.21203/rs.3.rs-1640456/v1,PREPRINT,Other,0
+X:X597,2026,OpenAIRE,Decentralised Data Logging Architecture Secured by Dual Authentication,10.5281/zenodo.18712954,DUP,Other,0
+X:X609,2026,OpenAIRE,IMPLEMENTATION OF BLOCKCHAIN IN AIRBAG SUPPLY CHAIN: A CASE STUDY ON THE PREVENTION OF COUNTERFEITING,10.5281/zenodo.23882117,PREPRINT,Other,0
+X:X615,2026,OpenAIRE,A Comprehensive Study on Certificateless Aggregate Signature in IoT,10.5281/zenodo.21577961,PREPRINT,Other,0
+X:X616,2025,OpenAIRE,AI-DRIVEN SMART DOOR SECURITY SYSTEM: AN INTEGRATED APPROACH USING BIOMETRIC AUTHENTICATION AND IOT-BASED ACCESS CONTROL,10.5281/zenodo.17283783,PREPRINT,Other,0
+X:X619,2026,OpenAIRE,Survey on IoT-Based Smart Ration Dispensing System Using RFID Authentication and STM32-Controlled Weight-Verified Dispensing,10.5281/zenodo.23561464,DUP,Other,0
+X:X628,2023,OpenAIRE,Securing the Perceptual Layer of E-Payment-Based Internet of Things Devices Using Elliptic Curve Cryptography,10.21203/rs.3.rs-3256593/v1,PREPRINT,Other,0
+X:X636,2023,OpenAIRE,A Blockchain based Provably Secure AnonymousAuthentication for Edge Computing-enabled,10.21203/rs.3.rs-3291976/v1,PREPRINT,Other,0
+X:X637,2025,OpenAIRE,AN IOT BASED EFFICIENT E-VOTING SYSTEM USING QR CODE AND EFFT-SWIFFT WITH BLOCKCHAIN FOR ENHANCED SECURITY AND TRANSPARENCY,10.5281/zenodo.17190599,PREPRINT,Other,0
+X:X641,2025,OpenAIRE,"Next-Generation Defense Security: Blockchain, IoT, Digital Twin, and Face Recognition-Based  Smart Monitoring System",10.5281/zenodo.14621434,PREPRINT,Other,0
+X:X643,2025,OpenAIRE,"Cybersecurity in IoT Ecosystems: Risks, Protocols, and Protection Mechanisms",10.5281/zenodo.17371867,PREPRINT,Other,0
+X:X657,2025,OpenAIRE,An Efficient Intrusion Detection System and Data Security Using Kcccr-gru and Rfiecc With Blockchain for Iot,10.21203/rs.3.rs-6963499/v1,PREPRINT,Other,0
+X:X659,2026,OpenAIRE,SECURE STORAGE OF DIGITAL FORENSIC EVIDENCE WITH AUTHENTICATION AND ENCRYPTION,10.5281/zenodo.23748378,PREPRINT,Other,0
+X:X671,2026,OpenAIRE,A HYBRID HOMOMORPHIC BASED PRIVACY PRESERVING  SECURE DATA TRANSMISSION IN EDGE COMPUTING,10.5281/zenodo.18769690,PREPRINT,Other,0
+X:X672,2025,OpenAIRE,A Review of Authentication and Authorization Mechanisms in Zero Trust Architecture: Evolution and Efficiency,10.5281/zenodo.15149865,PREPRINT,Other,0
+X:X673,2025,OpenAIRE,Q-BlockAuth: Blockchain-Enabled Quantum Authentication Scheme for Secure Communication in 6G-Enabled IoNMT Networks,10.21203/rs.3.rs-6304092/v1,PREPRINT,Other,0
+X:X679,2026,OpenAIRE,AI AND BLOCKCHAIN FOR FUTURE CYBERSECURITY APPLICATIONS,10.5281/zenodo.20344260,PREPRINT,Other,0
+X:X681,2026,OpenAIRE,A Blockchain-Based Federated Learning Approach with Secure Third-Party Computation System for Securing Electronic Health Records,10.21203/rs.3.rs-8351477/v1,PREPRINT,Other,0
+X:X685,2026,OpenAIRE,Zero-trust Architecture for Modern Cybersecurity,10.2139/ssrn.7535861,PREPRINT,Other,0
+X:X690,2025,OpenAIRE,Preprint_ Prime Chain White paper,10.5281/zenodo.17019337,PREPRINT,Other,0
+X:X692,2025,OpenAIRE,"An Intelligent and Adaptive Security Framework for UAV Swarms: A Cross-Layer Approach Integrating Highly Reliable EPUF, DRL-Based Key Management, and Distributed Ledger Technology",10.21203/rs.3.rs-7666132/v1,PREPRINT,Other,0
+X:X700,2026,OpenAIRE,Smart Honeypot for Threat Detection and Classification in IoMt Networks,10.21203/rs.3.rs-10466246/v1,PREPRINT,Other,0
+X:X703,2025,OpenAIRE,Digital Watermarking in Cloud Environments for Copyright Protection: A Comprehensive Review,10.5281/zenodo.17726894,PREPRINT,Other,0
+X:X707,2026,OpenAIRE,Framework of Vehicle Theft Detection,10.5281/zenodo.21441380,PREPRINT,Other,0
+X:X711,2026,OpenAIRE,Nine Disruptive Intelligent Systems Strategic Blueprints under the European Interdisciplinary Research Program (EIRP)Frontier Intelligent Systems and Full-Scale Technological Breakthroughs,10.5281/zenodo.18675841,PREPRINT,Other,0
+X:X712,2026,OpenAIRE,The Synaptic Ecosystem: From Artificial Intelligence to Planetary Consciousness,10.5281/zenodo.18174131,PREPRINT,Other,0
+X:X713,2026,OpenAIRE,Postmodern Physics of Hamzah Information.(136),10.5281/zenodo.21861943,PREPRINT,Other,0
+X:X716,2023,DOAJ,Research of authentication methods in the industrial internet of things,,DUP,Other,0
+X:X718,2026,DOAJ,Research on trustworthy authentication methods for cross-domain distributed identity scenarios,,DUP,Other,0
+X:N226,2025,OpenAIRE,Blockchain and AI for Cybersecurity in Aviation IoT Systems,10.5281/zenodo.17048689,PREPRINT,Other,0
+X:N227,2025,OpenAIRE,AI-Enhanced Blockchain Security in Space-Based IoT Communications,10.5281/zenodo.17048574,PREPRINT,Other,0
+X:N228,2024,OpenAIRE,BLOCKCHAIN TECHNOLOGY IN IOT: ENHANCING SECURITY AND TRUST,10.5281/zenodo.14221399,PREPRINT,Other,0
+X:N230,2022,OpenAIRE,Blockchain enabled security enhancement in WiFi+WAPI network for Smart Grids,10.21203/rs.3.rs-2332549/v1,PREPRINT,Other,0
+X:N231,2025,OpenAIRE,"Blockchain for Secure IoT Networks: A Survey on Architectures, Applications, and Challenges",10.5281/zenodo.16566361,PREPRINT,Other,0
+X:N248,2026,OpenAIRE,Blockchain-Based Secure IoT Architecture for Intelligent and Trusted Smart Systems,10.5281/zenodo.20642199,PREPRINT,Other,0
+X:N252,2025,OpenAIRE,Enhancing IOT Data Security in Wireless Sensor Networks Using Blockchain Technology,10.5281/zenodo.15711161,PREPRINT,Other,0
+X:N259,2026,OpenAIRE,A Blockchain-Integrated Cryptographic Protocol for Secure IoT Data Exchange,10.5281/zenodo.18137771,PREPRINT,Other,0
+X:N260,2023,OpenAIRE,BLOCKCHAIN-ENABLED SECURITY LOCK SYSTEM USING IOT,10.36227/techrxiv.22569235.v1,PREPRINT,Other,0
+X:N279,2024,OpenAIRE,Multi-layer Security and Power Efficiency Improvement with Blockchain Technology and NB-IoT,10.21203/rs.3.rs-4111246/v1,PREPRINT,Other,0
+X:N280,2023,OpenAIRE,Enhancing Software Defined Network security through Blockchain and Performance Comparison in IOT Network,10.21203/rs.3.rs-3376953/v1,PREPRINT,Other,0
+X:N289,2024,OpenAIRE,A SECURE FRAMEWORK FOR MANAGING ONCOLOGICAL TREATMENT RECORDS USING BLOCKCHAIN TECHNOLOGY,10.5281/zenodo.12662127,PREPRINT,Other,0
+X:N292,2024,OpenAIRE,SCALHEALTH: Scalable Blockchain Integration for Secure IoT Healthcare Systems,10.48550/arxiv.2403.08068,PREPRINT,Other,0
+X:N293,2026,OpenAIRE,Artificial Intelligence and Blockchain for Counterfeit Pharmaceutical Detection: A Comprehensive Study of Advances and Challenges,10.5281/zenodo.19219312,PREPRINT,Other,0
+X:N298,2025,OpenAIRE,Leveraging Blockchain and AI for Secure and  Scalable Edge Computing in Iot,10.5281/zenodo.15230742,PREPRINT,Other,0
+X:N305,2022,OpenAIRE,Blockchain as privacy and security solution for smart environments: A Survey,10.48550/arxiv.2203.08901,PREPRINT,Other,0
+X:N308,2026,OpenAIRE,"THE ROLE OF BLOCKCHAIN TECHNOLOGY IN CYBERSECURITY: APPLICATIONS, CHALLENGES AND PERSPECTIVES",10.5281/zenodo.19828112,PREPRINT,Other,0
+X:N310,2026,OpenAIRE,A Threshold Homomorphic Blockchain Architecture for Secure and Scalable IoT Sensor Data Aggregation,10.48550/arxiv.2608.23396,PREPRINT,Other,0
+X:N325,2025,OpenAIRE,"Advancing AI-Driven Threat Detection in IoT Ecosystems: Addressing Scalability, Resource Constraints, and Real-Time Adaptability",10.36227/techrxiv.173738307.73168902/v1,PREPRINT,Other,0
+X:N344,2024,OpenAIRE,An Efficient Privacy and Anonymity Setup on Hyperledger Fabric for Blockchain-enabled IoT Devices,10.20944/preprints202405.1485.v1,PREPRINT,Other,0
+X:N349,2024,OpenAIRE,Leveraging Blockchain Technology to Enhance Security and Efficiency in Wireless Mobile Networks,10.5281/zenodo.15058972,PREPRINT,Other,0
+X:N354,2026,OpenAIRE,BLOCKCHAIN-BASED CYBER THREAT DETECTION FOR IOT NETWORKS USING DEEP LEARNING,10.5281/zenodo.19017728,PREPRINT,Other,0
+X:N359,2025,OpenAIRE,BLOCKCHAIN IN THE PHARMACEUTICAL INDUSTRY: A REVIEW,10.5281/zenodo.15772762,PREPRINT,Other,0
+X:N361,2025,OpenAIRE,BLOCK HUNTER: BLOCKCHAIN-BASED CYBER THREAT DETECTION USING POOLING LEARNING IN IIOT NETWORKS,10.5281/zenodo.16788990,PREPRINT,Other,0
+X:N364,2025,OpenAIRE,Securing the Future: A Review of Cutting-Edge Advances for Cloud and IoT Cybersecurity,10.5281/zenodo.15288361,PREPRINT,Other,0
+X:N368,2023,OpenAIRE,BloAC : A Blockchain-based Secure Access Control Management for the Internet of Things,10.36227/techrxiv.23282816.v1,PREPRINT,Other,0
+X:N369,2023,OpenAIRE,IoT and Blockchain for Smart Water Quality Management in Future Cities: A Hyperledger Fabric Framework for Smart Water Quality Management and Distribution,10.21203/rs.3.rs-3727101/v1,PREPRINT,Other,0
+X:N372,2024,OpenAIRE,Security Issues and Preventions in IoT Devices,10.36227/techrxiv.172114859.91740095/v1,PREPRINT,Other,0
+X:N374,2026,OpenAIRE,Trustworthy FL for UAV Networks through Blockchain-Enforced Malicious Node Exclusion,10.2139/ssrn.7196240,PREPRINT,Other,0
+X:N375,2023,OpenAIRE,Incorporating Machine Learning into Block Mining Towards Data Integrity in Blockchain Based Iot Solutions,10.2139/ssrn.4326591,PREPRINT,Other,0
+X:N381,2023,OpenAIRE,Untangling the Use of Blockchain in Distributed AgriFood Supply Chains: IoT data privacy and ABAC policy smart contract,10.21203/rs.3.rs-3750662/v1,PREPRINT,Other,0
+X:N391,2025,OpenAIRE,"Comprehensive Study on IoT Security Challenges, Threats Mitigation and Strategies",10.5281/zenodo.17401914,PREPRINT,Other,0
+X:N399,2022,OpenAIRE,A Novel Approach to Detect and Prevent Data Leakage in IoT using Blockchain Technology,10.21203/rs.3.rs-2262800/v1,PREPRINT,Other,0
+X:N415,2026,OpenAIRE,"VBLC: Verified Bonny Light Chain - Single Window, Single App, Single Expert Team System for Chain of Custody Verification",10.5281/zenodo.23043467,PREPRINT,Other,0
+X:N418,2022,OpenAIRE,Systematic Review of Blockchain Technology in Trade Finance and Banking Security,10.2139/ssrn.5161381,PREPRINT,Other,0
+X:N426,2025,OpenAIRE,Blockchain-Enabled MRO: Enhancing Transparency and Efficiency in Aircraft Maintenance&nbsp;,10.2139/ssrn.5294468,PREPRINT,Other,0
+X:N431,2024,OpenAIRE,Network Security in the Internet of Things (IoT) Era,10.5281/zenodo.12789562,PREPRINT,Other,0
+X:N434,2025,OpenAIRE,Survey on IOT Security Vulnerability Risk Mitigation and Emerging Trends,10.5281/zenodo.15245650,PREPRINT,Other,0
+X:N438,2026,OpenAIRE,Toward Sustainable Digital Energy Infrastructures: Secure Cloud-IoT Integration in Smart Grid Environments,10.22541/authorea.15003805/v1,PREPRINT,Other,0
+X:N441,2025,OpenAIRE,Blockchain Based Secure Data Management for IoT Devices,10.5281/zenodo.14979317,PREPRINT,Other,0
+X:N448,2025,OpenAIRE,Zero Trust Architecture: A Paradigm Shift in Cybersecurity for the Cloud-Driven Era,10.5281/zenodo.16522463,PREPRINT,Other,0
+X:N449,2025,OpenAIRE,A Comparative Study of IOT Security Measures Taken by Different Companies,10.2139/ssrn.5219929,PREPRINT,Other,0
+X:N451,2026,OpenAIRE,Error Control Coding and Emerging Technologies for Reliable IoT Communication,10.5281/zenodo.18222798,PREPRINT,Other,0
+X:N454,2022,OpenAIRE,System-Level Security Considerations for Cloud-Integrated Wireless IoT Networks,10.5281/zenodo.18161167,PREPRINT,Other,0
+X:N455,2026,OpenAIRE,Cybersecurity Challenges In IoT-Enabled Supply Chains,10.5281/zenodo.18741166,PREPRINT,Other,0
+X:N459,2025,OpenAIRE,Data Privacy in IoT: Strategies for Protecting Personal Information,10.2139/ssrn.5085989,PREPRINT,Other,0
+X:N460,2026,OpenAIRE,Cybersecurity Risk Assessment of Smart Home IoT Ecosystems in the MENA Region,10.21203/rs.3.rs-9783987/v1,PREPRINT,Other,0
+X:N465,2026,OpenAIRE,A Systematic Review of Secure and Scalable IoT Frameworks for Smart Environmental Monitoring,10.5281/zenodo.20576678,PREPRINT,Other,0
+X:N469,2026,OpenAIRE,Blockchain-Secured Communication for Industrial IoT and Aviation Control Systems,10.5281/zenodo.18278261,PREPRINT,Other,0
+X:N472,2026,OpenAIRE,Post-Quantum Cybersecurity,10.5281/zenodo.23332410,PREPRINT,Other,0
+X:N476,2023,OpenAIRE,RETRACTED ARTICLE: Blockchain-enabled K-harmonic framework for industrial IoT-based systems,10.1038/s41598-023-27739-5,RETRACT,Other,0
+X:N479,2026,OpenAIRE,An Efficient Vote Casting System With Aadhar Verification Through Blockchain,10.5281/zenodo.23151820,PREPRINT,Other,0
+X:N484,2024,OpenAIRE,Advancements and Challenges in IoT-Enabled Healthcare Systems: A Comprehensive Review,10.5281/zenodo.15336260,PREPRINT,Other,0
+X:N488,2025,OpenAIRE,Blockchain-Based Patient Data Collection: A Case Study in Intensive Care,10.5281/zenodo.17864190,PREPRINT,Other,0
+X:N491,2025,OpenAIRE,Blockchain Solutions for a Sophisticated and Cyber-Resilient Automotive Sector,10.5281/zenodo.17670655,PREPRINT,Other,0
+X:N496,2026,OpenAIRE,Healthcare Monitoring Systems Using MANET,10.5281/zenodo.19202685,PREPRINT,Other,0
+X:N503,2026,OpenAIRE,A Survey of Data Security in Fog–Cloud Computing-Based IoT Systems,10.5281/zenodo.23874597,PREPRINT,Other,0
+X:N505,2025,OpenAIRE,Addressing IoT-Driven Cybersecurity Risks in Critical Infrastructure to Safeguard Public Utilities and Prevent Large-Scale Service  Disruptions,10.5281/zenodo.14964284,PREPRINT,Other,0
+X:N524,2024,OpenAIRE,Developing IoT Visualization and Control System for Fog Computing Infrastructure,10.5281/zenodo.22910375,PREPRINT,Other,0
+X:N527,2026,OpenAIRE,A Blockchain-Enabled Secure Framework with AI-Assisted Intrusion Detection for Industrial Internet of Things (IIoT) Environments,10.21203/rs.3.rs-9566497/v1,PREPRINT,Other,0
+X:N546,2025,OpenAIRE,Sirraya Codon SDK: A Cryptographically Verifiable Intent Protocol with UDNA Integration and Context-Aware Execution,10.5281/zenodo.17115910,PREPRINT,Other,0
+X:N549,2026,OpenAIRE,Cybersecurity Risk Management in Smart IoT Ecosystems Using Artificial Intelligence,10.5281/zenodo.21778278,PREPRINT,Other,0
+X:N550,2025,OpenAIRE,SECURITY AND PRIVACY CHALLENGES IN IOT-ENABLED SMART HOMES AND CITIES WITHIN THE INDUSTRY 4.0 PARADIGM,10.5281/zenodo.17928139,PREPRINT,Other,0
+X:N551,2026,OpenAIRE,Federated and Privacy-Preserving AI Framework for Secure Smart Healthcare using Distributed Learning and Edge Intelligence,10.5281/zenodo.20642422,PREPRINT,Other,0
+X:N553,2024,OpenAIRE,Blockchain Modeled Swarm Optimized Lyapunov Smart Contract Deep Reinforced Secure Tasks Offloading in Smart Home,10.2139/ssrn.4922083,PREPRINT,Other,0
+X:N555,2026,OpenAIRE,Post-Quantum Cryptography for WSN–Blockchain Systems: A System-Level Evaluation and Migration Strategy,10.20944/preprints202605.0172.v1,PREPRINT,Other,0
+X:N556,2026,OpenAIRE,"An Integrated Multi-Layered Anonymous Whistle-blowing Platform with Steganographic Covert Channels, Immutable Blockchain Evidence Custody, and AI Authenticity Verification",10.5281/zenodo.23132382,PREPRINT,Other,0
+X:N563,2026,OpenAIRE,Blockchain enabled transparency and traceability for ethical sourcing and MSME integration in the Indian apparel supply chain,10.21203/rs.3.rs-8806968/v1,PREPRINT,Other,0
+X:N573,2025,OpenAIRE,Cybersecurity Challenges and Solutions in Industrial IoT: A Review of Threat Detection and Mitigation Strategies,10.36227/techrxiv.175459451.13277157/v1,PREPRINT,Other,0
+X:N574,2024,OpenAIRE,Efficient and Secure Cross-Domain Data-Sharing for Resource-Constrained Internet of Things,10.48550/arxiv.2411.09229,PREPRINT,Other,0
+X:N578,2023,OpenAIRE,CYBERSECURITY IN FLEET MANAGEMENT SYSTEMS: PROTECTING DATA AND OPERATIONS IN THE TRUCKING INDUSTRY,10.5281/zenodo.15268785,PREPRINT,Other,0
+X:N584,2026,OpenAIRE,Enhancing IoT Security Using Spider Web-Based Dynamic Keys and Blockchain Encryption),10.5281/zenodo.23961687,PREPRINT,Other,0
+X:N595,2024,OpenAIRE,Systematic Literature Review: Digital Twins’ Role in Enhancing Security for Industry 4.0 Applications,10.22541/au.171142917.74831577/v1,PREPRINT,Other,0
+X:N597,2022,OpenAIRE,INTEGRATIVE FORENSICS FRAMEWORK APPROACH FOR INTERNET OF THINGS USING BLOCK CHAIN,10.5281/zenodo.7099312,PREPRINT,Other,0
+X:N605,2023,OpenAIRE,LCAG ：A Lightweight Consensus Algorithm Based on Graph for the Internet of Things,10.20944/preprints202308.1125.v1,PREPRINT,Other,0
+X:N607,2025,OpenAIRE,Enhancing Trust in Cloud Infrastructures: An In-Depth Examination of Security Protocols and Privacy Mechanisms,10.5281/zenodo.15422708,PREPRINT,Other,0
+X:N611,2025,OpenAIRE,A Systematic Review of Security Vulnerabilities in Smart Home Devices and Mitigation Techniques,10.48550/arxiv.2507.01018,PREPRINT,Other,0
+X:N619,2026,OpenAIRE,Security Challenges and Solutions in 5G and 6G Networks,10.2139/ssrn.6992939,PREPRINT,Other,0
+X:N622,2026,OpenAIRE,LOW-POWER FPGA IMPLEMENTATION OF SHA-256 USING CLOCK GATING AND PERFORMANCE MONITORING,10.5281/zenodo.23166788,PREPRINT,Other,0
+X:N626,2024,OpenAIRE,5G Security Challenges & Solutions: A Comprehensive Survey,10.5281/zenodo.11568988,PREPRINT,Other,0
+X:N629,2025,OpenAIRE,Securing HVAC Systems with AI-Powered Metadata Intelligence,10.5281/zenodo.16538322,PREPRINT,Other,0
+X:N630,2026,OpenAIRE,Cyber Security in 5G Networks: Security Challenges in High-Speed  Communication Networks,10.5281/zenodo.23000505,PREPRINT,Other,0
+X:N641,2026,OpenAIRE,"Who Owns Your Data?: Cybersecurity, Ethics, and Digital Rights",10.5281/zenodo.19811454,PREPRINT,Other,0
+X:N649,2025,OpenAIRE,The Future of Financial Security in Embedded Banking,10.5281/zenodo.15501999,PREPRINT,Other,0
+X:N650,2023,OpenAIRE,Managing Security and Privacy Risks in the Age of Digital Health,10.5281/zenodo.10046674,PREPRINT,Other,0
+X:N657,2025,OpenAIRE,FPGA-Based Smart Parking Management System with Real-Time Slot Monitoring and Entry/Exit Detection,10.5281/zenodo.18103915,PREPRINT,Other,0
+X:N668,2026,OpenAIRE,"CYBERSECURITY ESSENTIALS : A Practical Guide: Fundamentals of Network Security, Cryptography, Ethical Hacking, Digital Forensics, and Emerging Cybersecurity Technologies",10.5281/zenodo.21072834,PREPRINT,Other,0
+X:N672,2026,OpenAIRE,First (beta) version of the FishEUTrust platform,10.5281/zenodo.21107709,PREPRINT,Other,0
+X:N673,2023,OpenAIRE,Conceptual Model improving Digital Safety across Confectionery Operational Information Systems,10.5281/zenodo.22994808,PREPRINT,Other,0
+X:N677,2025,OpenAIRE,Zero Trust Cybersecurity in Telecom Companies,10.5281/zenodo.15589921,PREPRINT,Other,0
+X:N681,2026,OpenAIRE,"Networks and Security BY Dr. N. Prathap, Dr. V. Rajakani, Dr. R. Rajaganapathi, Mr. R. Hariharan",10.5281/zenodo.18595940,PREPRINT,Other,0
+X:N682,2026,OpenAIRE,"Cloud Computing: Principles and Paradigms by Dr. D.V. Srihari Babu, Dr. Subba Reddy Meruva, V. Raja Sekhar, Bakkala Santha Kumar",10.5281/zenodo.21449779,PREPRINT,Other,0
+X:N683,2022,OpenAIRE,"Federated HPC, Cloud and Data infrastructures",10.5281/zenodo.6451288,PREPRINT,Other,0
+X:N684,2026,OpenAIRE,Industrialisation Exhaustive de la Physique des Plasmas Métrique-Affine (MAG) : Portefeuille Intégral d'Innovations et Publication Défensive,10.5281/zenodo.23820268,PREPRINT,Other,0

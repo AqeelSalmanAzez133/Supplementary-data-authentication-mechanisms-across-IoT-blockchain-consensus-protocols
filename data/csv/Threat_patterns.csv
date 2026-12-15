@@ -1,0 +1,10 @@
+class,regular_expression_case_insensitive_title_plus_abstract,studies_matched
+sybil,sybil,43
+impers,impersonat|spoof|masquerad|forgery attack|\\bforged\\b,158
+replay,replay,116
+mitm,man[- ]in[- ]the[- ]middle|\\bmitm\\b|eavesdrop,73
+dos,denial[- ]of[- ]service|\bd?dos\b,66
+keycomp,key (?:compromis|leak|exposure|theft|disclos)|(?:compromis|leak|stol)\w* (?:of )?(?:the )?(?:private |secret |session )?keys?\b|insider|stolen,48
+collude,collu\w+|51 ?% (?:attack|adversar)|majority attack|double[- ]spend,13
+physical,physical(?:ly)? (?:attack|captur|tamper)|physical(?:ly)? unclonable|\bpufs?\b|clon(?:e|ing) attack|cloned|side[- ]channel|device (?:captur|cloning)|node captur,127
+quantum,quantum|lattice[- ]based|post[- ]quantum,101

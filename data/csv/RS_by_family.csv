@@ -1,0 +1,12 @@
+group,n,mean_RS,n_RS_0_1,n_RS_ge4
+Authentication-native,35,1.71,15,4
+BFT,34,2.5,9,10
+CFT,3,1.67,1,0
+DAG,32,1.91,13,0
+Hybrid,20,1.55,11,2
+Not specified,1151,2.04,447,175
+Other named,20,1.8,10,2
+PoA,17,2.06,4,1
+PoS,17,2.24,5,3
+PoW,11,1.91,4,2
+Reputation-based,24,2,8,2

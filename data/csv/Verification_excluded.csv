@@ -1,0 +1,61 @@
+record_id,year,title,venue,doi
+W7217500219,2024,Advanced Blockchain Framework for Healthcare Records: Hyperledger Fabric with Novel Consensus and Authentication Algorithms,Frontiers in Health Informatics,
+W4412362660,2025,Blockchain-Based Secure Authentication Framework for Decentralized Internet-of-Things (IoT) Devices in Smart Grid Network Infrastructures,International Journal of Computer Applications Technology and Research,10.7753/ijcatr1212.1020
+W4413264848,2025,Blockchain-Integrated Access Control for Wireless Edge Networks,"Journal of Wireless Mobile Networks, Ubiquitous Computing, and Dependable Applications",10.58346/jowua.2025.i2.047
+W7131791241,2025,Privacy-Preserving Access Control for IoT Smart Homes Using Hyperledger Fabric Consortium Blockchain and Edge Computing on Raspberry Pi,Journal of VLSI Circuits and Systems,10.31838/jcvs/07.02.05
+W7224249638,2026,An Intelligent Framework for Secure IoT Communication Using [...] Intrusion Detection and Blockchain Authentication,Zenodo,10.5281/zenodo.23760262
+W7197137333,2026,Design and Implementation of Blockchain-Enabled Device- An Authentication and Authorization System for Internet of Things,"American Scientific Research Journal for Engineering, Technology, and Sciences",
+W4322012980,2023,Lightweight Authentication Enhancement Using Arnold Chaotic Map and Markov-Chain for Internet of Things Applications,International journal of intelligent engineering and systems,10.22266/ijies2023.0430.10
+W7217981688,2023,Proposed Authentication Platform for E-Voting IoT System,International Journal of Intelligent Systems and Applications in Engineering,
+W7217880905,2023,DESIGN OF A USER AUTHENTICATION SYSTEM & DATA SECURED HARDWARE PROTOTYPE MODEL OF A NEXT-GEN INTELLIGENT VOTING SYSTEM BASED ON BLOCKCHAIN & IOT,Journal of Research Administration (suspected hijacked),
+W7220093929,2024,USING BLOCKCHAIN FOR IOT ACCESS CONTROL AND AUTHENTICATION MANAGEMENT,CAHIERS MAGELLANES-NS,
+W7218085576,2024,PUF Assisted Public-Key Based Authentication Using Blockchain for the IoT,Journal of Electrical Systems,
+W7217361969,2024,A Hybrid Cryptographic Algorithm-based User Authentication and Secured Data Transmission in Blockchain-based Internet of Vehicles (BIOV) Environment,International Journal of Intelligent Systems and Applications in Engineering,
+W7217150165,2024,Enhancing the Responsiveness of NFT Blockchain Smart Contract Authentication in Fog Computing Networks,Nanotechnology Perceptions,
+W7216619534,2024,Secure IoT Middleware Protocol with Multi-Key Authentication and Adler32-Based Session Key Generation,Journal of Electrical Systems,
+W7218241632,2024,Enhanced Multi-Factor Authentication framework to increase the attack detection speed in Intrusion Detection System,Journal of Propulsion Technology,
+W7216648161,2024,HMAM: Hash-Chain Based Multi-Channel Authentication Mechanisms for Edge/Fog Devices,Frontiers in Health Informatics,
+W7217323160,2024,Secure blockchain assisted of Medical Things using Identity based Encryption Scheme for High Data Security,International Journal of Intelligent Systems and Applications in Engineering,
+W7223484162,2025,BLOCKCHAIN-BASED AUTHENTICATION MECHANISMS FOR DISTRIBUTED TELECOMMUNICATION NETWORKS,Символ науки,
+W7239549367,2025,Blockchain-Based Decentralized Authentication For Supply Chain Security In Smart Agriculture,CEUR Workshop Proceedings,
+W7217627088,2025,"A Robust Framework for Secure Authentication, Authorization, and Cryptographic Resilience in Next-Generation Cellular Communication Systems",International Research Journal of Computer and Electronics Engineering,
+W7216932286,2025,ENHANCED MED-CHAIN SECURITY FOR PROTECTING DIABETIC HEALTHCARE DATA IN DECENTRALIZED HEALTHCARE ENVIRONMENT BASED ON ADVANCED CRYPTO AUTHENTICATION POLICY,"TPM Testing, psychometrics, methodology in applied psychology",
+W7218194445,2026,Secure IOT Authentication Using ECC in Blockchain,Dandao Xuebao/Journal of Ballistics,
+W7216859765,2026,Implementation of IoT System using Blockchain with Authentication and Data Protection,International Journal of Computer Sciences and Engineering,
+W7220830241,2026,Robust Block Chain Based Authentication in Intelligent Transport System,Annual Methodological Archive Research Review,
+W7224591211,2026,"A Secure and Scalable IoT Framework Integrating Blockchain, Edge Intelligence, and Lightweight Authentication Protocols",Journal of Integrated Science Technology and Management,
+W7220171541,2026,Secure Lightweight Authentication Framework for Resource-Constrained IoT Nodes Using Blockchain-Assisted Key Management,Journal of Wireless Sensor Networks and IoT,
+W7217116004,2026,"A Secure IoT-Enabled Banking Authentication Framework Integrating Aadhaar, Biometrics, Artificial Intelligence and Blockchain",Indian Engineering Journal,
+W7225687388,2026,Research on trustworthy authentication methods for cross-domain distributed identity scenarios,物联网学报,
+W7217069464,2026,A Decentralized Identity (DID) Architecture for Secure IoT Sensing in Agricultural Supply Chains,International Journal of Research in Engineering Science and Management,
+W7217093465,2023,Prevention of Sybil Attack on Block Chain to Ensure Security of Wireless Sensor Network,International Journal of Intelligent Systems and Applications in Engineering,
+W7160873199,2025,Secure OTA Firmware Distribution Using Block chain Backed Authentication Frameworks,,10.48047/ijrdst/v9/i04/97
+EXT:10.19101/ijatee.2025.121220273,2026,"Identity-based radar spectrum analysis for UAV detection, classification, and authentication using machine learning and blockchain",International Journal of Advanced Technology and Engineering Exploration,10.19101/ijatee.2025.121220273
+EXT:10.17869/enu.2023.3406748,2023,Blockchain-based Authentication and Access Control Mechanism for Internet of Things (IoT),,10.17869/enu.2023.3406748
+EXT:10.25959/23247383.v2,2022,Effective IoT authentication and authorisation using blockchain,,10.25959/23247383.v2
+V2:X:X463,2023,A New Blockchain-Based Authentication Framework for Secure IoT Networks,Electronics,
+V2:X:X466,2023,DESIGN A NOVEL APPROACH FOR TOKEN BASED AUTHENTICATION IN IOT NETWORKS,İlköğretim Online,
+V2:X:X467,2024,Securing IoT Communications with Blockchain-Based Authentication,,
+V2:X:X482,2022,Blockchain authentication in smart home IoT devices,,
+V2:X:X501,2024,Blockchain-Integrated Identity and Access Management Framework for Secure IoT Device Management,,
+EXT:10.1109/icbc64466.2025.11114640,2025,Endorsement-Driven Blockchain SSI Framework for Dynamic IoT Ecosystems,2025 IEEE International Conference on Blockchain and Cryptocurrency (ICBC),10.1109/icbc64466.2025.11114640
+V2:X:X549,2024,Blockchain based decentralized identity system for internet of things devices,,
+EXT:10.24423/cames.443,2023,Decentralized Device Authentication for Cloud Systems with Blockchain Using Skip Graph Algorithm,,10.24423/cames.443
+EXT:10.48446/opus-13460,2022,Self-Sovereign Identities for Smart Devices,,10.48446/opus-13460
+EXT:10.25439/rmt.27599334,2023,Blockchain-based AI-enabled data protection for the Internet of Things,,10.25439/rmt.27599334
+V2:X:X589,2025,Investigating secure and distributed control in IoT: improving BLE security and strengthening LoRaWAN with blockchain.,,
+V2:X:X611,2024,Secure Model for Mobile Network-Slice in Fifth Generation and Beyond,,
+V2:X:X634,2022,A cryptographic technique for authentification of multimedia data in internet-of-things using blockchain,,
+EXT:10.5525/gla.thesis.82880,2022,Wireless distributed consensus and blockchain for communications and beyond,,10.5525/gla.thesis.82880
+EXT:10.34726/hss.2025.133164,2025,Modeling Improvement and Application of DAG-based Blockchain Networks,,10.34726/hss.2025.133164
+V2:X:X667,2026,Pilot investigation on security enhancement for a door access management for a commercial manufacturing environment,,
+V2:X:X688,2025,Decentralizirane identitete v Internetu stvari: prototip z avtentikacijo in sidranjem na verigo blokov,,
+EXT:10.13016/m235ze-s37b,2024,Supporting Secure and Privacy-Preserving Interactions in Intelligent Transportation Systems,,10.13016/m235ze-s37b
+V2:X:X701,2025,MQTT protocol data security with OTP blockchain-based identity and data verification,,
+V2:X:X705,2023,Efficient decentralized security service architecture for Industrial IoT,,
+V2:X:X709,2024,Distributed security and trust management in multi-authority and multi-domain environments based on blockchain. Case studies in healthcare and supply chain management systems,,
+V2:X:X717,2023,Efficient authentication scheme for cross-trust domain of IoV based on double-layer shard blockchain,Tongxin xuebao,
+V2:X:N258,2022,Enhancing data security in the Internet of Things with blockchain,,
+V2:X:N286,2023,An IoT and Blockchain-Based Secure Medical Care Framework Using Deep Learning and Nature-Inspired Algorithms,International Journal of Intelligent Systems and Applications in Engineering,
+V2:X:N316,2022,Zero Trust Architecture for IoT: Strategies to Prevent Unauthorized Access in Connected Networks,International Journal of Intelligent Systems and Applications in Engineering,
+V2:X:N446,2025,IoT Device Security for Supply Chain,,

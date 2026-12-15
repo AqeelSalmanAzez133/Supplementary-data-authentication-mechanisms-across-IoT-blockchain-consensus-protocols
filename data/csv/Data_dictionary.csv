@@ -1,0 +1,37 @@
+sheet,column,description,type_or_values
+Included_1364,record_id,"Unique record key (OpenAlex Wxxxx, EXT:<doi>, IEEE:..., X:...)",text
+Included_1364,year,Publication year (2022-2026; 2026 incomplete at retrieval),int
+Included_1364,type,article | conference-paper | book-chapter,text
+Included_1364,authors / title / venue / volume / issue / pages / doi,Bibliographic metadata as retrieved; some venue/volume/issue values are missing in the source,text
+Included_1364,family,Consensus family named in the abstract (phi),POW POS POA BFT CFT REP AUTHN DAG HYB MULTI AGN NOC OTH UNSP
+Included_1364,beta,Dominant identity-binding mechanism,"19 codes, see README"
+Included_1364,evidence,Highest evidence stated,F T S U A N
+Included_1364,"sybil, keymgmt, onboard, pq, cost",Binary flags coded from the abstract,0/1
+Included_1364,level,What is authenticated,DEV NODE USER DATA MULTI UNSP
+Included_1364,domain,Application domain,HEALTH GRID VEH UAV IND HOME CITY SC TEL GEN OTH
+Included_1364,note,Coder/adjudicator free-text note,text
+Included_1364,metadata_flag,"Metadata repair applied (title_fixed, pages_incomplete, ...)",text
+Included_1364,source,Source of first retrieval,"OpenAlex, OpenAlex-B (tier B), Crossref, OpenAIRE, IEEE, Google Scholar, DOAJ, Semantic Scholar"
+Included_1364,v2,1 = retrieved in the second (broader) round; 0 = first-round record,0/1
+Included_1364,RS,"Reporting-completeness score 0-6 (formerly ""RS (0-6)"")",int
+Included_1364,family_group,Table 6 grouping of family,text
+Included_1364,named_consensus,1 if a consensus protocol/family is named (family not UNSP/AGN/NOC),0/1
+Included_1364,mech_class,Binding class used for Fig. 3 and Table 7 (inferred from the reported counts; blank for beta = UNSP),text
+Included_1364,node_level_status,"NODE = coded node-level; MULTI_to_code = level MULTI, node component not coded",text
+Included_1364,dup_doi_flag,Non-empty if another included record has the same DOI (see Known_issues K01),text
+Abstract_coding,decision,"I include, E exclude, R review held apart",I E R
+Abstract_coding,reason,Exclusion reason (see README codes),text
+Abstract_coding,family ... domain,Final adjudicated codes (blank for excluded records),as Included_1364
+Identified_itemised,title_screen,"A advance to abstract screening, R review held apart, X excluded",A R X
+Identified_itemised,reason / reason_class,Free-text and classed reason for title-stage exclusion,text
+Abstract_stage_auto_excluded,rule_reason,"NR no abstract, PREPRINT, OFFSCOPE, DUP, RETRACT, NOBC",text
+Abstract_stage_auto_excluded,in_Abstract_coding,1 if the record is also a row of Abstract_coding (218 rows),0/1
+Dual_coding_disagreements,coder_A_blinded / coder_B_blinded,C1 and C2 codes in randomised order so C3 did not know the author,key=value;...
+Dual_coding_disagreements,disputed_fields / adjudicated_codes / adjudicator_note,Fields on which the coders differed; C3 final codes; C3 note,text
+Reliability,observed_agreement / cohen_kappa / ci_95_bootstrap,"Cohen kappa (linear-weighted for evidence_weighted; Fleiss for three-coder rows); 2,000-resample percentile bootstrap",float
+Confirmatory_audit_50,C1_* / C2_* / C3_*,Independent blind codes of C1 and C2 and blinded confirmatory codes of C3 for 50 randomly drawn included studies,as Included_1364
+Confirmatory_audit_50,C1_vs_C2_disputed_fields / C3_confirmation_outcome / C3_adjudication_note,Which fields differed and which coder C3 confirmed,text
+Threat_claims,sybil ... quantum,1 if the case-insensitive regular expression of Threat_patterns matches title+abstract,0/1
+Stratified_sensitivity,F_unspecified / F_named / fisher_p,Formal-proof counts (k/n) among unspecified vs named consensus and two-sided Fisher exact p,text/float
+PRISMA_counts,Count / Check,"Inputs in blue, formulas in black, cross-sheet checks in green",int
+TODO_node_recode,node_explicit_C1 / _C2 / _final,"Empty: 1 if the abstract explicitly authenticates consensus nodes/validators/miners, else 0",0/1

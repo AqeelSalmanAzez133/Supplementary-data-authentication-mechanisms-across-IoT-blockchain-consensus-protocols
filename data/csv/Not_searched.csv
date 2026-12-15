@@ -1,0 +1,7 @@
+database,reason
+Scopus,institutional sign-in required; not circumvented
+Web of Science,sign-in required; not circumvented
+ACM Digital Library,bot check / HTTP 403; not circumvented
+SpringerLink,bot check or access denied; not circumvented
+ScienceDirect,bot check or access denied; not circumvented
+"BASE, CORE, Lens",not queried in this round

@@ -1,0 +1,13 @@
+version,area,change
+v3.0,Structure,"Sheet README rebuilt as an index with live row counts; Data_dictionary, Changelog, Known_issues and Reproducibility_checks added."
+v3.0,Removed,One internal correspondence sheet removed from the public workbook (kept privately by the authors).
+v3.0,Removed,Internal working notes removed from the README sheet.
+v3.0,PRISMA_counts,"""Related reviews held apart at title stage"" corrected from 270 to 143 (matches the 143 R rows of Identified_itemised and 10,936 - 7,914 = 2,879 + 143). Sheet rebuilt with live arithmetic and ledger checks. Fig. 1 of the manuscript carries the same correction."
+v3.0,Included_1364,"Columns renamed: ""RS (0-6)"" -> RS, mflag -> metadata_flag. Columns added: family_group, named_consensus, mech_class, node_level_status, dup_doi_flag. No record added or removed; no code changed."
+v3.0,Labels,"Source labels harmonised (CROSSREF -> Crossref; CROSSREF+DOAJ -> Crossref+DOAJ); venue ""Computers, materials & continua/... (Print)"" -> ""Computers, Materials & Continua""; HTML entities decoded."
+v3.0,Headers,"Column headers converted to snake_case where they contained spaces or symbols (e.g. title_screen, rule_reason, coder_A_blinded). Sheet names unchanged except for the split below."
+v3.0,Threat_claims,Split into Threat_patterns (9 regular expressions) and Threat_claims (one row per study) so that each sheet is a single table.
+v3.0,Confirmatory_audit_50,"Merged group-header row removed (column prefixes C1_, C2_, C3_ already identify the coder); protocol/seed note moved to README."
+v3.0,"Exclusion_audit, Stratified_sensitivity","Trailing explanatory rows moved out of the tables (Exclusion_audit: 703 audited + 70 controls, 34 reversed, 15 of 34 added back; Stratified_sensitivity: Cochran-Mantel-Haenszel over retrieval strata: common OR 2.63, chi-square 15.01, p = 0.0001069. Tests were not pre-specified; p-values are descriptive.)."
+v3.0,Abstract_stage_auto_excluded,Column in_Abstract_coding added.
+v3.0,TODO_node_recode,New sheet listing the 143 MULTI-level studies to re-code for a node-specific flag.
